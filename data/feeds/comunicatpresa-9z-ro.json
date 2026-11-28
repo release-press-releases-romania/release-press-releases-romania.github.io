@@ -7,9 +7,17 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-28T08:07:00.025549+00:00",
+  "updated_at": "2026-11-28T16:59:37.893931+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pedalăm ROMÂNIA - ediția a 13-a",
+      "link": "https://comunicatpresa.9z.ro/adevaratii-veloprieteni",
+      "summary": "Marți, 1 decembrie 2026 | Parcul Tineretului, București | 11:45 – 15:00",
+      "published": "2026-11-28T12:17:38+00:00",
+      "published_human": "2026-11-28T12:17",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Alukönigstahl lansează un nou logo și o nouă identitate de brand:",
       "link": "https://comunicatpresa.9z.ro/alukonigstahl-lanseaza-un-nou-logo-si-o-noua-identitate-de-brand",
@@ -96,14 +104,6 @@
       "summary": "Afla ce schimbari prevede noul Cod al urbanismului pentru proprietarii de terenuri: reguli de construire, indicatori urbanistici, avize si digitalizare.",
       "published": "2026-11-03T12:58:44+00:00",
       "published_human": "2026-11-03T12:58",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și I",
-      "link": "https://comunicatpresa.9z.ro/sudrezidential-lanseaza-black-november-2026-una-dintre-cele-mai-ample-campanii-de-reduceri-promotii-si-beneficii-imobiliare-din-bucuresti-si-i",
-      "summary": "",
-      "published": "2026-11-03T12:01:00+00:00",
-      "published_human": "2026-11-03T12:01",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://societatecivila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-28T08:07:00.025549+00:00",
+  "updated_at": "2026-11-28T16:59:37.893931+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pedalăm ROMÂNIA – ediția a 13-a",
+      "link": "https://societatecivila.ro/adevaratii-veloprieteni/",
+      "summary": "Pedalăm ROMÂNIA, marți, 1 decembrie 2026, ora 11:45, în Parcul Tineretului din București, participare gratuită Articolul Pedalăm ROMÂNIA &#8211; ediția a 13-a apare prima dată în Societate Civila .",
+      "published": "2026-11-28T12:15:58+00:00",
+      "published_human": "2026-11-28T12:15",
+      "source": "https://societatecivila.ro/"
+    },
     {
       "title": "De ce supraestimăm uneori controlul pe care îl avem la volan? Psihologia condusului pe timp de iarnă",
       "link": "https://societatecivila.ro/de-ce-supraestimam-uneori-controlul-pe-care-il-avem-la-volan-psihologia-condusului-pe-timp-de-iarna/",
@@ -96,14 +104,6 @@
       "summary": "O zi petrecută împreună cu copilul devine memorabilă atunci când uiți de programul obișnuit și alegi un loc inedit. Un parc de aventură oferă o experiență inedită, deoarece îi permite copilului să încerce activități noi, să-și testeze limitele și să petreacă timp în aer liber, fără ca ziua să se transforme într-o succesiune de exerciții... Articolul De ce să petreci o zi cu copilul într-un parc de aventură? apare prima dată în Societate Civila .",
       "published": "2026-07-18T09:31:00+00:00",
       "published_human": "2026-07-18T09:31",
-      "source": "https://societatecivila.ro/"
-    },
-    {
-      "title": "Ce soluție de urmărire GPS este recomandată pentru transport marfă",
-      "link": "https://societatecivila.ro/ce-solutie-de-urmarire-gps-este-recomandata-pentru-transport-marfa/",
-      "summary": "Te-ai întrebat vreodată cum poți ști în timp real unde se află fiecare camion din flota ta? Sau cum să reduci întârzierile și pierderile care apar din cauza traseelor ineficiente? Răspunsul începe cu o urmărire GPS bine aleasă. O soluție de urmărire GPS auto nu se rezumă doar la a arăta pe hartă unde se... Articolul Ce soluție de urmărire GPS este recomandată pentru transport marfă apare prima dată în Societate Civila .",
-      "published": "2026-07-02T09:50:24+00:00",
-      "published_human": "2026-07-02T09:50",
       "source": "https://societatecivila.ro/"
     }
   ],
