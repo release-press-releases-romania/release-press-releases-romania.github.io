@@ -7,9 +7,17 @@
     "rss": "https://recomandari-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-28T16:59:37.893931+00:00",
+  "updated_at": "2026-11-28T22:51:59.883789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Prea mult timp în fața ecranelor? Ochii tăi îți dau semnale",
+      "link": "https://recomandari-medicale.ro/semnale-ochi-ecran/",
+      "summary": "Simptome precum uscaciunea sau vederea neclara pot aparea dupa ore lungi in fata ecranului. Afla ce masuri simple pot ameliora disconfortul si cand e bine sa mergi la medic. Articolul Prea mult timp în fața ecranelor? Ochii tăi îți dau semnale apare prima dată în Recomandari Medicale .",
+      "published": "2026-11-28T22:12:40+00:00",
+      "published_human": "2026-11-28T22:12",
+      "source": "https://recomandari-medicale.ro/"
+    },
     {
       "title": "Umidificatorul încălzit la aparatul CPAP: când ajută, cum se reglează și ce apă se folosește",
       "link": "https://recomandari-medicale.ro/umidificator-incalzit-cpap/",
@@ -96,14 +104,6 @@
       "summary": "Dacă ești o persoană activă, faci sport, lucrezi în căldură sau petreci mult timp afară, probabil ai simțit cât de&#8230; Articolul Oboseala după exerciții intense nu apare din senin: rolul electroliților în refacerea organismului apare prima dată în Recomandari Medicale .",
       "published": "2026-09-09T09:01:39+00:00",
       "published_human": "2026-09-09T09:01",
-      "source": "https://recomandari-medicale.ro/"
-    },
-    {
-      "title": "Momentul potrivit pentru a rezerva bilete de avion",
-      "link": "https://recomandari-medicale.ro/momentul-potrivit-pentru-a-rezerva-bilete-de-avion/",
-      "summary": "Ați observat probabil și dumneavoastră: căutați un zbor luni dimineața, îl lăsați două zile, iar miercuri costă cu o sută&#8230; Articolul Momentul potrivit pentru a rezerva bilete de avion apare prima dată în Recomandari Medicale .",
-      "published": "2026-09-05T09:51:31+00:00",
-      "published_human": "2026-09-05T09:51",
       "source": "https://recomandari-medicale.ro/"
     }
   ],

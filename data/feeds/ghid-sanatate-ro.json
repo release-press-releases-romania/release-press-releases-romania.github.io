@@ -7,9 +7,17 @@
     "rss": "https://ghid-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-28T16:59:37.893931+00:00",
+  "updated_at": "2026-11-28T22:51:59.883789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ai diabet? Un control al ochilor îți poate proteja vederea pe termen lung",
+      "link": "https://ghid-sanatate.ro/control-ochi-diabet-termen-lung/",
+      "summary": "Retinopatia diabetica poate evolua fara simptome evidente. Un consult oftalmologic periodic te ajuta sa identifici modificari ale retinei in stadii incipiente. Articolul Ai diabet? Un control al ochilor îți poate proteja vederea pe termen lung apare prima dată în Ghid Sanatate .",
+      "published": "2026-11-28T22:06:53+00:00",
+      "published_human": "2026-11-28T22:06",
+      "source": "https://ghid-sanatate.ro/"
+    },
     {
       "title": "Echilibrul dintre confortul casei, îngrijirea personală și sănătatea emoțională",
       "link": "https://ghid-sanatate.ro/echilibru-confort-ingrijire-sanatatea-emotionala/",
@@ -96,14 +104,6 @@
       "summary": "Afla cum sa compui mese simple si hranitoare atunci cand ai putin timp. Ghid practic pentru o nutritie corecta in ritmul zilnic. Articolul Mese pe fugă: ce poți face pentru o alimentație echilibrată apare prima dată în Ghid Sanatate .",
       "published": "2026-10-16T15:20:53+00:00",
       "published_human": "2026-10-16T15:20",
-      "source": "https://ghid-sanatate.ro/"
-    },
-    {
-      "title": "Cum alegi un medic gastroenterolog în Bacău: 5 întrebări de pus înainte de programare",
-      "link": "https://ghid-sanatate.ro/alegi-medici-gastroenterolog-bacau/",
-      "summary": "Descopera cinci intrebari practice care te ajuta sa alegi un specialist in gastroenterologie si sa intelegi traseul medical. Articolul Cum alegi un medic gastroenterolog în Bacău: 5 întrebări de pus înainte de programare apare prima dată în Ghid Sanatate .",
-      "published": "2026-10-07T12:19:34+00:00",
-      "published_human": "2026-10-07T12:19",
       "source": "https://ghid-sanatate.ro/"
     }
   ],

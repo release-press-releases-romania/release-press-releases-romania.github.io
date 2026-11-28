@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-28T16:59:37.893931+00:00",
+  "updated_at": "2026-11-28T22:51:59.883789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție",
+      "link": "https://medic360.ro/vederea-copilului-are-nevoie-de-atentie/",
+      "summary": "Timpul petrecut in fata ecranelor se asociaza cu cresterea riscului de miopie. Afla ce semne trebuie sa observi si cum poti sustine sanatatea vizuala a copilului. Articolul Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție apare prima dată în Medic 360 .",
+      "published": "2026-11-28T22:09:13+00:00",
+      "published_human": "2026-11-28T22:09",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "ResMed AirSense 10 AutoSet: ce face modul automat de presiune și ce primești în pachet",
       "link": "https://medic360.ro/resmed-airsense-10-modul-automat/",
@@ -72,14 +80,6 @@
       "summary": "O intervenție chirurgicală radicală, dar necesară în multe scenarii clinice complexe, histerectomia vine la pachet cu o mulțime de riscuri&#8230; Articolul Viața după histerectomie: recuperare, riscuri și schimbări apare prima dată în Medic 360 .",
       "published": "2026-10-13T10:08:52+00:00",
       "published_human": "2026-10-13T10:08",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Dincolo de kilograme: ce arată noile date despre Wegovy® și grăsimea acumulată în ficat",
-      "link": "https://medic360.ro/dincolo-de-kilograme-ce-arata-noile-date-despre-wegovy-si-grasimea-acumulata-in-ficat/",
-      "summary": "O analiză prezentată la EASD 2026 aduce &#238;n prim-plan sănătatea ficatului la persoanele cu obezitate: după 72 de săptăm&#226;ni de&#8230; Articolul Dincolo de kilograme: ce arată noile date despre Wegovy® și grăsimea acumulată în ficat apare prima dată în Medic 360 .",
-      "published": "2026-10-08T09:02:00+00:00",
-      "published_human": "2026-10-08T09:02",
       "source": "https://medic360.ro/"
     }
   ],
