@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:33:04 +0000</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 23:33:04 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:20:28 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 05:20:28 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,19 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>„BUCUREȘTI, NOAPTEA NE CHEAMĂ” — noul videoclip muzical românesc al regizorului Patrick Harb (P. HARB)</title>
+      <link>https://topcomunicate.ro/patrick-harb-videoclip-bucuresti</link>
+      <description><![CDATA[From Topcomunicate: Patrick Harb lanseaza videoclipul Bucuresti, Noaptea Ne Cheama, primul filmat despre Lipscani. Vezi cum regizorul surprinde energia noptii in capitala.]]></description>
+      <pubDate>Sun, 29 Nov 2026 23:51:08 +0000</pubDate>
+      <author>Topcomunicate (https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/)</author>
+      <dc:creator>Topcomunicate</dc:creator>
+      <dc:date>2026-11-29T23:51:08+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
+      <guid isPermaLink="true">https://topcomunicate.ro/patrick-harb-videoclip-bucuresti</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
+      <comments>https://topcomunicate.ro/patrick-harb-videoclip-bucuresti#comments</comments>
+    </item>
     <item>
       <title>Platforme de publicare a comunicatelor de presă în România: prețuri și condiții comparate</title>
       <link>https://topcomunicate.ro/platforme-comunicate-de-presa-romania</link>
@@ -514,19 +527,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/ipresa-ro/">iPresa</source>
       <content:encoded><![CDATA[From iPresa: România, noiembrie 2026 – YVE MEDIA, agenție digitală care lucrează cu firme din toată țara, a publicat pe site-ul său o colecție de ghiduri practice, disponibile gratuit, dedicate antreprenorilor și echipelor de marketing care se pregătesc pentru un proiect digital. Ghidurile răspund la întrebările care apar cel mai des înaintea unei decizii: cât costă un site sau un magazin online, cât dureaz...]]></content:encoded>
       <comments>https://ipresa.ro/yve-media-ghiduri-gratuite/#comments</comments>
-    </item>
-    <item>
-      <title>Jante Alpha: evoluția rezistenței, geometria aliajelor și durata de viață a anvelopelor pentru motociclete</title>
-      <link>https://topcomunicate.ro/jante-alpha-anvelopelor-pentru-motociclete</link>
-      <description><![CDATA[From Topcomunicate: Afla cum alegerea corecta a jantelor si a anvelopelor pentru motociclete influenteaza stabilitatea si durata de viata a ansamblurilor de rulmenti.]]></description>
-      <pubDate>Tue, 24 Nov 2026 16:41:21 +0000</pubDate>
-      <author>Topcomunicate (https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/)</author>
-      <dc:creator>Topcomunicate</dc:creator>
-      <dc:date>2026-11-24T16:41:21+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
-      <guid isPermaLink="true">https://topcomunicate.ro/jante-alpha-anvelopelor-pentru-motociclete</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
-      <comments>https://topcomunicate.ro/jante-alpha-anvelopelor-pentru-motociclete#comments</comments>
     </item>
     <item>
       <title>„Pecetea celor Fara de Frica”</title>
