@@ -7,7 +7,7 @@
     "rss": "https://anuntimm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-30T15:49:31.532532+00:00",
+  "updated_at": "2026-12-01T07:04:17.704391+00:00",
   "status": "ok",
   "items": [
     {
@@ -48,6 +48,14 @@
       "summary": "",
       "published": "2026-06-24T13:13:02+00:00",
       "published_human": "2026-06-24T13:13",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "ARC MEDIASOFT SRL: anunț public privind decizia etapei de încadrare",
+      "link": "https://anuntimm.ro/arc-mediasoft-srl-anunt-public-privind-decizia-etapei-de-incadrare",
+      "summary": "Anunț public de mediu: ARBDD Tulcea a luat decizia etapei de încadrare pentru proiectul ARC MEDIASOFT SRL din Gorgova, comuna Maliuc. Observații în 10 zile.",
+      "published": "2026-05-14T09:00:00+00:00",
+      "published_human": "2026-05-14T09:00",
       "source": "https://anuntimm.ro/"
     },
     {
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-01T12:07:49+00:00",
       "published_human": "2025-12-01T12:07",
-      "source": "https://anuntimm.ro/"
-    },
-    {
-      "title": "Biletul zilei: cum îl construiești pornind de la analiză, nu de la noroc",
-      "link": "https://anuntimm.ro/biletul-zilei-cum-il-construiesti-pornind-de-la-analiza-nu-de-la-noroc",
-      "summary": "",
-      "published": "2025-11-15T10:03:28+00:00",
-      "published_human": "2025-11-15T10:03",
       "source": "https://anuntimm.ro/"
     }
   ],

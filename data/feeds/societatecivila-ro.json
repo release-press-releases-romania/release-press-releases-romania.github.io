@@ -7,9 +7,17 @@
     "rss": "https://societatecivila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-30T15:49:31.532532+00:00",
+  "updated_at": "2026-12-01T07:04:17.704391+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "COMUNICAT DE PRESĂ",
+      "link": "https://societatecivila.ro/comunicat-de-presa/",
+      "summary": "România pe harta solidarității globale: Asociația Floarea Vieții D&#38;L semnează Al Doilea Manifest Internațional în Spania și prezintă autorităților române un plan concret în 5 puncte pentru sprijinirea familiilor monoparentale BUCUREȘTI / LEÓN – Asociația Floarea Vieții D&#38;L, organizație românească recunoscută pentru implicarea neobosită în comunitate sub deviza „Oamenii au Nevoie de Oameni!”, a reprezentat... Articolul COMUNICAT DE PRESĂ apare prima dată în Societate Civila .",
+      "published": "2026-11-30T21:51:42+00:00",
+      "published_human": "2026-11-30T21:51",
+      "source": "https://societatecivila.ro/"
+    },
     {
       "title": "Pedalăm ROMÂNIA – ediția a 13-a",
       "link": "https://societatecivila.ro/adevaratii-veloprieteni/",
@@ -96,14 +104,6 @@
       "summary": "Soluția principală pentru a înlocui ecranele cu explorarea activă constă în oferirea unui mediu fizic suficient de provocator și atractiv care să declanșeze curiozitatea naturală a copilului. Părinții pot facilita această tranziție prin alegerea unor spații ce pun accent pe aventura motrică și pe interacțiunea socială directă în detrimentul divertismentului digital pasiv. Un astfel de... Articolul Soluții pentru părinții care vor să își vadă copiii explorând în loc să stea pe telefoane apare prima dată în Societate Civila .",
       "published": "2026-07-25T11:56:33+00:00",
       "published_human": "2026-07-25T11:56",
-      "source": "https://societatecivila.ro/"
-    },
-    {
-      "title": "De ce să petreci o zi cu copilul într-un parc de aventură?",
-      "link": "https://societatecivila.ro/de-ce-sa-petreci-o-zi-cu-copilul-intr-un-parc-de-aventura/",
-      "summary": "O zi petrecută împreună cu copilul devine memorabilă atunci când uiți de programul obișnuit și alegi un loc inedit. Un parc de aventură oferă o experiență inedită, deoarece îi permite copilului să încerce activități noi, să-și testeze limitele și să petreacă timp în aer liber, fără ca ziua să se transforme într-o succesiune de exerciții... Articolul De ce să petreci o zi cu copilul într-un parc de aventură? apare prima dată în Societate Civila .",
-      "published": "2026-07-18T09:31:00+00:00",
-      "published_human": "2026-07-18T09:31",
       "source": "https://societatecivila.ro/"
     }
   ],

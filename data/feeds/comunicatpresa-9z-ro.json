@@ -7,9 +7,17 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-11-30T15:49:31.532532+00:00",
+  "updated_at": "2026-12-01T07:04:17.704391+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "COMUNICAT DE PRESĂ",
+      "link": "https://comunicatpresa.9z.ro/comunicat-de-presa-2",
+      "summary": "",
+      "published": "2026-11-30T21:51:34+00:00",
+      "published_human": "2026-11-30T21:51",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Pedalăm ROMÂNIA - ediția a 13-a",
       "link": "https://comunicatpresa.9z.ro/adevaratii-veloprieteni",
@@ -96,14 +104,6 @@
       "summary": "Sanctuarul NIMA, primul sanctuar pentru animale din România, a împlinit 8 ani și îngrijește 140 de animăluțe salvate cu sprijinul donatorilor.",
       "published": "2026-11-12T08:02:31+00:00",
       "published_human": "2026-11-12T08:02",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Noul Cod al urbanismului: 4 noutăți pentru proprietarii de terenuri",
-      "link": "https://comunicatpresa.9z.ro/noul-cod-urbanism-terenuri",
-      "summary": "Afla ce schimbari prevede noul Cod al urbanismului pentru proprietarii de terenuri: reguli de construire, indicatori urbanistici, avize si digitalizare.",
-      "published": "2026-11-03T12:58:44+00:00",
-      "published_human": "2026-11-03T12:58",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],
