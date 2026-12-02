@@ -10,9 +10,25 @@
     "url": "https://social.5th.ro/@9z",
     "rss": "https://social.5th.ro/@9z.rss"
   },
-  "updated_at": "2026-12-01T07:04:17.704391+00:00",
+  "updated_at": "2026-12-02T04:43:24.340178+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Novastart tocmai a făcut desktopul infinit",
+      "link": "https://9z.ro/novastart-desktop-infinit",
+      "summary": "Novastart lansează Infinite Canvas, un spațiu de lucru digital nelimitat care înlocuiește desktopul clasic cu ferestre suprapuse.",
+      "published": "2026-12-01T07:02:33+00:00",
+      "published_human": "2026-12-01T07:02",
+      "source": "https://9z.ro/"
+    },
+    {
+      "title": "YituCare publică o pagină de consultație pentru planificarea unei vizite medicale în China",
+      "link": "https://9z.ro/yitucare-pagina-de-consultatie-china",
+      "summary": "YituCare ofera o pagina de consultatie pentru organizarea vizitei medicale in China. Raspunsul initial este gratuit si ajut la clarificarea pasilor.",
+      "published": "2026-12-01T07:02:24+00:00",
+      "published_human": "2026-12-01T07:02",
+      "source": "https://9z.ro/"
+    },
     {
       "title": "Cum alegi un cărucior european potrivit pentru bebe",
       "link": "https://9z.ro/alegi-carucior-european-bebe",
@@ -91,22 +107,6 @@
       "summary": "cantina CONIL",
       "published": "2026-10-29T10:25:30+00:00",
       "published_human": "2026-10-29T10:25",
-      "source": "https://9z.ro/"
-    },
-    {
-      "title": "Novalyx Labs și noul standard de transparență pe piața de peptide in România",
-      "link": "https://9z.ro/novalyx-labs-si-noul-standard-de-transparenta-pe-piata-de-peptide-in-romania",
-      "summary": "Descoperă Novalyx Labs, furnizor de Peptide în România, cu accent pe trasabilitate, documentație tehnică și transparență pentru cercetare.",
-      "published": "2026-10-28T17:24:20+00:00",
-      "published_human": "2026-10-28T17:24",
-      "source": "https://9z.ro/"
-    },
-    {
-      "title": "Începe cu informațiile potrivite, nu cu promisiuni",
-      "link": "https://9z.ro/incepe-cu-informatiile-potrivite-nu-cu-promisiuni",
-      "summary": "",
-      "published": "2026-10-23T05:05:37+00:00",
-      "published_human": "2026-10-23T05:05",
       "source": "https://9z.ro/"
     }
   ],
