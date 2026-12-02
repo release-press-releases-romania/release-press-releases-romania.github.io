@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:12:34 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 08:12:34 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:49:58 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 09:49:58 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Releu GSM sau control inteligent al porților și barierelor?</title>
+      <link>https://iantreprenor.ro/releu-gsm-pentru-poarta/</link>
+      <description><![CDATA[From iAntreprenor: În ultimii ani, automatizarea porților și barierelor a devenit o necesitate pentru ansamblurile rezidențiale, parcările private, hoteluri și spațiile comerciale. Dacă în trecut un simplu releu GSM era suficient pentru a permite deschiderea unei porți prin apel telefonic, astăzi cerințele sunt mult mai complexe. Administratorii au nevoie de control, flexibilitate, securitate și posibilitatea de ...]]></description>
+      <pubDate>Wed, 02 Dec 2026 06:46:35 +0000</pubDate>
+      <author>iAntreprenor (https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/)</author>
+      <dc:creator>iAntreprenor</dc:creator>
+      <dc:date>2026-12-02T06:46:35+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
+      <guid isPermaLink="true">https://iantreprenor.ro/releu-gsm-pentru-poarta/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/">iAntreprenor</source>
+      <content:encoded><![CDATA[From iAntreprenor: În ultimii ani, automatizarea porților și barierelor a devenit o necesitate pentru ansamblurile rezidențiale, parcările private, hoteluri și spațiile comerciale. Dacă în trecut un simplu releu GSM era suficient pentru a permite deschiderea unei porți prin apel telefonic, astăzi cerințele sunt mult mai complexe. Administratorii au nevoie de control, flexibilitate, securitate și posibilitatea de ...]]></content:encoded>
+      <comments>https://iantreprenor.ro/releu-gsm-pentru-poarta/#comments</comments>
+    </item>
     <item>
       <title>O casă nouă începe să prindă contur odată cu alegerea electrocasnicelor potrivite</title>
       <link>https://arta-constructiilor.ro/electrocasnice-pentru-casa-noua/</link>
@@ -1122,20 +1136,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/stiri-live-ro/">Stiri Live</source>
       <content:encoded><![CDATA[From Stiri Live: 485 de elevi și profesori • 3 școli din Dâmbovița • peste 100 de ateliere Asociația Bolnavilor de Von Hippel Lindau desfășoară, cu sprijinul Fundației Orange, proiectul „UBUNTU: Împreună prin artă”, un program de incluziune și dezvoltare socio-emoțională dedicat elevilor și cadrelor didactice din trei comunități școlare ale județului Dâmbovița: Ciocănești, Urziceanca și Vizurești. Proiectul, de...]]></content:encoded>
       <comments>https://stiri-live.ro/arta-pentru-incluziune-si-dezvoltare/#comments</comments>
-    </item>
-    <item>
-      <title>Avantaje și dezavantaje atunci când cumperi un teren la licitație</title>
-      <link>https://iantreprenor.ro/teren-licitatie-avantaje-si-dezavantaje/</link>
-      <description><![CDATA[From iAntreprenor: Prețul de pornire poate face o parcelă să pară o afacere excelentă, mai ales dacă proprietățile din apropiere se vând cu sume considerabil mai mari. Dar ce se întâmplă dacă terenul are restricții de construire, acces dificil sau cheltuieli pe care nu le-ai anticipat? Descoperă avantajele și dezavantajele acestui tip de achiziție și află cum să evaluezi o proprietate înainte să licitezi! Acces l...]]></description>
-      <pubDate>Tue, 17 Nov 2026 10:03:43 +0000</pubDate>
-      <author>iAntreprenor (https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/)</author>
-      <dc:creator>iAntreprenor</dc:creator>
-      <dc:date>2026-11-17T10:03:43+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
-      <guid isPermaLink="true">https://iantreprenor.ro/teren-licitatie-avantaje-si-dezavantaje/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/">iAntreprenor</source>
-      <content:encoded><![CDATA[From iAntreprenor: Prețul de pornire poate face o parcelă să pară o afacere excelentă, mai ales dacă proprietățile din apropiere se vând cu sume considerabil mai mari. Dar ce se întâmplă dacă terenul are restricții de construire, acces dificil sau cheltuieli pe care nu le-ai anticipat? Descoperă avantajele și dezavantajele acestui tip de achiziție și află cum să evaluezi o proprietate înainte să licitezi! Acces l...]]></content:encoded>
-      <comments>https://iantreprenor.ro/teren-licitatie-avantaje-si-dezavantaje/#comments</comments>
     </item>
     <item>
       <title>Cum treci de la o locuință mică la una mai spațioasă fără să plătești două rate în același timp?</title>
