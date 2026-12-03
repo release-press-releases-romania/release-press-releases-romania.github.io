@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-02T04:43:24.340178+00:00",
+  "updated_at": "2026-12-03T05:18:47.348718+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ficatul gras, tot mai frecvent la 30-40 de ani: cum se monitorizează, explicat de medicii Medikali",
+      "link": "https://medic360.ro/monitorizare-ficat-gras-medicii/",
+      "summary": "Steatoza hepatica poate aparea fara simptome. Afla cum se face diagnosticul si ce investigatii suplimentare poate recomanda medicul. Articolul Ficatul gras, tot mai frecvent la 30-40 de ani: cum se monitorizează, explicat de medicii Medikali apare prima dată în Medic 360 .",
+      "published": "2026-12-02T10:52:00+00:00",
+      "published_human": "2026-12-02T10:52",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție",
       "link": "https://medic360.ro/vederea-copilului-are-nevoie-de-atentie/",
@@ -72,14 +80,6 @@
       "summary": "Îngrijirea pielii și prevenirea semnelor îmbătrânirii au devenit subiecte tot mai importante în cercetarea dermatologică. Pe lângă ingredientele consacrate, precum&#8230; Articolul GHK-Cu peptida de curpu: ce este peptida de cupru și ce știm despre rolul său în sănătatea pielii? apare prima dată în Medic 360 .",
       "published": "2026-10-13T14:26:13+00:00",
       "published_human": "2026-10-13T14:26",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Viața după histerectomie: recuperare, riscuri și schimbări",
-      "link": "https://medic360.ro/viata-dupa-histerectomie-recuperare-riscuri-si-schimbari/",
-      "summary": "O intervenție chirurgicală radicală, dar necesară în multe scenarii clinice complexe, histerectomia vine la pachet cu o mulțime de riscuri&#8230; Articolul Viața după histerectomie: recuperare, riscuri și schimbări apare prima dată în Medic 360 .",
-      "published": "2026-10-13T10:08:52+00:00",
-      "published_human": "2026-10-13T10:08",
       "source": "https://medic360.ro/"
     }
   ],

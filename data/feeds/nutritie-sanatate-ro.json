@@ -7,9 +7,17 @@
     "rss": "https://nutritie-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-02T04:43:24.340178+00:00",
+  "updated_at": "2026-12-03T05:18:47.348718+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "„Aventuri fără gluten”, o poveste pentru copiii cu boala celiacă",
+      "link": "https://nutritie-sanatate.ro/aventuri-fara-gluten-bianca-botezatu-carte-copii/",
+      "summary": "Diagnosticată cu boală celiacă alături de fiica sa, Bianca Botezatu, o mamă din Iași, a scris cartea ilustrată „Aventuri fără gluten” (Editura Magic Books) pentru a-i ajuta pe copiii de 6–11 ani să înțeleagă restricțiile alimentare prin empatie și curaj. Articolul „Aventuri fără gluten”, o poveste pentru copiii cu boala celiacă apare prima dată în Nutritie &amp; Sanatate .",
+      "published": "2026-12-02T13:52:06+00:00",
+      "published_human": "2026-12-02T13:52",
+      "source": "https://nutritie-sanatate.ro/"
+    },
     {
       "title": "Sindromul de oboseală cronică: Cauze, simptome și ce spun studiile",
       "link": "https://nutritie-sanatate.ro/sindrom-de-oboseala-cronica/",
@@ -96,14 +104,6 @@
       "summary": "Statisticile europene plasează România printre țările cu cel mai scăzut procent de vizite regulate la... Articolul De ce evită românii medicul dentist: bariere psihologice și cum pot fi depășite apare prima dată în Nutritie &amp; Sanatate .",
       "published": "2026-05-12T11:45:31+00:00",
       "published_human": "2026-05-12T11:45",
-      "source": "https://nutritie-sanatate.ro/"
-    },
-    {
-      "title": "Ce smartwatch te ajută să dormi și să te recuperezi mai bine?",
-      "link": "https://nutritie-sanatate.ro/ce-smartwatch-te-ajuta-sa-dormi-si-sa-te-recuperezi-mai-bine/",
-      "summary": "Un smartwatch care te ajută să dormi și să te recuperezi mai bine este cel... Articolul Ce smartwatch te ajută să dormi și să te recuperezi mai bine? apare prima dată în Nutritie &amp; Sanatate .",
-      "published": "2026-04-28T07:02:00+00:00",
-      "published_human": "2026-04-28T07:02",
       "source": "https://nutritie-sanatate.ro/"
     }
   ],

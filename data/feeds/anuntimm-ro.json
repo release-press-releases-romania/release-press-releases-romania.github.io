@@ -7,9 +7,17 @@
     "rss": "https://anuntimm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-02T04:43:24.340178+00:00",
+  "updated_at": "2026-12-03T05:18:47.348718+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Profil gratuit pentru meseriași și freelanceri | Portavoce",
+      "link": "https://anuntimm.ro/profil-gratuit-meseriasi-freelanceri",
+      "summary": "Află cum îți creezi un profil gratuit pe Portavoce, cum descrii serviciile și zona în care lucrezi și ce exemple poți arăta clienților.",
+      "published": "2026-12-02T14:12:34+00:00",
+      "published_human": "2026-12-02T14:12",
+      "source": "https://anuntimm.ro/"
+    },
     {
       "title": "Autoutilitară cu benă second-hand: ce verifici pentru firmă",
       "link": "https://anuntimm.ro/autoutilitara-cu-bena-second-hand",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-01T20:27:45+00:00",
       "published_human": "2025-12-01T20:27",
-      "source": "https://anuntimm.ro/"
-    },
-    {
-      "title": "Briefuri de articol SEO în 2025: cum le pregătești pentru redactori sau AI",
-      "link": "https://anuntimm.ro/briefuri-de-articol-seo-in-2025-cum-le-pregatesti-pentru-redactori-sau-ai",
-      "summary": "",
-      "published": "2025-12-01T12:07:49+00:00",
-      "published_human": "2025-12-01T12:07",
       "source": "https://anuntimm.ro/"
     }
   ],

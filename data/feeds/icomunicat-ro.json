@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-02T04:43:24.340178+00:00",
+  "updated_at": "2026-12-03T05:18:47.348718+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa",
+      "link": "https://icomunicat.ro/2026/12/02/numarul-cadastral-dupa-adresa/",
+      "summary": "Descopera pasii pentru a identifica un imobil in evidenta cadastrala atunci cand nu ai actele proprietatii, folosind datele de amplasament. Articolul Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa apare prima dată în iComunicat .",
+      "published": "2026-12-02T09:53:58+00:00",
+      "published_human": "2026-12-02T09:53",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Servicii PrestaShop după lansare și prioritățile unui magazin în primele luni",
       "link": "https://icomunicat.ro/2026/11/24/servicii-prestashop-prioritati-primele-luni/",
@@ -80,14 +88,6 @@
       "summary": "Listel SRL anunță dezvoltarea Listara.ro (https://listara.ro), o platformă românească de anunțuri online unde persoanele fizice și firmele mici pot publica și căuta oferte fără taxe de listare pentru anunțurile de bază. Proiectul se adresează celor care caută o alternativă gratuită și simplă la marile piețe de anunțuri din România. Cea mai activă secțiune a platformei [&#8230;] Articolul Listara.ro, platformă românească de anunțuri gratuite: peste 2.900 de locuri de muncă publicate fără costuri apare prima dată în iComunicat .",
       "published": "2026-10-19T09:34:40+00:00",
       "published_human": "2026-10-19T09:34",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Obiective financiare vagi? Cum le transformă întâlnirea de analiză OVB în ținte cu sumă și termen",
-      "link": "https://icomunicat.ro/2026/10/01/obiective-financiare-vage-analiza-ovb/",
-      "summary": "Un obiectiv clar include scopul, suma, termenul si contributia lunara. Vezi cum o analiza financiara te ajuta sa treci de la intentii generale la decizii concrete. Articolul Obiective financiare vagi? Cum le transformă întâlnirea de analiză OVB în ținte cu sumă și termen apare prima dată în iComunicat .",
-      "published": "2026-10-01T13:09:32+00:00",
-      "published_human": "2026-10-01T13:09",
       "source": "https://iComunicat.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://recomandari-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-02T04:43:24.340178+00:00",
+  "updated_at": "2026-12-03T05:18:47.348718+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Durerea de spate la cei care lucrează de acasă: când ajută fizioterapia, după specialiștii Medikali",
+      "link": "https://recomandari-medicale.ro/durerea-de-spate-fizioterapia-acasa/",
+      "summary": "Fizioterapia poate reduce tensiunea musculara si disconfortul asociat sedentarismului. Specialistii recomanda evaluarea medicala pentru a stabili un plan de recuperare personalizat. Articolul Durerea de spate la cei care lucrează de acasă: când ajută fizioterapia, după specialiștii Medikali apare prima dată în Recomandari Medicale .",
+      "published": "2026-12-02T10:50:01+00:00",
+      "published_human": "2026-12-02T10:50",
+      "source": "https://recomandari-medicale.ro/"
+    },
     {
       "title": "Prea mult timp în fața ecranelor? Ochii tăi îți dau semnale",
       "link": "https://recomandari-medicale.ro/semnale-ochi-ecran/",
@@ -96,14 +104,6 @@
       "summary": "O comandă de consumabile pentru recoltarea sângelui pare simplă până când ajunge în fața unui caz care cere alt tub,&#8230; Articolul Vacutainere, tuburi și ace: alegerea greșită se vede abia când proba ajunge la laborator apare prima dată în Recomandari Medicale .",
       "published": "2026-09-22T14:24:07+00:00",
       "published_human": "2026-09-22T14:24",
-      "source": "https://recomandari-medicale.ro/"
-    },
-    {
-      "title": "Oboseala după exerciții intense nu apare din senin: rolul electroliților în refacerea organismului",
-      "link": "https://recomandari-medicale.ro/oboseala-dupa-exercitii-intense-nu-apare-din-senin-rolul-electrolitilor-in-refacerea-organismului/",
-      "summary": "Dacă ești o persoană activă, faci sport, lucrezi în căldură sau petreci mult timp afară, probabil ai simțit cât de&#8230; Articolul Oboseala după exerciții intense nu apare din senin: rolul electroliților în refacerea organismului apare prima dată în Recomandari Medicale .",
-      "published": "2026-09-09T09:01:39+00:00",
-      "published_human": "2026-09-09T09:01",
       "source": "https://recomandari-medicale.ro/"
     }
   ],
