@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-03T05:18:47.348718+00:00",
+  "updated_at": "2026-12-04T06:07:33.663417+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Montaj și etanșare pe frig: ce verifici înainte de lucrare",
+      "link": "https://iafaceri.ro/montaj-etansare-pe-frig-ce-verifici/",
+      "summary": "Ce trebuie verificat înainte de o lucrare de montaj sau etanșare pe timp rece: temperaturi, depozitarea tuburilor, starea suportului și timpul de întărire, ca să nu refaci rostul. Articolul Montaj și etanșare pe frig: ce verifici înainte de lucrare apare prima dată în iAfaceri .",
+      "published": "2026-12-03T11:02:11+00:00",
+      "published_human": "2026-12-03T11:02",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Cat costa de fapt un angajat in 2027: de la salariul brut la costul total pentru firma",
       "link": "https://iafaceri.ro/cat-costa-de-fapt-un-angajat-in-2027-de-la-salariul-brut-la-costul-total-pentru-firma/",
@@ -80,14 +88,6 @@
       "summary": "Într-o instalație industrială, primele semne ale unei alegeri neinspirate apar rareori pe etichetă. Se aud în pompă, se văd în mișcarea mai lentă a cilindrului &#8230; Articolul Cum alegi uleiul hidraulic potrivit &#8211; ISO VG, temperatură, presiune și tipul pompei apare prima dată în iAfaceri .",
       "published": "2026-09-28T07:05:33+00:00",
       "published_human": "2026-09-28T07:05",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Ce-ar fi dacă, pentru o zi, am privi eșecul altfel?",
-      "link": "https://iafaceri.ro/ce-ar-fi-daca-pentru-o-zi-am-privi-esecul-altfel/",
-      "summary": "Ce-ar fi dacă, pentru o zi, am privi eșecul altfel? Nu ca pe o dovadă că nu ești suficient de bun, ci ca pe unul &#8230; Articolul Ce-ar fi dacă, pentru o zi, am privi eșecul altfel? apare prima dată în iAfaceri .",
-      "published": "2026-09-24T11:38:57+00:00",
-      "published_human": "2026-09-24T11:38",
       "source": "https://iAfaceri.ro/"
     }
   ],

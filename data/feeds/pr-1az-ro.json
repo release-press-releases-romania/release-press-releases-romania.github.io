@@ -7,9 +7,17 @@
     "rss": "https://pr.1az.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-03T05:18:47.348718+00:00",
+  "updated_at": "2026-12-04T06:07:33.663417+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Comunicat finalizare proiect: ce scrii diferit de început",
+      "link": "https://pr.1az.ro/comunicat-finalizare-proiect-ce-scrii",
+      "summary": "Comunicatul de finalizare a proiectului nu repeta anuntul de inceput: spune ce s-a realizat, cu cifre, si ce s-a schimbat pentru oamenii din zona.",
+      "published": "2026-12-03T12:53:27+00:00",
+      "published_human": "2026-12-03T12:53",
+      "source": "https://pr.1az.ro/"
+    },
     {
       "title": "Transportul unui obiect voluminos: ofertă completă",
       "link": "https://pr.1az.ro/transportul-unui-obiect-voluminos",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-14T14:40:57+00:00",
       "published_human": "2026-09-14T14:40",
-      "source": "https://pr.1az.ro/"
-    },
-    {
-      "title": "Analiza unui răspuns fără nimic în el",
-      "link": "https://pr.1az.ro/analiza-unui-raspuns-fara-nimic-in-el",
-      "summary": "",
-      "published": "2026-09-09T13:46:00+00:00",
-      "published_human": "2026-09-09T13:46",
       "source": "https://pr.1az.ro/"
     }
   ],

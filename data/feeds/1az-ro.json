@@ -7,9 +7,17 @@
     "rss": "https://1az.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-03T05:18:47.348718+00:00",
+  "updated_at": "2026-12-04T06:07:33.663417+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Anunțuri obligatorii la proiecte cu fonduri europene",
+      "link": "https://1az.ro/anunturi-obligatorii-proiect-fonduri-europene",
+      "summary": "O investitie cu fonduri europene lasa cel putin sapte anunturi si materiale publice, de la procedura de mediu la placa permanenta. Iata-le pe etape.",
+      "published": "2026-12-03T12:53:28+00:00",
+      "published_human": "2026-12-03T12:53",
+      "source": "https://1az.ro/"
+    },
     {
       "title": "Anunț selecție pentru ocuparea unui post de Educator social și animator comunitar, post înființat în afara organigramei",
       "link": "https://1az.ro/anunt-selectie-pentru-ocuparea-unui-post-de-educator-social-si-animator-comunitar-post-infiintat-in-afara-organigramei",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-11-24T05:39:46+00:00",
       "published_human": "2026-11-24T05:39",
-      "source": "https://1az.ro/"
-    },
-    {
-      "title": "Sistem ITS integrat Smart&Green Mobility pentru transportul public de suprafață în regiunea București-Ilfov",
-      "link": "https://1az.ro/sistem-its-integrat-smartgreen-mobility-pentru-transportul-public-de-suprafata-in-regiunea-bucuresti-ilfov",
-      "summary": "",
-      "published": "2026-11-23T12:47:16+00:00",
-      "published_human": "2026-11-23T12:47",
       "source": "https://1az.ro/"
     }
   ],
