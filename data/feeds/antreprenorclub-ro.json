@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-04T06:07:33.663417+00:00",
+  "updated_at": "2026-12-04T15:06:36.482635+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Creare website București: 7 lucruri de verificat",
+      "link": "https://antreprenorclub.ro/creare-website-bucuresti-7-lucruri-de-verificat",
+      "summary": "Cauți creare website București? Un site nou e o investiție pe ani de zile. Iată ce să verifici la o firmă de web design ca să nu plătești de două ori pentru",
+      "published": "2026-12-04T09:15:13+00:00",
+      "published_human": "2026-12-04T09:15",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Consolă de jocuri second-hand: teste înainte să plătești",
       "link": "https://antreprenorclub.ro/consola-de-jocuri-second-hand-teste",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-08-20T04:47:25+00:00",
       "published_human": "2026-08-20T04:47",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Cum transformi stocurile și echipamentele nefolosite în capital de lucru: ghid CSV.RO pentru firme",
-      "link": "https://antreprenorclub.ro/cum-transformi-stocurile-echipamentele-nefolosite-capital-de-lucru",
-      "summary": "Află cum inventariezi, grupezi, fotografiezi și prezinți stocurile sau echipamentele nefolosite pentru a atrage cumpărători potriviți.",
-      "published": "2026-08-14T09:39:26+00:00",
-      "published_human": "2026-08-14T09:39",
       "source": "https://antreprenorclub.ro/"
     }
   ],

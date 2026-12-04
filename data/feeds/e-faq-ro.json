@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@efaq",
     "rss": "https://social.5th.ro/@efaq.rss"
   },
-  "updated_at": "2026-12-04T06:07:33.663417+00:00",
+  "updated_at": "2026-12-04T15:06:36.482635+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "DupăOre.com, platforma educațională care vine în sprijinul învățătorilor și educatorilor din România",
+      "link": "https://e-faq.ro/dupaore-platforma-educationala-invatatori-educatori/",
+      "summary": "Mii de cadre didactice folosesc lunar DupăOre.com pentru a găsi resurse educaționale, materiale didactice și instrumente care le simplifică activitatea profesională. Platforma românească oferă soluții pentru activitatea de la clasă, materiale pentru pregătirea examenelor didactice și simulări online care reproduc condițiile unei probe reale. Articolul DupăOre.com, platforma educațională care vine în sprijinul învățătorilor și educatorilor din România apare prima dată în FAQ - Intrebari Frecvente .",
+      "published": "2026-12-04T11:00:00+00:00",
+      "published_human": "2026-12-04T11:00",
+      "source": "https://e-faq.ro/"
+    },
     {
       "title": "Bugetul unui magazin online PrestaShop și costurile care merită clarificate înainte de dezvoltare",
       "link": "https://e-faq.ro/buget-magazin-online-prestashop/",
@@ -76,17 +84,17 @@
       "published": "2026-07-31T13:39:10+00:00",
       "published_human": "2026-07-31T13:39",
       "source": "https://e-faq.ro/"
-    },
-    {
-      "title": "Recuperarea după intervențiile oncologice digestive: ce trebuie să știi",
-      "link": "https://e-faq.ro/recuperarea-dupa-interventiile-oncologice-digestive-ce-trebuie-sa-stii/",
-      "summary": "Aflați că aveți nevoie de o intervenție chirurgicală la nivelul aparatului digestiv poate fi un [&#8230;] Articolul Recuperarea după intervențiile oncologice digestive: ce trebuie să știi apare prima dată în FAQ - Intrebari Frecvente .",
-      "published": "2026-07-31T08:32:01+00:00",
-      "published_human": "2026-07-31T08:32",
-      "source": "https://e-faq.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@efaq/117727689495006033",
+      "summary": "🚀 &lt;p&gt;Mii de cadre didactice folosesc lunar DupăOre.com pentru a găsi resurse educaționale, materiale didactice și instrumente care le simplifică activitatea profesională. Platforma românească oferă soluții pentru activitatea de la clasă, materiale pentru pregătirea examenelor didactice și simulări online care reproduc condițiile unei probe reale.&lt;/p&gt; 🔗 Citeste tot: https:// e-faq.ro/dupaore-platforma-edu cationala-invatatori-educatori/",
+      "published": "2026-12-04T10:59:40+00:00",
+      "published_human": "2026-12-04T10:59",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@efaq/117670473283654584",
@@ -173,14 +181,6 @@
       "summary": "🚀 &lt;p&gt;CSV.RO este o platformă de anunțuri online pentru cumpărare, schimb și vânzare. Ghidul răspunde la întrebări despre categorii, publicare, contact și siguranță.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/ce-este-csv-ro-intreb ari-raspunsuri-cumparare-schimb-vanzare/",
       "published": "2026-07-31T07:18:11+00:00",
       "published_human": "2026-07-31T07:18",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@efaq/116905370379175035",
-      "summary": "🚀 Tehnologia a intrat în relația dintre pacient și clinică prin pași mici: site-uri mai clare, formulare de contact, programări online, mesaje automate și, mai nou, asistenți AI. Pentru pacient, miza nu este tehnologia în sine, ci simplitatea: să înțeleagă unde trebuie să ajungă, ce informații sunt relevante și cum poate face următorul pas fără timp… 🔗 Citeste tot: https:// e-faq.ro/intrebari-frecvente-d espre-asistentii-ai-in-clinici-ce-pot-face-si-unde-sunt-limitele/",
-      "published": "2026-07-12T05:33:06+00:00",
-      "published_human": "2026-07-12T05:33",
       "source": "Mastodon"
     }
   ]
