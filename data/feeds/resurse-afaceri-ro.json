@@ -7,7 +7,7 @@
     "rss": "https://resurse-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-04T15:06:36.482635+00:00",
+  "updated_at": "2026-12-04T22:37:55.084279+00:00",
   "status": "ok",
   "items": [
     {
@@ -91,19 +91,19 @@
       "source": "https://resurse-afaceri.ro/"
     },
     {
-      "title": "Tehnologie cu suflet: Asociatia CONIL a facut pasul spre digitalizare prin PNRR pentru a fi mai aproape de copiii cu nevoi speciale",
-      "link": "https://resurse-afaceri.ro/tehnologie-cu-suflet-asociatia-conil-a-facut-pasul-spre-digitalizare-prin-pnrr-pentru-a-fi-mai-aproape-de-copiii-cu-nevoi-speciale",
-      "summary": "",
-      "published": "2026-02-25T10:31:27+00:00",
-      "published_human": "2026-02-25T10:31",
-      "source": "https://resurse-afaceri.ro/"
-    },
-    {
       "title": "Cele mai folosite hashtaguri din Mastodon România",
       "link": "https://resurse-afaceri.ro/cele-mai-folosite-hashtaguri-din-mastodon-romania",
       "summary": "",
       "published": "2025-12-17T16:58:54+00:00",
       "published_human": "2025-12-17T16:58",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "2025: checklist rapid pentru un comunicat de presă complet și clar",
+      "link": "https://resurse-afaceri.ro/2025-checklist-rapid-pentru-un-comunicat-de-presa-complet-si-clar",
+      "summary": "",
+      "published": "2025-12-01T12:07:49+00:00",
+      "published_human": "2025-12-01T12:07",
       "source": "https://resurse-afaceri.ro/"
     }
   ],
