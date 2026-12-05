@@ -7,9 +7,17 @@
     "rss": "https://stiri-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "updated_at": "2026-12-05T22:23:33.598953+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate",
+      "link": "https://stiri-medicale.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate/",
+      "summary": "Asociația Îngerașul Copiilor lansează un apel public pentru susținerea terapiilor de recuperare ale unui copil cu dizabilități. Costurile pentru terapii, cazare, transport și hrană ajung la aproximativ 15.000 de lei lunar. Orice donație contribuie la continuitatea recuperării și la oferirea unei șanse în plus. Articolul Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate apare prima dată în Stiri Medicale .",
+      "published": "2026-12-05T15:53:07+00:00",
+      "published_human": "2026-12-05T15:53",
+      "source": "https://stiri-medicale.ro/"
+    },
     {
       "title": "Cât de importantă este alimentația în sezonul virozelor?",
       "link": "https://stiri-medicale.ro/alimentatia-in-sezonul-virozelor/",
@@ -96,14 +104,6 @@
       "summary": "În ultimii ani, interesul pentru terapiile complementare a crescut considerabil, în special în rândul persoanelor care urmează tratamente pentru afecțiuni&#8230; Articolul Când poate fi luată în calcul autohemoterapia ca terapie complementară apare prima dată în Stiri Medicale .",
       "published": "2026-07-25T11:56:06+00:00",
       "published_human": "2026-07-25T11:56",
-      "source": "https://stiri-medicale.ro/"
-    },
-    {
-      "title": "Tehnica LHP versus Hemoroidectomia Clasică: O Privire de Ansamblu asupra Avantajelor",
-      "link": "https://stiri-medicale.ro/tehnica-lhp-versus-hemoroidectomia-clasica-o-privire-de-ansamblu-asupra-avantajelor/",
-      "summary": "Tratament Hemoroizi Cluj &#8211; Provivamed Hemoroizii reprezintă o afecțiune extrem de frecventă, afectând un număr semnificativ din populația adultă, cu&#8230; Articolul Tehnica LHP versus Hemoroidectomia Clasică: O Privire de Ansamblu asupra Avantajelor apare prima dată în Stiri Medicale .",
-      "published": "2026-07-20T18:21:58+00:00",
-      "published_human": "2026-07-20T18:21",
       "source": "https://stiri-medicale.ro/"
     }
   ],

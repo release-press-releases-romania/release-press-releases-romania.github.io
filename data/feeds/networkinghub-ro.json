@@ -7,7 +7,7 @@
     "rss": "https://networkinghub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "updated_at": "2026-12-05T22:23:33.598953+00:00",
   "status": "ok",
   "items": [
     {
@@ -59,14 +59,6 @@
       "source": "https://networkinghub.ro/"
     },
     {
-      "title": "greșeli frecvente ale șoferilor începători și cum le poți evita în trafic",
-      "link": "https://networkinghub.ro/greseli-frecvente-ale-soferilor-incepatori-si-cum-le-poti-evita-in-trafic",
-      "summary": "",
-      "published": "2026-09-01T10:45:25+00:00",
-      "published_human": "2026-09-01T10:45",
-      "source": "https://networkinghub.ro/"
-    },
-    {
       "title": "Cum compari două oferte de servicii locale fără să alegi doar după preț",
       "link": "https://networkinghub.ro/cum-compari-oferte-servicii-locale-fara-sa-alegi-doar-dupa-pret",
       "summary": "Află cum compari corect două oferte de servicii locale după experiență, condiții, materiale, garanție, termen și cost total, nu doar după preț.",
@@ -104,6 +96,14 @@
       "summary": "",
       "published": "2026-07-20T19:37:48+00:00",
       "published_human": "2026-07-20T19:37",
+      "source": "https://networkinghub.ro/"
+    },
+    {
+      "title": "Polipii colonici și riscul de cancer: când devine necesar consultul chirurgical",
+      "link": "https://networkinghub.ro/polipii-colonici-si-riscul-de-cancer-cand-devine-necesar-consultul-chirurgical",
+      "summary": "Articol informativ pentru pacienți din București: Polipii colonici și riscul de cancer: când devine necesar consultul chirurgical.",
+      "published": "2026-06-23T08:05:55+00:00",
+      "published_human": "2026-06-23T08:05",
       "source": "https://networkinghub.ro/"
     }
   ],

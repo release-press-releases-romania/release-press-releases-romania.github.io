@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@dobrogea",
     "rss": "https://social.5th.ro/@dobrogea.rss"
   },
-  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "updated_at": "2026-12-05T22:23:33.598953+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate",
+      "link": "https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate",
+      "summary": "Asociația Îngerașul Copiilor lansează un apel public pentru susținerea terapiilor de recuperare ale unui copil cu dizabilități. Costurile pentru terapii, cazare, transport și hrană ajung la aproximativ 15.000 de lei lunar. Orice donație contribuie la continuitatea recuperării și la oferirea unei șan",
+      "published": "2026-12-05T15:52:53+00:00",
+      "published_human": "2026-12-05T15:52",
+      "source": "https://dobrogea-news.ro/"
+    },
     {
       "title": "Epava de la Costinești: povestea navei Evanghelia și ce vezi azi",
       "link": "https://dobrogea-news.ro/epava-de-la-costinesti-povestea-navei-evanghelia",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-03-30T17:18:37+00:00",
       "published_human": "2026-03-30T17:18",
-      "source": "https://dobrogea-news.ro/"
-    },
-    {
-      "title": "Diferența dintre Mastodon și X/Twitter: ce câștigi, ce pierzi",
-      "link": "https://dobrogea-news.ro/diferenta-dintre-mastodon-si-x-twitter-ce-castigi-ce-pierzi",
-      "summary": "",
-      "published": "2025-12-17T16:58:54+00:00",
-      "published_human": "2025-12-17T16:58",
       "source": "https://dobrogea-news.ro/"
     }
   ],
