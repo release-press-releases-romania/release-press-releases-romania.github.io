@@ -7,7 +7,7 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
   "status": "ok",
   "items": [
     {
@@ -91,19 +91,19 @@
       "source": "https://vhm.ro/"
     },
     {
-      "title": "ATM RO Metal Construction își extinde serviciile de montaj structuri metalice în Europa",
-      "link": "https://vhm.ro/atm-ro-metal-construction-montaj-structuri-metalice-europa",
-      "summary": "ATM RO Metal Construction își extinde serviciile de montaj structuri metalice, fitting și placări pentru proiecte de construcții din Europa.",
-      "published": "2026-10-05T08:55:10+00:00",
-      "published_human": "2026-10-05T08:55",
-      "source": "https://vhm.ro/"
-    },
-    {
       "title": "De ce sunt calculate diferit tarifele RCA pentru mașini electrice față de modelele pe benzină sau motorină?",
       "link": "https://vhm.ro/de-ce-sunt-calculate-diferit-tarifele-rca-pentru-masini-electrice-fata-de-modelele-pe-benzina-sau-motorina",
       "summary": "",
       "published": "2026-09-18T13:23:00+00:00",
       "published_human": "2026-09-18T13:23",
+      "source": "https://vhm.ro/"
+    },
+    {
+      "title": "Valabilitatea whisky-ului după deschidere se decide la dop, nu în calendar",
+      "link": "https://vhm.ro/valabilitatea-whisky-ului-dupa-deschidere-se-decide-la-dop-nu-in-calendar",
+      "summary": "",
+      "published": "2026-09-18T11:53:51+00:00",
+      "published_human": "2026-09-18T11:53",
       "source": "https://vhm.ro/"
     }
   ],

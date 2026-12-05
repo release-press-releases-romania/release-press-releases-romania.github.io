@@ -7,7 +7,7 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
   "status": "ok",
   "items": [
     {
@@ -16,14 +16,6 @@
       "summary": "O alternativă relaxată de ieșire cu prietenii sau colegii. O experiență distractivă cu impact în comunitate",
       "published": "2026-12-03T06:38:24+00:00",
       "published_human": "2026-12-03T06:38",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "COMUNICAT DE PRESĂ",
-      "link": "https://comunicatpresa.9z.ro/comunicat-de-presa-2",
-      "summary": "",
-      "published": "2026-11-30T21:51:34+00:00",
-      "published_human": "2026-11-30T21:51",
       "source": "https://comunicatpresa.9z.ro/"
     },
     {
@@ -104,6 +96,14 @@
       "summary": "",
       "published": "2026-11-14T08:18:40+00:00",
       "published_human": "2026-11-14T08:18",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Sanctuarul NIMA, primul sanctuar din România, la 8 ani",
+      "link": "https://comunicatpresa.9z.ro/sanctuarul-nima-primul-din-romania-8-ani",
+      "summary": "Sanctuarul NIMA, primul sanctuar pentru animale din România, a împlinit 8 ani și îngrijește 140 de animăluțe salvate cu sprijinul donatorilor.",
+      "published": "2026-11-12T08:02:31+00:00",
+      "published_human": "2026-11-12T08:02",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

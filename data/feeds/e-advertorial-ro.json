@@ -7,8 +7,105 @@
     "rss": "https://e-advertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Tehnici de copywriting, cu exemple înainte și după",
+      "link": "https://e-advertorial.ro/ghiduri/tehnici-de-copywriting",
+      "summary": "Tehnici de copywriting pe texte scurte, rescrise înainte și după: titlul, beneficiul, cuvintele cititorului, dovada, obiecțiile, îndemnul și ritmul.",
+      "published": "2026-11-12T12:56:19+00:00",
+      "published_human": "2026-11-12T12:56",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Structura unui articol SEO",
+      "link": "https://e-advertorial.ro/ghiduri/structura-articol-seo",
+      "summary": "Scheletul unui articol SEO, cu secțiunile, întrebările frecvente și legăturile interne, pașii de scriere și trei exemple: magazin, servicii și B2B.",
+      "published": "2025-09-08T11:37:06+00:00",
+      "published_human": "2025-09-08T11:37",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Advertoriale SEO și homepage-ul: arhitectură și greșeli",
+      "link": "https://e-advertorial.ro/ghiduri/greseli-advertoriale-seo-care-doboara-homepage-ul",
+      "summary": "Greșeli în advertoriale SEO care îți doboară homepage-ul: ancore, duplicat, canonical, interlinking greșit. Ghid de audit + checklist de remediere.",
+      "published": "2025-08-28T08:15:47+00:00",
+      "published_human": "2025-08-28T08:15",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Advertoriale SEO vs guest post: diferențe, riscuri și cum alegi ce ajută cel mai bine homepage-ul",
+      "link": "https://e-advertorial.ro/ghiduri/advertoriale-seo-vs-guest-post-diferente-si-alegere",
+      "summary": "Advertoriale SEO vs guest post: diferențe reale, când alegi fiecare, ancore și interlinking care ridică homepage-ul. Matrice de decizie + checklist.",
+      "published": "2025-08-27T08:13:08+00:00",
+      "published_human": "2025-08-27T08:13",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Advertoriale SEO pentru local: cum influențezi Map Pack și întărești homepage-ul",
+      "link": "https://e-advertorial.ro/ghiduri/advertoriale-seo-local-map-pack",
+      "summary": "Advertoriale SEO locale: cum influențezi Map Pack cu NAP, schema LocalBusiness, ancore și interlinking inteligent care ridică homepage-ul.",
+      "published": "2025-08-26T08:10:34+00:00",
+      "published_human": "2025-08-26T08:10",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Advertoriale SEO pentru eCommerce: structură, ancore și KPI care ridică homepage-ul și categoriile",
+      "link": "https://e-advertorial.ro/ghiduri/advertoriale-seo-pentru-ecommerce",
+      "summary": "Advertoriale SEO pentru eCommerce: cum ajuți homepage-ul și categoriile cu structuri, ancore, calendar promo și KPI. Ghid practic cu template-uri.",
+      "published": "2025-08-25T08:07:40+00:00",
+      "published_human": "2025-08-25T08:07",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Preț advertoriale SEO: factori de cost, bugete și calcule care ridică homepage-ul",
+      "link": "https://e-advertorial.ro/ghiduri/pret-advertoriale-seo-factori-si-bugete",
+      "summary": "Preț advertoriale SEO: toți factorii de cost, modele de buget 30–90 zile, ancore sigure și calcule ROI care ajută la urcarea homepage-ului.",
+      "published": "2025-08-24T08:03:31+00:00",
+      "published_human": "2025-08-24T08:03",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "SEO tehnic pentru advertoriale: schema, CWV și hreflang",
+      "link": "https://e-advertorial.ro/ghiduri/seo-tehnic-pentru-advertoriale-schema-cwv-hreflang",
+      "summary": "SEO tehnic pentru advertoriale: schema JSON-LD, Core Web Vitals, hreflang, canonical și interlinking intern ca să ridici homepage-ul. Checklist + template-uri.",
+      "published": "2025-08-23T08:00:58+00:00",
+      "published_human": "2025-08-23T08:00",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Marcarea advertorialelor: reguli editoriale și transparență",
+      "link": "https://e-advertorial.ro/ghiduri/politici-editoriale-si-disclosure-advertoriale",
+      "summary": "Politici editoriale și disclosure corect pentru advertoriale: transparență, E-E-A-T, etichetare, schema, exemple și template-uri conforme în 2025.",
+      "published": "2025-08-21T07:53:09+00:00",
+      "published_human": "2025-08-21T07:53",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Media mix pentru advertoriale: distribuția pe canale",
+      "link": "https://e-advertorial.ro/ghiduri/media-mix-advertoriale-distributie-pe-canale",
+      "summary": "Cum distribui advertorialele în media mix fără riscuri: canale, procente, UTM, republish corect, calendar 30–90 zile, KPI și checklist de implementare.",
+      "published": "2025-08-20T07:48:06+00:00",
+      "published_human": "2025-08-20T07:48",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Pagini-hub pentru advertoriale: arhitectură și indexare",
+      "link": "https://e-advertorial.ro/ghiduri/pagini-hub-advertoriale-indexare",
+      "summary": "Află cum proiectezi pagini-hub pentru advertoriale ca să crești rata de indexare: arhitectură, interlinking, breadcrumbs, TOC și semnale on-page esențiale.",
+      "published": "2025-08-19T07:44:45+00:00",
+      "published_human": "2025-08-19T07:44",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Structura unui studiu de caz pentru advertoriale",
+      "link": "https://e-advertorial.ro/ghiduri/structura-studiu-de-caz-advertoriale",
+      "summary": "Structură completă de studiu de caz pentru advertoriale: date, metodă, KPI, Dovezi E-E-A-T, exemple numerice și template editabil pentru execuții rapide.",
+      "published": "2025-08-18T07:41:12+00:00",
+      "published_human": "2025-08-18T07:41",
+      "source": "https://e-advertorial.ro/"
+    }
+  ],
   "social": []
 }

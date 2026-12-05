@@ -7,7 +7,7 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
   "status": "ok",
   "items": [
     {
@@ -59,14 +59,6 @@
       "source": "https://antreprenorclub.ro/"
     },
     {
-      "title": "Ce-ar fi dacă, pentru o zi, am privi eșecul altfel?",
-      "link": "https://antreprenorclub.ro/ce-ar-fi-daca-pentru-o-zi-am-privi-esecul-altfel",
-      "summary": "",
-      "published": "2026-09-24T11:38:57+00:00",
-      "published_human": "2026-09-24T11:38",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
       "title": "Cum funcționează consultanța financiară OVB",
       "link": "https://antreprenorclub.ro/cum-functioneaza-consultanta-financiara-ovb",
       "summary": "",
@@ -83,27 +75,35 @@
       "source": "https://antreprenorclub.ro/"
     },
     {
-      "title": "Mind your Business 2026: impactul BURNOUT-ului asupra economiei",
-      "link": "https://antreprenorclub.ro/mind-your-business-2026-impactul-burnout-ului-asupra-economiei",
-      "summary": "",
-      "published": "2026-08-28T11:49:38+00:00",
-      "published_human": "2026-08-28T11:49",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Distanța de siguranță în trafic. De ce câteva secunde în plus contează la frânare",
-      "link": "https://antreprenorclub.ro/distanta-de-siguranta-in-trafic-de-ce-cateva-secunde-in-plus-conteaza-la-franare",
-      "summary": "",
-      "published": "2026-08-26T08:22:00+00:00",
-      "published_human": "2026-08-26T08:22",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
       "title": "Materiale promoționale pentru companii mici: ce merită cu adevărat bugetul",
       "link": "https://antreprenorclub.ro/materiale-promotionale-pentru-companii-mici-ce-merita-cu-adevarat-bugetul",
       "summary": "",
       "published": "2026-08-20T04:47:25+00:00",
       "published_human": "2026-08-20T04:47",
+      "source": "https://antreprenorclub.ro/"
+    },
+    {
+      "title": "Cum transformi stocurile și echipamentele nefolosite în capital de lucru: ghid CSV.RO pentru firme",
+      "link": "https://antreprenorclub.ro/cum-transformi-stocurile-echipamentele-nefolosite-capital-de-lucru",
+      "summary": "Află cum inventariezi, grupezi, fotografiezi și prezinți stocurile sau echipamentele nefolosite pentru a atrage cumpărători potriviți.",
+      "published": "2026-08-14T09:39:26+00:00",
+      "published_human": "2026-08-14T09:39",
+      "source": "https://antreprenorclub.ro/"
+    },
+    {
+      "title": "Recuperarea după o operație laparoscopică: recomandări utile",
+      "link": "https://antreprenorclub.ro/recuperarea-dupa-o-operatie-laparoscopica-recomandari-utile",
+      "summary": "",
+      "published": "2026-07-31T08:32:01+00:00",
+      "published_human": "2026-07-31T08:32",
+      "source": "https://antreprenorclub.ro/"
+    },
+    {
+      "title": "Cele Mai Frecvente Greșeli SEO Pe Care Le Fac Afacerile Mici (Și Cum Le Repari)",
+      "link": "https://antreprenorclub.ro/cele-mai-frecvente-greseli-seo-pe-care-le-fac-afacerile-mici-si-cum-le-repari",
+      "summary": "",
+      "published": "2026-07-17T07:37:23+00:00",
+      "published_human": "2026-07-17T07:37",
       "source": "https://antreprenorclub.ro/"
     }
   ],

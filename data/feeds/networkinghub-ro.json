@@ -7,7 +7,7 @@
     "rss": "https://networkinghub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
   "status": "ok",
   "items": [
     {
@@ -43,14 +43,6 @@
       "source": "https://networkinghub.ro/"
     },
     {
-      "title": "Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor",
-      "link": "https://networkinghub.ro/premiera-in-romania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor",
-      "summary": "",
-      "published": "2026-09-24T10:29:17+00:00",
-      "published_human": "2026-09-24T10:29",
-      "source": "https://networkinghub.ro/"
-    },
-    {
       "title": "FONDUL SOCIAL EUROPEAN+ (FSE+)Programul Incluziune și Demnitate Socială (PIDS) 2021-2027",
       "link": "https://networkinghub.ro/fondul-social-european-fseprogramul-incluziune-si-demnitate-sociala-pids-2021-2027",
       "summary": "",
@@ -75,22 +67,6 @@
       "source": "https://networkinghub.ro/"
     },
     {
-      "title": "ecomTEAM 2026: Evenimentul care reunește între 16-18 septembrie comunitatea de eCommerce la Brașov",
-      "link": "https://networkinghub.ro/ecomteam-2026-evenimentul-care-reuneste-intre-16-18-septembrie-comunitatea-de-ecommerce-la-brasov",
-      "summary": "",
-      "published": "2026-08-31T12:07:34+00:00",
-      "published_human": "2026-08-31T12:07",
-      "source": "https://networkinghub.ro/"
-    },
-    {
-      "title": "Mind your Business 2026: impactul BURNOUT-ului asupra economiei",
-      "link": "https://networkinghub.ro/mind-your-business-2026-impactul-burnout-ului-asupra-economiei",
-      "summary": "",
-      "published": "2026-08-28T11:49:38+00:00",
-      "published_human": "2026-08-28T11:49",
-      "source": "https://networkinghub.ro/"
-    },
-    {
       "title": "Cum compari două oferte de servicii locale fără să alegi doar după preț",
       "link": "https://networkinghub.ro/cum-compari-oferte-servicii-locale-fara-sa-alegi-doar-dupa-pret",
       "summary": "Află cum compari corect două oferte de servicii locale după experiență, condiții, materiale, garanție, termen și cost total, nu doar după preț.",
@@ -104,6 +80,30 @@
       "summary": "",
       "published": "2026-08-04T13:44:40+00:00",
       "published_human": "2026-08-04T13:44",
+      "source": "https://networkinghub.ro/"
+    },
+    {
+      "title": "De ce siguranța emoțională a copilului tău depinde de un mediu care îi permite să exploreze liber",
+      "link": "https://networkinghub.ro/de-ce-siguranta-emotionala-a-copilului-tau-depinde-de-un-mediu-care-ii-permite-sa-exploreze-liber",
+      "summary": "",
+      "published": "2026-07-30T07:01:42+00:00",
+      "published_human": "2026-07-30T07:01",
+      "source": "https://networkinghub.ro/"
+    },
+    {
+      "title": "Recondiționare sau înlocuire? Când merită reparat un hidromotor și când este o investiție pierdută",
+      "link": "https://networkinghub.ro/reconditionare-sau-inlocuire-cand-merita-reparat-un-hidromotor-si-cand-este-o-investitie-pierduta",
+      "summary": "",
+      "published": "2026-07-20T19:38:32+00:00",
+      "published_human": "2026-07-20T19:38",
+      "source": "https://networkinghub.ro/"
+    },
+    {
+      "title": "Vinul dulce se servește doar la desert? Asocieri care schimbă complet perspectiva",
+      "link": "https://networkinghub.ro/vinul-dulce-se-serveste-doar-la-desert-asocieri-care-schimba-complet-perspectiva",
+      "summary": "",
+      "published": "2026-07-20T19:37:48+00:00",
+      "published_human": "2026-07-20T19:37",
       "source": "https://networkinghub.ro/"
     }
   ],

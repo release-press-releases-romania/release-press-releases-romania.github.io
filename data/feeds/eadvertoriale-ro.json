@@ -7,8 +7,49 @@
     "rss": "https://eadvertoriale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Advertorial SEO sau articol de blog: ce alegi și când",
+      "link": "https://eadvertoriale.ro/blog/advertorial-seo-sau-articol-de-blog",
+      "summary": "Advertorialul SEO, pe alt site, față de articolul de pe propriul blog: ce aduce fiecare, cât costă, cât control ai și cum le combini.",
+      "published": "2026-11-12T09:00:00+00:00",
+      "published_human": "2026-11-12T09:00",
+      "source": "https://eadvertoriale.ro/"
+    },
+    {
+      "title": "Exemple de advertoriale: clasic, SEO, comunicat și brand",
+      "link": "https://eadvertoriale.ro/blog/exemple-advertoriale",
+      "summary": "Exemple de advertoriale: clasic, SEO, comunicat de presă și mențiune de brand, fiecare explicat pe părți: eticheta, titlul, ancora și locul firmei.",
+      "published": "2026-11-12T09:00:00+00:00",
+      "published_human": "2026-11-12T09:00",
+      "source": "https://eadvertoriale.ro/"
+    },
+    {
+      "title": "SEO off-page și link building — pe scurt, fără promisiuni magice",
+      "link": "https://eadvertoriale.ro/blog/seo-off-page-link-building",
+      "summary": "SEO off-page și link building: ce înseamnă, când folosești advertoriale vs comunicate vs articole SEO, relevanță față de pagina țintă. Partener recomandat e-agentie.ro pentru rețea și platformă.",
+      "published": "2026-04-11T00:00:00+00:00",
+      "published_human": "2026-04-11T00:00",
+      "source": "https://eadvertoriale.ro/"
+    },
+    {
+      "title": "Comunicat de presă gratuit sau advertorial plătit: ce alegi",
+      "link": "https://eadvertoriale.ro/blog/comunicate-de-presa-gratuite",
+      "summary": "Comunicat de presă gratuit sau advertorial plătit? Ce cer portalurile gratuite, ce primești în plus când plătești și cum alegi după obiectiv și buget.",
+      "published": "2026-04-11T00:00:00+00:00",
+      "published_human": "2026-04-11T00:00",
+      "source": "https://eadvertoriale.ro/"
+    },
+    {
+      "title": "Ce este un advertorial — definiție, tipuri, etichetare",
+      "link": "https://eadvertoriale.ro/blog/ce-este-un-advertorial",
+      "summary": "Ce este un advertorial: definiție clară, tipuri (clasic, SEO), când merită, beneficii, etichetare obligatorie. Articol sponsorizat, conținut plătit.",
+      "published": "2024-01-01T00:00:00+00:00",
+      "published_human": "2024-01-01T00:00",
+      "source": "https://eadvertoriale.ro/"
+    }
+  ],
   "social": []
 }

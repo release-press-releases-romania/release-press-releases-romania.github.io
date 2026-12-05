@@ -7,8 +7,89 @@
     "rss": "https://e-agentie.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-05T04:30:59.534277+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-05T14:31:46.105366+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Google Analytics 4 (GA4): ghid de configurare și rapoartele care contează",
+      "link": "https://e-agentie.ro/ghiduri/google-analytics-4",
+      "summary": "Ghid GA4: crearea proprietății, codul pe site, evenimentele și evenimentele-cheie, consimțământul, legătura cu Search Console și rapoartele de citit lunar.",
+      "published": "2026-11-12T21:48:26+00:00",
+      "published_human": "2026-11-12T21:48",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "Cum vinzi pe eMAG Marketplace: contul de vânzător, comisioanele și cum te găsesc cumpărătorii",
+      "link": "https://e-agentie.ro/ghiduri/cum-vinzi-pe-emag",
+      "summary": "Ce îți trebuie ca să vinzi pe eMAG Marketplace: forma juridică, contul de vânzător, comisioanele pe categorii și cum scrii produsele ca să apară în căutare.",
+      "published": "2026-11-12T12:09:40+00:00",
+      "published_human": "2026-11-12T12:09",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "Google Business Profile (Compania mea pe Google): cum îți adaugi firma pe Maps",
+      "link": "https://e-agentie.ro/ghiduri/compania-mea-pe-google",
+      "summary": "Cum îți adaugi firma pe Google Maps, pas cu pas: profilul companiei pe Google, verificarea, categoriile, programul, fotografiile și primele recenzii.",
+      "published": "2026-11-12T12:09:39+00:00",
+      "published_human": "2026-11-12T12:09",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "SEO, GEO, AEO și AIO: diferențele dintre ele și cu ce începi",
+      "link": "https://e-agentie.ro/ghiduri/seo-aeo-geo-diferente",
+      "summary": "SEO vs GEO vs AEO, pe înțeles: ce optimizează fiecare, unde apare rezultatul, cum îl măsori și cu ce începi când bugetul nu ajunge pentru toate trei.",
+      "published": "2026-11-12T12:09:39+00:00",
+      "published_human": "2026-11-12T12:09",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "WordPress sau platformă modernă: cum alegi pentru site-ul firmei",
+      "link": "https://e-agentie.ro/ghiduri/wordpress-sau-platforma-moderna",
+      "summary": "Când rămâi pe WordPress și când merită o platformă modernă: costul real, actualizările, viteza, securitatea, SEO-ul și ce verifici înainte să muți site-ul.",
+      "published": "2026-11-12T01:41:17+00:00",
+      "published_human": "2026-11-12T01:41",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "Sincronizarea stocurilor între magazinul online și ERP: cum eviți comenzile fără marfă",
+      "link": "https://e-agentie.ro/ghiduri/sincronizare-stocuri-magazin-erp",
+      "summary": "Cum sincronizezi stocul între ERP, magazinul online și marketplace-uri: sursa unică, frecvența, rezervările și erorile care duc la comenzi fără marfă.",
+      "published": "2026-11-12T01:41:17+00:00",
+      "published_human": "2026-11-12T01:41",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "llms.txt: ce este și cum îl faci pentru site-ul tău",
+      "link": "https://e-agentie.ro/ghiduri/ce-este-llms-txt",
+      "summary": "llms.txt e un fișier text care le arată modelelor AI paginile importante ale site-ului. Ce conține, cum îl faci în 6 pași și ce nu poate face.",
+      "published": "2026-11-12T01:41:17+00:00",
+      "published_human": "2026-11-12T01:41",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "e-Factura prin API: fluxul complet, limitele ANAF și erorile frecvente",
+      "link": "https://e-agentie.ro/ghiduri/e-factura-prin-api",
+      "summary": "Cum trimiți facturi în RO e-Factura prin API-ul ANAF: autorizarea OAuth, XML-ul UBL CIUS-RO, starea, descărcarea, limitele zilnice și erorile frecvente.",
+      "published": "2026-11-12T01:41:16+00:00",
+      "published_human": "2026-11-12T01:41",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "Advertoriale pentru magazin online: ce pagini promovezi",
+      "link": "https://e-agentie.ro/ghiduri/advertoriale-pentru-magazin-online",
+      "summary": "Ce pagini din magazinul online merită promovate prin advertoriale, ce ancore alegi și când advertorialele nu sunt încă prima prioritate a magazinului.",
+      "published": "2026-03-16T09:00:00+00:00",
+      "published_human": "2026-03-16T09:00",
+      "source": "https://e-agentie.ro/"
+    },
+    {
+      "title": "Servicii de advertoriale pentru site-uri din SUA: promovare în România pe site-uri .ro",
+      "link": "https://e-agentie.ro/ghiduri/servicii-advertoriale-pentru-site-uri-din-sua-in-romania",
+      "summary": "Află cum promovezi în România un site sau o companie din SUA prin advertoriale pe site-uri .ro și cum estimezi costul per articol într-o campanie locală.",
+      "published": "2025-03-15T09:00:00+00:00",
+      "published_human": "2025-03-15T09:00",
+      "source": "https://e-agentie.ro/"
+    }
+  ],
   "social": []
 }
