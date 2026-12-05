@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:57:52 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 14:57:52 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:39:26 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 23:39:26 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate</title>
+      <link>https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate</link>
+      <description><![CDATA[From Dobrogea News: Asociația Îngerașul Copiilor lansează un apel public pentru susținerea terapiilor de recuperare ale unui copil cu dizabilități. Costurile pentru terapii, cazare, transport și hrană ajung la aproximativ 15.000 de lei lunar. Orice donație contribuie la continuitatea recuperării și la oferirea unei șan]]></description>
+      <pubDate>Sat, 05 Dec 2026 15:52:53 +0000</pubDate>
+      <author>Dobrogea News (https://release-press-releases-romania.github.io/publisher/dobrogea-news-ro/)</author>
+      <dc:creator>Dobrogea News</dc:creator>
+      <dc:date>2026-12-05T15:52:53+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">News &amp; Society</category>
+      <guid isPermaLink="true">https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/dobrogea-news-ro/">Dobrogea News</source>
+      <content:encoded><![CDATA[From Dobrogea News: Asociația Îngerașul Copiilor lansează un apel public pentru susținerea terapiilor de recuperare ale unui copil cu dizabilități. Costurile pentru terapii, cazare, transport și hrană ajung la aproximativ 15.000 de lei lunar. Orice donație contribuie la continuitatea recuperării și la oferirea unei șan]]></content:encoded>
+      <comments>https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate#comments</comments>
+    </item>
     <item>
       <title>Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone</title>
       <link>https://universultech.ro/multisplit-daikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/</link>
@@ -492,19 +506,6 @@
       <guid isPermaLink="true">https://dobrogea-news.ro/permis-delta-dunarii-cat-costa-cine-plateste-si-de-unde-il-cumperi</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/dobrogea-news-ro/">Dobrogea News</source>
       <comments>https://dobrogea-news.ro/permis-delta-dunarii-cat-costa-cine-plateste-si-de-unde-il-cumperi#comments</comments>
-    </item>
-    <item>
-      <title>Acvariul din Tulcea, la Centrul Muzeal Eco-Turistic Delta Dunării: program și bilete</title>
-      <link>https://dobrogea-news.ro/acvariul-din-tulcea-centrul-muzeal-eco-turistic-program-si-bilete</link>
-      <description><![CDATA[From Dobrogea News: Acvariul din Tulcea, la Centrul Muzeal Eco-Turistic Delta Dunării: adresa, programul, prețul biletelor în 2026 și ce specii de pești vezi.]]></description>
-      <pubDate>Thu, 26 Nov 2026 15:50:25 +0000</pubDate>
-      <author>Dobrogea News (https://release-press-releases-romania.github.io/publisher/dobrogea-news-ro/)</author>
-      <dc:creator>Dobrogea News</dc:creator>
-      <dc:date>2026-11-26T15:50:25+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">News &amp; Society</category>
-      <guid isPermaLink="true">https://dobrogea-news.ro/acvariul-din-tulcea-centrul-muzeal-eco-turistic-program-si-bilete</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/dobrogea-news-ro/">Dobrogea News</source>
-      <comments>https://dobrogea-news.ro/acvariul-din-tulcea-centrul-muzeal-eco-turistic-program-si-bilete#comments</comments>
     </item>
     <item>
       <title>Hârlău și Cotnari: Curtea Domnească, bisericile domnitorilor și Schola Latina</title>
