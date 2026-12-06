@@ -7,9 +7,25 @@
     "rss": "https://e-advertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-06T04:03:27.161503+00:00",
+  "updated_at": "2026-12-06T13:44:27.611024+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Viitorul SEO: ce se schimbă când răspunsurile vin din AI",
+      "link": "https://e-advertorial.ro/ghiduri/viitorul-seo",
+      "summary": "Viitorul SEO în era AI Overviews și AI Mode: ce rămâne la fel, ce se schimbă, ce rol mai au linkurile și ce măsori de acum în Search Console.",
+      "published": "2026-12-06T09:24:51+00:00",
+      "published_human": "2026-12-06T09:24",
+      "source": "https://e-advertorial.ro/"
+    },
+    {
+      "title": "Costul unui link dintr-un advertorial: cum îl calculezi și cum compari ofertele",
+      "link": "https://e-advertorial.ro/ghiduri/cost-link-advertorial-calcul",
+      "summary": "Cum calculezi costul real al unui link dintr-un advertorial SEO: publicare, redactare și taxe, împărțite la linkurile care rămân. Plus cum compari ofertele.",
+      "published": "2026-12-06T09:23:38+00:00",
+      "published_human": "2026-12-06T09:23",
+      "source": "https://e-advertorial.ro/"
+    },
     {
       "title": "Tehnici de copywriting, cu exemple înainte și după",
       "link": "https://e-advertorial.ro/ghiduri/tehnici-de-copywriting",
@@ -88,22 +104,6 @@
       "summary": "Cum distribui advertorialele în media mix fără riscuri: canale, procente, UTM, republish corect, calendar 30–90 zile, KPI și checklist de implementare.",
       "published": "2025-08-20T07:48:06+00:00",
       "published_human": "2025-08-20T07:48",
-      "source": "https://e-advertorial.ro/"
-    },
-    {
-      "title": "Pagini-hub pentru advertoriale: arhitectură și indexare",
-      "link": "https://e-advertorial.ro/ghiduri/pagini-hub-advertoriale-indexare",
-      "summary": "Află cum proiectezi pagini-hub pentru advertoriale ca să crești rata de indexare: arhitectură, interlinking, breadcrumbs, TOC și semnale on-page esențiale.",
-      "published": "2025-08-19T07:44:45+00:00",
-      "published_human": "2025-08-19T07:44",
-      "source": "https://e-advertorial.ro/"
-    },
-    {
-      "title": "Structura unui studiu de caz pentru advertoriale",
-      "link": "https://e-advertorial.ro/ghiduri/structura-studiu-de-caz-advertoriale",
-      "summary": "Structură completă de studiu de caz pentru advertoriale: date, metodă, KPI, Dovezi E-E-A-T, exemple numerice și template editabil pentru execuții rapide.",
-      "published": "2025-08-18T07:41:12+00:00",
-      "published_human": "2025-08-18T07:41",
       "source": "https://e-advertorial.ro/"
     }
   ],

@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@top",
     "rss": "https://social.5th.ro/@top.rss"
   },
-  "updated_at": "2026-12-06T04:03:27.161503+00:00",
+  "updated_at": "2026-12-06T13:44:27.611024+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Iubirea de lângă tine: de ce tot mai mulți români își caută perechea în orașul lor",
+      "link": "https://top15.ro/iubirea-de-langa-tine-de-ce-tot-mai-multi-romani-isi-cauta-perechea-in-orasul-lor",
+      "summary": "",
+      "published": "2026-12-06T06:45:07+00:00",
+      "published_human": "2026-12-06T06:45",
+      "source": "https://top15.ro/"
+    },
     {
       "title": "Soluții de climatizare interioară în 2026: 5 spații din casă și unitatea potrivită pentru fiecare",
       "link": "https://top15.ro/solutii-de-climatizare-interioara-in-2026-5-spatii-din-casa-si-unitatea-potrivita-pentru-fiecare",
@@ -99,14 +107,6 @@
       "summary": "Un anunț pentru produse folosite devine mai util când descrii exact ce vinzi, ce funcționează, ce lipsește și cum se face predarea.",
       "published": "2026-11-19T06:55:12+00:00",
       "published_human": "2026-11-19T06:55",
-      "source": "https://top15.ro/"
-    },
-    {
-      "title": "Cum identifici momentul în care publicul începe să ignore reclamele?",
-      "link": "https://top15.ro/cum-identifici-momentul-in-care-publicul-incepe-sa-ignore-reclamele",
-      "summary": "",
-      "published": "2026-11-01T10:31:00+00:00",
-      "published_human": "2026-11-01T10:31",
       "source": "https://top15.ro/"
     }
   ],

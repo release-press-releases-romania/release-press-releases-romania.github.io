@@ -7,9 +7,17 @@
     "rss": "https://advertorialpromovare.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-06T04:03:27.161503+00:00",
+  "updated_at": "2026-12-06T13:44:27.611024+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Tipuri de comunicate de presă: cum îl alegi pe cel potrivit",
+      "link": "https://advertorialpromovare.ro/tipuri-de-comunicate-de-presa",
+      "summary": "Tipuri de comunicate de presă: informativ, de eveniment, de lansare, de criză, de numire, de rezultate și de proiect. Când îl folosești și ce pui în lead.",
+      "published": "2026-12-06T09:28:13+00:00",
+      "published_human": "2026-12-06T09:28",
+      "source": "https://advertorialpromovare.ro/"
+    },
     {
       "title": "Cum trimiți un comunicat de presă și unde îl publici",
       "link": "https://advertorialpromovare.ro/cum-trimiti-un-comunicat-de-presa",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-05-14T05:08:08+00:00",
       "published_human": "2026-05-14T05:08",
-      "source": "https://advertorialpromovare.ro/"
-    },
-    {
-      "title": "Cele mai bune zone din București pentru o locuință modernă: unde merită să cumperi",
-      "link": "https://advertorialpromovare.ro/cele-mai-bune-zone-din-bucuresti-pentru-o-locuinta-moderna-unde-merita-sa-cumperi",
-      "summary": "",
-      "published": "2026-05-12T18:07:00+00:00",
-      "published_human": "2026-05-12T18:07",
       "source": "https://advertorialpromovare.ro/"
     }
   ],

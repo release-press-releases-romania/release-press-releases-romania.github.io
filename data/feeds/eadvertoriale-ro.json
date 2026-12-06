@@ -7,9 +7,17 @@
     "rss": "https://eadvertoriale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-06T04:03:27.161503+00:00",
+  "updated_at": "2026-12-06T13:44:27.611024+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Advertorial sau editorial: cum le deosebești într-o publicație",
+      "link": "https://eadvertoriale.ro/blog/advertorial-sau-editorial",
+      "summary": "Advertorial sau editorial? Editorialul îl decide redacția, fără plată; advertorialul e plătit de o firmă și marcat ca publicitate. Vezi cum le deosebești.",
+      "published": "2026-12-06T09:23:07+00:00",
+      "published_human": "2026-12-06T09:23",
+      "source": "https://eadvertoriale.ro/"
+    },
     {
       "title": "Advertorial SEO sau articol de blog: ce alegi și când",
       "link": "https://eadvertoriale.ro/blog/advertorial-seo-sau-articol-de-blog",
