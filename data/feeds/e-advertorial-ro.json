@@ -7,9 +7,17 @@
     "rss": "https://e-advertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-06T13:44:27.611024+00:00",
+  "updated_at": "2026-12-06T21:58:15.914619+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Structura unui site pentru SEO: categorii, pagini-pilon și linkuri interne",
+      "link": "https://e-advertorial.ro/ghiduri/structura-site-seo",
+      "summary": "Structura unui site pentru SEO: trei niveluri, pagini-pilon, linkuri interne, cum o verifici în Search Console și unde trimiți linkurile din advertoriale.",
+      "published": "2026-12-06T18:01:58+00:00",
+      "published_human": "2026-12-06T18:01",
+      "source": "https://e-advertorial.ro/"
+    },
     {
       "title": "Viitorul SEO: ce se schimbă când răspunsurile vin din AI",
       "link": "https://e-advertorial.ro/ghiduri/viitorul-seo",
@@ -96,14 +104,6 @@
       "summary": "Politici editoriale și disclosure corect pentru advertoriale: transparență, E-E-A-T, etichetare, schema, exemple și template-uri conforme în 2025.",
       "published": "2025-08-21T07:53:09+00:00",
       "published_human": "2025-08-21T07:53",
-      "source": "https://e-advertorial.ro/"
-    },
-    {
-      "title": "Media mix pentru advertoriale: distribuția pe canale",
-      "link": "https://e-advertorial.ro/ghiduri/media-mix-advertoriale-distributie-pe-canale",
-      "summary": "Cum distribui advertorialele în media mix fără riscuri: canale, procente, UTM, republish corect, calendar 30–90 zile, KPI și checklist de implementare.",
-      "published": "2025-08-20T07:48:06+00:00",
-      "published_human": "2025-08-20T07:48",
       "source": "https://e-advertorial.ro/"
     }
   ],
