@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:47:03 +0000</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 23:47:03 +0000</pubDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:23:02 +0000</lastBuildDate>
+    <pubDate>Mon, 07 Dec 2026 05:23:02 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Spații sociale pe șantier: ce prevezi pentru muncitori</title>
+      <link>https://arta-constructiilor.ro/tarife-inchiriere-containere-modulare/</link>
+      <description><![CDATA[From Arta Constructiilor: Spațiile pentru muncitori se planifică odată cu organizarea șantierului, nu după ce lucrarea a început. Un vestiar lipsă, un grup sanitar prea mic sau un loc de luat masa improvizat încetinesc echipa și pot crea probleme la un control. Mai jos găsești ce trebuie prevăzut, cum dimensionezi spațiile și cum alegi între construcția provizorie și închiriere. Ce spune cadrul legal pentru șantierele t...]]></description>
+      <pubDate>Mon, 07 Dec 2026 05:17:00 +0000</pubDate>
+      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
+      <dc:creator>Arta Constructiilor</dc:creator>
+      <dc:date>2026-12-07T05:17:00+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://arta-constructiilor.ro/tarife-inchiriere-containere-modulare/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
+      <content:encoded><![CDATA[From Arta Constructiilor: Spațiile pentru muncitori se planifică odată cu organizarea șantierului, nu după ce lucrarea a început. Un vestiar lipsă, un grup sanitar prea mic sau un loc de luat masa improvizat încetinesc echipa și pot crea probleme la un control. Mai jos găsești ce trebuie prevăzut, cum dimensionezi spațiile și cum alegi între construcția provizorie și închiriere. Ce spune cadrul legal pentru șantierele t...]]></content:encoded>
+      <comments>https://arta-constructiilor.ro/tarife-inchiriere-containere-modulare/#comments</comments>
+    </item>
     <item>
       <title>Cum redactăm mesaje informative fără promisiuni care induc în eroare</title>
       <link>https://topcomunicate.ro/mesaje-informative-fara-promisiuni</link>
@@ -276,20 +290,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/icomunicat-ro/">iComunicat</source>
       <content:encoded><![CDATA[From iComunicat: Ai găsit o casă pe care vrei să o cumperi, ai moștenit un teren sau vrei să verifici situația juridică a unui imobil, dar nu cunoști numărul cadastral? Este o situație destul de frecventă, mai ales în cazul proprietăților vechi, al terenurilor moștenite sau al imobilelor pentru care nu mai există toate documentele. Numărul cadastral este unul dintre cele mai importante elemente de identificare ...]]></content:encoded>
       <comments>https://icomunicat.ro/2026/12/02/numarul-cadastral-dupa-adresa/#comments</comments>
-    </item>
-    <item>
-      <title>O casă nouă începe să prindă contur odată cu alegerea electrocasnicelor potrivite</title>
-      <link>https://arta-constructiilor.ro/electrocasnice-pentru-casa-noua/</link>
-      <description><![CDATA[From Arta Constructiilor: Mutarea într-o locuință nouă vine cu mult entuziasm, dar și cu o listă destul de lungă de lucruri care trebuie cumpărate. După alegerea mobilierului, amenajarea camerelor și stabilirea culorilor, apare o etapă la fel de importantă: utilarea casei. De la bucătărie până la baie și spațiile de depozitare, electrocasnicele sunt cele care fac diferența între o locuință frumoasă și una în care poți d...]]></description>
-      <pubDate>Tue, 01 Dec 2026 07:20:47 +0000</pubDate>
-      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
-      <dc:creator>Arta Constructiilor</dc:creator>
-      <dc:date>2026-12-01T07:20:47+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
-      <guid isPermaLink="true">https://arta-constructiilor.ro/electrocasnice-pentru-casa-noua/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
-      <content:encoded><![CDATA[From Arta Constructiilor: Mutarea într-o locuință nouă vine cu mult entuziasm, dar și cu o listă destul de lungă de lucruri care trebuie cumpărate. După alegerea mobilierului, amenajarea camerelor și stabilirea culorilor, apare o etapă la fel de importantă: utilarea casei. De la bucătărie până la baie și spațiile de depozitare, electrocasnicele sunt cele care fac diferența între o locuință frumoasă și una în care poți d...]]></content:encoded>
-      <comments>https://arta-constructiilor.ro/electrocasnice-pentru-casa-noua/#comments</comments>
     </item>
     <item>
       <title>COMUNICAT DE PRESĂ</title>
