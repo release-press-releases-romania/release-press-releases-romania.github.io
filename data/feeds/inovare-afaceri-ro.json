@@ -7,9 +7,17 @@
     "rss": "https://inovare-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce este EY Entrepreneur of The Year și de ce contează competiția pentru antreprenoriatul românesc",
+      "link": "https://inovare-afaceri.ro/ey-entrepreneur-of-the-year-romania/",
+      "summary": "Programul EY Entrepreneur of the Year recunoaste performanta antreprenoriala si conecteaza fondatorii la o comunitate internationala de business. Articolul Ce este EY Entrepreneur of The Year și de ce contează competiția pentru antreprenoriatul românesc apare prima dată în Inovare Afaceri .",
+      "published": "2026-12-07T15:41:43+00:00",
+      "published_human": "2026-12-07T15:41",
+      "source": "https://inovare-afaceri.ro/"
+    },
     {
       "title": "La ce vârstă începi planul de pensie? Consultanții OVB explică ce se schimbă cu fiecare an de amânare",
       "link": "https://inovare-afaceri.ro/varsta-plan-de-pensie-ovb/",
@@ -96,14 +104,6 @@
       "summary": "Descopera metodele de cumparare a afacerilor la cheie, de la tranzactii directe pana la licitatii, si ce aspecte legale influenteaza preluarea. Articolul Ce sunt afacerile la cheie și metode utile de a cumpăra una apare prima dată în Inovare Afaceri .",
       "published": "2026-10-23T06:48:31+00:00",
       "published_human": "2026-10-23T06:48",
-      "source": "https://inovare-afaceri.ro/"
-    },
-    {
-      "title": "Așa a fost la Her Space Festival Romania – Tinerețe fără Bătrânețe?",
-      "link": "https://inovare-afaceri.ro/asa-a-fost-la-her-space-festival-romania-tinerete-fara-batranete/",
-      "summary": "Două zile &#238;n căutarea unor răspunsuri reale despre sănătate și vitalitate Pe 10 și 11 octombrie, la deGalben, București, cea de-a cincea ediție a Her Space Festival Romania a adus &#238;mpreună medici, cercetători, jurnaliști, antreprenori și participante dornice să privească sănătatea dincolo de mituri, soluții rapide și promisiuni despre tinerețe fără sf&#226;rșit. Sub tema &#8222;Tinerețe [&#8230;] Articolul Așa a fost la Her Space Festival Romania &#8211; Tinerețe fără Bătrânețe? apare prima dată în Inovare Afaceri .",
-      "published": "2026-10-16T09:21:23+00:00",
-      "published_human": "2026-10-16T09:21",
       "source": "https://inovare-afaceri.ro/"
     }
   ],

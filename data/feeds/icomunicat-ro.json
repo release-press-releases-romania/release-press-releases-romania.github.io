@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Dosarul prețurilor de transfer: ce presupune colaborarea cu EY România și când este justificată investiția",
+      "link": "https://icomunicat.ro/2026/12/07/dosarul-preturilor-de-transfer-ey/",
+      "summary": "Descopera livrabilele concrete ale colaborarii cu EY Romania, factorii care influenteaza costurile si criteriile de alegere a furnizorului potrivit. Articolul Dosarul prețurilor de transfer: ce presupune colaborarea cu EY România și când este justificată investiția apare prima dată în iComunicat .",
+      "published": "2026-12-07T15:41:44+00:00",
+      "published_human": "2026-12-07T15:41",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa",
       "link": "https://icomunicat.ro/2026/12/02/numarul-cadastral-dupa-adresa/",
@@ -80,14 +88,6 @@
       "summary": "Descopera 7 reguli practice pentru a asigura un drum sigur cu copiii in toamna, de la verificarea masinii la imbracaminte in straturi. Articolul Drumuri de toamnă cu copiii: 7 reguli de siguranță pe vreme rea apare prima dată în iComunicat .",
       "published": "2026-10-19T14:21:50+00:00",
       "published_human": "2026-10-19T14:21",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Listara.ro, platformă românească de anunțuri gratuite: peste 2.900 de locuri de muncă publicate fără costuri",
-      "link": "https://icomunicat.ro/2026/10/19/listara-ro-platforma-romaneasca-de-anunturi-gratuite-peste-2-900-de-locuri-de-munca-publicate-fara-costuri/",
-      "summary": "Listel SRL anunță dezvoltarea Listara.ro (https://listara.ro), o platformă românească de anunțuri online unde persoanele fizice și firmele mici pot publica și căuta oferte fără taxe de listare pentru anunțurile de bază. Proiectul se adresează celor care caută o alternativă gratuită și simplă la marile piețe de anunțuri din România. Cea mai activă secțiune a platformei [&#8230;] Articolul Listara.ro, platformă românească de anunțuri gratuite: peste 2.900 de locuri de muncă publicate fără costuri apare prima dată în iComunicat .",
-      "published": "2026-10-19T09:34:40+00:00",
-      "published_human": "2026-10-19T09:34",
       "source": "https://iComunicat.ro/"
     }
   ],

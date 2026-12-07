@@ -7,9 +7,17 @@
     "rss": "https://nutritie-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Vopsirea părului acasă: lucruri importante de știut pentru un rezultat uniform și sigur",
+      "link": "https://nutritie-sanatate.ro/vopsirea-parului-acasa/",
+      "summary": "Ghid practic pentru vopsirea parului acasa: alegerea nuantelor, testele de siguranta si ingrijirea corecta dupa aplicare. Articolul Vopsirea părului acasă: lucruri importante de știut pentru un rezultat uniform și sigur apare prima dată în Nutritie &amp; Sanatate .",
+      "published": "2026-12-07T14:01:37+00:00",
+      "published_human": "2026-12-07T14:01",
+      "source": "https://nutritie-sanatate.ro/"
+    },
     {
       "title": "„Aventuri fără gluten”, o poveste pentru copiii cu boala celiacă",
       "link": "https://nutritie-sanatate.ro/aventuri-fara-gluten-bianca-botezatu-carte-copii/",
@@ -96,14 +104,6 @@
       "summary": "În ultimii ani, ADHD a devenit un subiect tot mai prezent în conversațiile despre sănătatea... Articolul Pastila nu e soluția magică: ce înseamnă cu adevărat tratamentul pentru ADHD apare prima dată în Nutritie &amp; Sanatate .",
       "published": "2026-05-20T18:28:58+00:00",
       "published_human": "2026-05-20T18:28",
-      "source": "https://nutritie-sanatate.ro/"
-    },
-    {
-      "title": "De ce evită românii medicul dentist: bariere psihologice și cum pot fi depășite",
-      "link": "https://nutritie-sanatate.ro/de-ce-evita-romanii-medicul-dentist-bariere-psihologice-si-cum-pot-fi-depasite/",
-      "summary": "Statisticile europene plasează România printre țările cu cel mai scăzut procent de vizite regulate la... Articolul De ce evită românii medicul dentist: bariere psihologice și cum pot fi depășite apare prima dată în Nutritie &amp; Sanatate .",
-      "published": "2026-05-12T11:45:31+00:00",
-      "published_human": "2026-05-12T11:45",
       "source": "https://nutritie-sanatate.ro/"
     }
   ],

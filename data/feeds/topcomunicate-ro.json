@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@topcomunicate_ro",
     "rss": "https://social.5th.ro/@topcomunicate_ro.rss"
   },
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "I-am întrebat pe elevi cum arată viitorul cu AI | Peste 330 de elevi au răspuns prin jocuri create de ei",
+      "link": "https://topcomunicate.ro/330-de-elevi-viitor",
+      "summary": "Peste 330 de elevi din Romania au creat jocuri in Alice pentru a-si exprima viziunea despre viitorul cu AI. Descopera cum au abordat tema si ce au invatat.",
+      "published": "2026-12-07T12:15:34+00:00",
+      "published_human": "2026-12-07T12:15",
+      "source": "https://topcomunicate.ro/"
+    },
     {
       "title": "Cum redactăm mesaje informative fără promisiuni care induc în eroare",
       "link": "https://topcomunicate.ro/mesaje-informative-fara-promisiuni",
@@ -99,14 +107,6 @@
       "summary": "Minimum 300 de pomi fructiferi tradiționali vor fi plantați în Mălâncrav și Alma Vii, iar două livezi educative vor fi amenajate în Mălâncrav și Viscri, în",
       "published": "2026-11-12T12:37:20+00:00",
       "published_human": "2026-11-12T12:37",
-      "source": "https://topcomunicate.ro/"
-    },
-    {
-      "title": "Nenos Software: servicii cloud AWS care conectează arhitectura, performanța și administrarea infrastructurii",
-      "link": "https://topcomunicate.ro/nenos-software-servicii-cloud-aws",
-      "summary": "Afla cum Nenos Software structureaza arhitectura cloud AWS, migreaza aplicatiile si gestioneaza costurile pentru a sustine eficient procesele de business.",
-      "published": "2026-10-29T10:58:38+00:00",
-      "published_human": "2026-10-29T10:58",
       "source": "https://topcomunicate.ro/"
     }
   ],

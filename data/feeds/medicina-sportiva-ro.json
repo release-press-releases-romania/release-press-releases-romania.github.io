@@ -7,9 +7,17 @@
     "rss": "https://medicina-sportiva.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Masajul sportiv înainte și după antrenament: când și de ce este recomandat?",
+      "link": "https://medicina-sportiva.ro/masaj-sportiv-inainte-si-dupa-antrenament/",
+      "summary": "Masajul sportiv poate contribui la pregătirea musculaturii înainte de efort și la reducerea disconfortului muscular după antrenament. Descoperă diferențele dintre cele două abordări, beneficiile acestora și cum poți integra masajul sportiv într-o rutină echilibrată de antrenament și recuperare. Articolul Masajul sportiv înainte și după antrenament: când și de ce este recomandat? apare prima dată în Medicina Sportiva .",
+      "published": "2026-12-07T07:13:19+00:00",
+      "published_human": "2026-12-07T07:13",
+      "source": "https://medicina-sportiva.ro/"
+    },
     {
       "title": "Revenirea la sport după naștere: semne că planșeul pelvin are nevoie de atenție",
       "link": "https://medicina-sportiva.ro/revenirea-la-sport-dupa-nastere-semne-ca-planseul-pelvin-are-nevoie-de-atentie/",
@@ -72,14 +80,6 @@
       "summary": "Dacă te gândești să începi în videochat în Iași, unul dintre primele lucruri pe care... Articolul Opinii modele despre Viva Diva – unde găsești informațiile reale înainte să alegi un studio în Iași apare prima dată în Medicina Sportiva .",
       "published": "2026-06-08T08:47:49+00:00",
       "published_human": "2026-06-08T08:47",
-      "source": "https://medicina-sportiva.ro/"
-    },
-    {
-      "title": "Motion Clinic: recuperare medicală modernă pentru sportivi și persoane active",
-      "link": "https://medicina-sportiva.ro/motion-clinic-recuperare-medicala-sportivi/",
-      "summary": "Activitatea fizică este esențială pentru sănătate, dar vine uneori cu provocări. Durerile musculare, accidentările, suprasolicitarea... Articolul Motion Clinic: recuperare medicală modernă pentru sportivi și persoane active apare prima dată în Medicina Sportiva .",
-      "published": "2026-06-08T08:46:21+00:00",
-      "published_human": "2026-06-08T08:46",
       "source": "https://medicina-sportiva.ro/"
     }
   ],

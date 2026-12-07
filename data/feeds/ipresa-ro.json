@@ -7,9 +7,17 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Masina nu mai trage ca inainte? Cauza poate fi o componenta pe care multi soferi o ignora",
+      "link": "https://ipresa.ro/masina-nu-mai-trage-ca-inainte-cauza-poate-fi-o-componenta-pe-care-multi-soferi-o-ignora/",
+      "summary": "Pierderea puterii motorului, cresterea consumului de combustibil sau accelerarea neuniforma sunt probleme care ii determina pe multi soferi sa se gandeasca la defectiuni costisitoare. Turbina si sistemul de injectie se numara printre primele componente suspectate, insa cauza poate fi uneori mult mai simpla. Debitmetrul de aer este una dintre piesele care influenteaza direct functionarea motorului [&#8230;] Articolul Masina nu mai trage ca inainte? Cauza poate fi o componenta pe care multi soferi o ignora apare prima dată în iPresa .",
+      "published": "2026-12-07T09:07:16+00:00",
+      "published_human": "2026-12-07T09:07",
+      "source": "https://iPresa.ro/"
+    },
     {
       "title": "Zile libere legale in 2027: calendarul complet si minivacantele de planificat",
       "link": "https://ipresa.ro/zile-libere-legale-in-2027-calendarul-complet-si-minivacantele-de-planificat/",
@@ -80,14 +88,6 @@
       "summary": "Imagine: Nicolae Romanescu Park – Wikimedia Commons Craiova oferă un weekend în care poți combina parcurile, muzeele și plimbările prin centrul orașului. Dacă ai o zi în plus, poți explora și alte locuri din Dolj. Un itinerar simplu, cu câteva opriri alese dinainte, îți lasă timp să te bucuri de oraș și să adaptezi programul [&#8230;] Articolul Ce să vezi într-un weekend cultural în Craiova și o ieșire în județul Dolj apare prima dată în iPresa .",
       "published": "2026-10-13T14:35:50+00:00",
       "published_human": "2026-10-13T14:35",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Schimbare de job, mostenire, venit dublu: momentele in care un consultant OVB face diferenta, dincolo de marile decizii clasice",
-      "link": "https://ipresa.ro/schimbare-de-job-consultant-ovb/",
-      "summary": "Un nou job sau o mostenire schimba echilibrul bugetului. Un consultant OVB te sprijina sa compari veniturile, cheltuielile si protectiile existente pentru a lua decizii clare. Articolul Schimbare de job, mostenire, venit dublu: momentele in care un consultant OVB face diferenta, dincolo de marile decizii clasice apare prima dată în iPresa .",
-      "published": "2026-10-08T09:51:43+00:00",
-      "published_human": "2026-10-08T09:51",
       "source": "https://iPresa.ro/"
     }
   ],

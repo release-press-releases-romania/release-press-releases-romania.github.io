@@ -7,9 +7,25 @@
     "rss": "https://ghid-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum alegi o cremă hidratantă potrivită pentru corpul tău? Ghid după tipul de piele și nevoi",
+      "link": "https://ghid-sanatate.ro/alegere-crema-hidratanta-corp/",
+      "summary": "Descopera cum sa identifici nevoile pielii tale si sa selectezi textura corecta. Sfaturi practice pentru o hidratare eficienta zilnica. Articolul Cum alegi o cremă hidratantă potrivită pentru corpul tău? Ghid după tipul de piele și nevoi apare prima dată în Ghid Sanatate .",
+      "published": "2026-12-07T14:01:33+00:00",
+      "published_human": "2026-12-07T14:01",
+      "source": "https://ghid-sanatate.ro/"
+    },
+    {
+      "title": "Pielea uscată și sensibilă: cum o îngrijești corect",
+      "link": "https://ghid-sanatate.ro/ingrijirea-pielii-uscate/",
+      "summary": "Inveleste cum sa recunosti semnele de uscaciune si sensibilitate. Afla pasii unei rutine simple pentru a mentine confortul pielii in timp. Articolul Pielea uscată și sensibilă: cum o îngrijești corect apare prima dată în Ghid Sanatate .",
+      "published": "2026-12-07T11:53:33+00:00",
+      "published_human": "2026-12-07T11:53",
+      "source": "https://ghid-sanatate.ro/"
+    },
     {
       "title": "Ai diabet? Un control al ochilor îți poate proteja vederea pe termen lung",
       "link": "https://ghid-sanatate.ro/control-ochi-diabet-termen-lung/",
@@ -88,22 +104,6 @@
       "summary": "&#206;n spațiile publice, menținerea igienei &#238;n grupurile sanitare reprezintă o provocare constantă. Centrele comerciale, hotelurile,... Articolul De ce să alegi un capac WC automat cu senzor pentru toaletele publice apare prima dată în Ghid Sanatate .",
       "published": "2026-10-20T18:38:00+00:00",
       "published_human": "2026-10-20T18:38",
-      "source": "https://ghid-sanatate.ro/"
-    },
-    {
-      "title": "Arome de scorțișoară, fructe crocante și puțină magie de Halloween: descoperă bunătățile de toamnă de la Mixit",
-      "link": "https://ghid-sanatate.ro/arome-de-scortisoara-fructe-crocante-si-putina-magie-de-halloween-descopera-bunatatile-de-toamna-de-la-mixit/",
-      "summary": "Toamna vine cu propriile sale mici plăceri: aroma scorțișoarei, mere crocante, seri petrecute acasă și,... Articolul Arome de scorțișoară, fructe crocante și puțină magie de Halloween: descoperă bunătățile de toamnă de la Mixit apare prima dată în Ghid Sanatate .",
-      "published": "2026-10-19T07:32:49+00:00",
-      "published_human": "2026-10-19T07:32",
-      "source": "https://ghid-sanatate.ro/"
-    },
-    {
-      "title": "Mese pe fugă: ce poți face pentru o alimentație echilibrată",
-      "link": "https://ghid-sanatate.ro/alimentatie-echilibrata-pe-fuga/",
-      "summary": "Afla cum sa compui mese simple si hranitoare atunci cand ai putin timp. Ghid practic pentru o nutritie corecta in ritmul zilnic. Articolul Mese pe fugă: ce poți face pentru o alimentație echilibrată apare prima dată în Ghid Sanatate .",
-      "published": "2026-10-16T15:20:53+00:00",
-      "published_human": "2026-10-16T15:20",
       "source": "https://ghid-sanatate.ro/"
     }
   ],

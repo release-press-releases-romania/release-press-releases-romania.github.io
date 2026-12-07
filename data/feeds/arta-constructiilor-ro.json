@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@ArtaConstructiilor",
     "rss": "https://social.5th.ro/@ArtaConstructiilor.rss"
   },
-  "updated_at": "2026-12-07T03:37:36.466073+00:00",
+  "updated_at": "2026-12-07T15:48:40.924149+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Spații sociale pe șantier: ce prevezi pentru muncitori",
+      "link": "https://arta-constructiilor.ro/tarife-inchiriere-containere-modulare/",
+      "summary": "Vestiar, grup sanitar și loc de luat masa: cum planifici spațiile pentru muncitori înainte de a începe lucrarea. Articolul Spații sociale pe șantier: ce prevezi pentru muncitori apare prima dată în Arta Constructiilor .",
+      "published": "2026-12-07T05:17:00+00:00",
+      "published_human": "2026-12-07T05:17",
+      "source": "https://arta-constructiilor.ro/"
+    },
     {
       "title": "Panou de șantier fonduri europene: de ce îți trebuie două",
       "link": "https://arta-constructiilor.ro/panou-de-santier-fonduri-europene/",
@@ -76,17 +84,17 @@
       "published": "2026-11-19T09:47:15+00:00",
       "published_human": "2026-11-19T09:47",
       "source": "https://arta-constructiilor.ro/"
-    },
-    {
-      "title": "Legea 169/2026 schimbă regulile urmăririi comportării construcțiilor în România: ce trebuie să știe proprietarii și constructorii",
-      "link": "https://arta-constructiilor.ro/urmarirea-comportarii-constructiilor/",
-      "summary": "Noul cod impune urmarirea comportarii constructiilor in timp. Proprietarii din clasele CC2-CC4 au noi obligatii si sanctiuni. Articolul Legea 169/2026 schimbă regulile urmăririi comportării construcțiilor în România: ce trebuie să știe proprietarii și constructorii apare prima dată în Arta Constructiilor .",
-      "published": "2026-11-15T09:31:43+00:00",
-      "published_human": "2026-11-15T09:31",
-      "source": "https://arta-constructiilor.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@ArtaConstructiilor/117743328985000750",
+      "summary": "Vestiar, grup sanitar și loc de luat masa: cum planifici spațiile pentru muncitori înainte de a începe lucrarea. .... 🌐 https:// arta-constructiilor.ro/tarife- inchiriere-containere-modulare/",
+      "published": "2026-12-07T05:17:00+00:00",
+      "published_human": "2026-12-07T05:17",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@ArtaConstructiilor/117722474620326554",
@@ -173,14 +181,6 @@
       "summary": "Inveleste sa folosesti carotele diamantate pentru a executa gauri precise in marmura, granit si travertin. Afla cum eviti fisurarea placilor prin presiune controlata. .... 🌐 https:// arta-constructiilor.ro/carotel e-diamantate-gaurire-piatra/",
       "published": "2026-11-06T11:38:50+00:00",
       "published_human": "2026-11-06T11:38",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@ArtaConstructiilor/117568225156707082",
-      "summary": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și IlfovBucurești, 2 noiembrie 2026 – SudRezidențial.ro, împreună cu Credit24h.ro, Avalon România și cu susținerea URBANIS, anunță lansarea Black November 2026, una dintre cele .... 🌐 https:// arta-constructiilor.ro/sudrezi dential-lanseaza-black-november-2026-una-dintre-cele-mai-ample-campanii-de-reduceri-promotii-si-beneficii-imobiliare-din-bucuresti-si-i/",
-      "published": "2026-11-06T07:05:48+00:00",
-      "published_human": "2026-11-06T07:05",
       "source": "Mastodon"
     }
   ]
