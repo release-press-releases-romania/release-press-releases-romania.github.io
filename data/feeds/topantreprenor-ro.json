@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@topantreprenor",
     "rss": "https://social.5th.ro/@topantreprenor.rss"
   },
-  "updated_at": "2026-12-08T05:12:25.687932+00:00",
+  "updated_at": "2026-12-08T16:55:35.031356+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce scrii în descrierea firmei pe Google poate ajunge cuvânt cu cuvânt în răspunsul AI-ului",
+      "link": "https://topantreprenor.ro/descriere-firma-google",
+      "summary": "Din 1.558 de surse citate de AI-ul Google la căutări locale, 73,7% sunt profiluri de companie pe Google. Cum scrii descrierea ca AI-ul să te citeze corect.",
+      "published": "2026-12-08T11:18:45+00:00",
+      "published_human": "2026-12-08T11:18",
+      "source": "https://topantreprenor.ro/"
+    },
     {
       "title": "Cum câștigi încrederea clienților într-o nișă sensibilă",
       "link": "https://topantreprenor.ro/incredere-clienti-magazin-online-nisa-sensibila",
@@ -99,14 +107,6 @@
       "summary": "Pregatirea corecta a informatiilor si accesul la date scurteaza etapele de diagnostic si faciliteaza lucrul echipelor de service.",
       "published": "2026-10-27T04:42:04+00:00",
       "published_human": "2026-10-27T04:42",
-      "source": "https://topantreprenor.ro/"
-    },
-    {
-      "title": "Un interior îngrijit nu înseamnă doar scaune curate",
-      "link": "https://topantreprenor.ro/un-interior-ingrijit-nu-inseamna-doar-scaune-curate",
-      "summary": "",
-      "published": "2026-10-23T05:00:04+00:00",
-      "published_human": "2026-10-23T05:00",
       "source": "https://topantreprenor.ro/"
     }
   ],

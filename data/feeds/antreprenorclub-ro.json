@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-08T05:12:25.687932+00:00",
+  "updated_at": "2026-12-08T16:55:35.031356+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce scrii pe un banner? Exemple de texte pentru fiecare domeniu de activitate",
+      "link": "https://antreprenorclub.ro/exemple-de-texte-banner",
+      "summary": "Afla cum sa scrii un mesaj clar pe banner. Gasesti exemple de texte pentru service auto, florarie, fast food si constructii, gata de adaptat.",
+      "published": "2026-12-08T14:43:08+00:00",
+      "published_human": "2026-12-08T14:43",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Creare website București: 7 lucruri de verificat",
       "link": "https://antreprenorclub.ro/creare-website-bucuresti-7-lucruri-de-verificat",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-07-31T08:32:01+00:00",
       "published_human": "2026-07-31T08:32",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Cele Mai Frecvente Greșeli SEO Pe Care Le Fac Afacerile Mici (Și Cum Le Repari)",
-      "link": "https://antreprenorclub.ro/cele-mai-frecvente-greseli-seo-pe-care-le-fac-afacerile-mici-si-cum-le-repari",
-      "summary": "",
-      "published": "2026-07-17T07:37:23+00:00",
-      "published_human": "2026-07-17T07:37",
       "source": "https://antreprenorclub.ro/"
     }
   ],

@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@brasov",
     "rss": "https://social.5th.ro/@brasov.rss"
   },
-  "updated_at": "2026-12-08T05:12:25.687932+00:00",
+  "updated_at": "2026-12-08T16:55:35.031356+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pure Glow Cleaning: curățenie scări de bloc în Brașov",
+      "link": "https://brasov-azi.ro/pure-glow-curatenie-scari-de-bloc-brasov",
+      "summary": "Află cum pot asociațiile de proprietari din Brașov să stabilească un program de curățenie pentru scări de bloc și spațiile comune.",
+      "published": "2026-12-08T11:44:39+00:00",
+      "published_human": "2026-12-08T11:44",
+      "source": "https://brasov-azi.ro/"
+    },
     {
       "title": "Cum isi pot reduce soferii cheltuielile cu reparatiile auto fara sa faca rabat de la calitate",
       "link": "https://brasov-azi.ro/reducere-cheltuieli-reparatii-auto",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-06-24T07:10:43+00:00",
       "published_human": "2026-06-24T07:10",
-      "source": "https://brasov-azi.ro/"
-    },
-    {
-      "title": "Cum eviți problemele când răspunzi la anunțuri online",
-      "link": "https://brasov-azi.ro/cum-eviti-problemele-cand-raspunzi-la-anunturi-online",
-      "summary": "Află cum eviți problemele când răspunzi la anunțuri online, ce detalii verifici înainte de plată și cum comunici mai sigur cu vânzătorii.",
-      "published": "2026-06-17T11:55:16+00:00",
-      "published_human": "2026-06-17T11:55",
       "source": "https://brasov-azi.ro/"
     }
   ],

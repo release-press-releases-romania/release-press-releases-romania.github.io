@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@banat",
     "rss": "https://social.5th.ro/@banat.rss"
   },
-  "updated_at": "2026-12-08T05:12:25.687932+00:00",
+  "updated_at": "2026-12-08T16:55:35.031356+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum se joacă pe o podea LED la ANIMUS Arena, în Timișoara",
+      "link": "https://banat-news.ro/animus-arena-timisoara-jocuri-pe-podea-led",
+      "summary": "Descoperă ANIMUS Arena din Timișoara. Află cum decurge o sesiune de 40 de minute pe podeaua LED, câți jucători pot participa și cum rezervi.",
+      "published": "2026-12-08T14:55:54+00:00",
+      "published_human": "2026-12-08T14:55",
+      "source": "https://banat-news.ro/"
+    },
     {
       "title": "Excursii de o zi din Timișoara: lacuri, cascade, băi și munte",
       "link": "https://banat-news.ro/excursii-de-o-zi-din-timisoara-lacuri-cascade-si-munte",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2025-12-17T16:58:54+00:00",
       "published_human": "2025-12-17T16:58",
-      "source": "https://banat-news.ro/"
-    },
-    {
-      "title": "Confirmarea excelenței bănățene: O absolventă a Colegiului Național de Artă „Ion Vidu” domină scena la Vocea României",
-      "link": "https://banat-news.ro/confirmarea-excelentei-banatene-o-absolventa-a-colegiului-national-de-arta-ion-vidu-domina-scena-la-vocea-romaniei",
-      "summary": "",
-      "published": "2025-12-11T13:32:48+00:00",
-      "published_human": "2025-12-11T13:32",
       "source": "https://banat-news.ro/"
     }
   ],

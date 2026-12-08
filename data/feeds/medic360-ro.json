@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-08T05:12:25.687932+00:00",
+  "updated_at": "2026-12-08T16:55:35.031356+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Alcoolul de sărbători: cât rămâne în sânge a doua zi",
+      "link": "https://medic360.ro/alcoolul-de-sarbatori-cat-ramane-in-sange/",
+      "summary": "După o noapte de Revelion, alcoolul poate rămâne în sânge până la prânz, chiar dacă te simți treaz. Un calcul concret, ce face ficatul și ce nu grăbește eliminarea alcoolului. Articolul Alcoolul de sărbători: cât rămâne în sânge a doua zi apare prima dată în Medic 360 .",
+      "published": "2026-12-08T13:42:11+00:00",
+      "published_human": "2026-12-08T13:42",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Ficatul gras, tot mai frecvent la 30-40 de ani: cum se monitorizează, explicat de medicii Medikali",
       "link": "https://medic360.ro/monitorizare-ficat-gras-medicii/",
@@ -72,14 +80,6 @@
       "summary": "Descopera intervalul de timp recomandat intre extractie si implant dentar. Informatii despre riscurile amanaresului si optiunile de tratament. Articolul La cât timp după extracție pacientul poate beneficia de implant dentar și unde te programezi în sector 1 apare prima dată în Medic 360 .",
       "published": "2026-10-16T11:17:14+00:00",
       "published_human": "2026-10-16T11:17",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "GHK-Cu peptida de curpu: ce este peptida de cupru și ce știm despre rolul său în sănătatea pielii?",
-      "link": "https://medic360.ro/ghk-cu-peptida-de-curpu-ce-este-peptida-de-cupru-si-ce-stim-despre-rolul-sau-in-sanatatea-pielii/",
-      "summary": "Îngrijirea pielii și prevenirea semnelor îmbătrânirii au devenit subiecte tot mai importante în cercetarea dermatologică. Pe lângă ingredientele consacrate, precum&#8230; Articolul GHK-Cu peptida de curpu: ce este peptida de cupru și ce știm despre rolul său în sănătatea pielii? apare prima dată în Medic 360 .",
-      "published": "2026-10-13T14:26:13+00:00",
-      "published_human": "2026-10-13T14:26",
       "source": "https://medic360.ro/"
     }
   ],
