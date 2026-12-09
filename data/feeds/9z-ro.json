@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@9z",
     "rss": "https://social.5th.ro/@9z.rss"
   },
-  "updated_at": "2026-12-09T02:46:51.657058+00:00",
+  "updated_at": "2026-12-09T17:01:44.516046+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Programări servicii auto online: cum funcționează Veix",
+      "link": "https://9z.ro/programari-servicii-auto-online-veix",
+      "summary": "Programări servicii auto online la service, vulcanizare sau detailing: cu Veix vezi orele libere și prețurile și te programezi din telefon, gratuit.",
+      "published": "2026-12-09T15:08:01+00:00",
+      "published_human": "2026-12-09T15:08",
+      "source": "https://9z.ro/"
+    },
     {
       "title": "Bani înainte de sărbători: ce faci cu lucrurile nefolosite din casă",
       "link": "https://9z.ro/bani-inainte-de-sarbatori-lucruri-nefolosite-tarabix",
@@ -99,14 +107,6 @@
       "summary": "Ghid practic pentru părinții din România despre alegerea cărucioarelor europene 2-în-1 și 3-în-1 Mima Kids, Junama și Espiro.",
       "published": "2026-11-30T14:29:38+00:00",
       "published_human": "2026-11-30T14:29",
-      "source": "https://9z.ro/"
-    },
-    {
-      "title": "Podcast cultural LitterAM – un nou proiect la Focșani",
-      "link": "https://9z.ro/podcast-cultural-litteram",
-      "summary": "Un nou podcast cultural LitterAM debutează la Focșani. Scriitorul Adrian Matei îl are ca prim invitat pe actorul și regizorul Sorin Francu.",
-      "published": "2026-11-25T12:30:00+00:00",
-      "published_human": "2026-11-25T12:30",
       "source": "https://9z.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-09T02:46:51.657058+00:00",
+  "updated_at": "2026-12-09T17:01:44.516046+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
+      "link": "https://comunicatpresa.9z.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
+      "summary": "Asociația Kutumia a încheiat, în data de 24 noiembrie, seria de cursuri gratuite organizate în cadrul proiectului „Formare practică în fotografia comercială de",
+      "published": "2026-12-09T08:38:22+00:00",
+      "published_human": "2026-12-09T08:38",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Bingo Muzical - Te distrezi și faci bine",
       "link": "https://comunicatpresa.9z.ro/muzica-distractie-implicare-in-educatie",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-11-14T08:18:40+00:00",
       "published_human": "2026-11-14T08:18",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Sanctuarul NIMA, primul sanctuar din România, la 8 ani",
-      "link": "https://comunicatpresa.9z.ro/sanctuarul-nima-primul-din-romania-8-ani",
-      "summary": "Sanctuarul NIMA, primul sanctuar pentru animale din România, a împlinit 8 ani și îngrijește 140 de animăluțe salvate cu sprijinul donatorilor.",
-      "published": "2026-11-12T08:02:31+00:00",
-      "published_human": "2026-11-12T08:02",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

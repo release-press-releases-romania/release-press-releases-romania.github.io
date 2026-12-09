@@ -7,9 +7,17 @@
     "rss": "https://anuntimm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-09T02:46:51.657058+00:00",
+  "updated_at": "2026-12-09T17:01:44.516046+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Containere de vanzare: ghid pentru un spațiu comercial",
+      "link": "https://anuntimm.ro/containere-de-vanzare-ghid-achizitie-spatiu-comercial",
+      "summary": "Analizează cele mai importante criterii tehnice înainte de a alege containere de vanzare: grosimea tablei, izolația PUR, instalația electrică și livrarea.",
+      "published": "2026-12-09T08:19:26+00:00",
+      "published_human": "2026-12-09T08:19",
+      "source": "https://anuntimm.ro/"
+    },
     {
       "title": "Profil gratuit pentru meseriași și freelanceri | Portavoce",
       "link": "https://anuntimm.ro/profil-gratuit-meseriasi-freelanceri",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-17T16:58:54+00:00",
       "published_human": "2025-12-17T16:58",
-      "source": "https://anuntimm.ro/"
-    },
-    {
-      "title": "Pomi fructiferi: secretul unei grădini cu suflet și fructe delicioase",
-      "link": "https://anuntimm.ro/pomi-fructiferi-secretul-unei-gradini-cu-suflet-si-fructe-delicioase",
-      "summary": "",
-      "published": "2025-12-01T20:27:45+00:00",
-      "published_human": "2025-12-01T20:27",
       "source": "https://anuntimm.ro/"
     }
   ],
