@@ -10,9 +10,25 @@
     "url": "https://social.5th.ro/@banat",
     "rss": "https://social.5th.ro/@banat.rss"
   },
-  "updated_at": "2026-12-08T16:55:35.031356+00:00",
+  "updated_at": "2026-12-09T02:46:51.657058+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Extra Security lansează noul extrasecurity.ro: software, echipamente pentru spații publice și sisteme CCTV, într-un singur loc",
+      "link": "https://banat-news.ro/extra-security-lanseaza-extrasecurity-ro",
+      "summary": "Extra Security SRL din Timișoara lansează noul extrasecurity.ro: software legislativ și de risc, echipamente pentru spații publice și sisteme CCTV la cheie.",
+      "published": "2026-12-08T20:53:01+00:00",
+      "published_human": "2026-12-08T20:53",
+      "source": "https://banat-news.ro/"
+    },
+    {
+      "title": "Noul www.legistm.ro s-a lansat: legislație actualizată cu iLegis și unelte juridice gratuite",
+      "link": "https://banat-news.ro/lansare-noul-site-legistm",
+      "summary": "Noul www.legistm.ro reunește legislația actualizată din iLegis, peste 313.500 de acte, iLegis AI, JuristPro NEXT și unelte juridice gratuite.",
+      "published": "2026-12-08T20:38:03+00:00",
+      "published_human": "2026-12-08T20:38",
+      "source": "https://banat-news.ro/"
+    },
     {
       "title": "Cum se joacă pe o podea LED la ANIMUS Arena, în Timișoara",
       "link": "https://banat-news.ro/animus-arena-timisoara-jocuri-pe-podea-led",
@@ -91,22 +107,6 @@
       "summary": "",
       "published": "2026-03-31T15:49:29+00:00",
       "published_human": "2026-03-31T15:49",
-      "source": "https://banat-news.ro/"
-    },
-    {
-      "title": "SPC sau lemn natural? Află de aici cum să alegi parchetul ideal",
-      "link": "https://banat-news.ro/spc-sau-lemn-natural-afla-de-aici-cum-sa-alegi-parchetul-ideal",
-      "summary": "",
-      "published": "2026-03-31T15:35:40+00:00",
-      "published_human": "2026-03-31T15:35",
-      "source": "https://banat-news.ro/"
-    },
-    {
-      "title": "Cum postezi pe Mastodon doar din anumite categorii WordPress",
-      "link": "https://banat-news.ro/cum-postezi-pe-mastodon-doar-din-anumite-categorii-wordpress",
-      "summary": "",
-      "published": "2025-12-17T16:58:54+00:00",
-      "published_human": "2025-12-17T16:58",
       "source": "https://banat-news.ro/"
     }
   ],
