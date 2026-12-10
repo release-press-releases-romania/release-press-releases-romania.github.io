@@ -7,9 +7,17 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-09T17:01:44.516046+00:00",
+  "updated_at": "2026-12-10T06:58:38.944893+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum recunoști un suport complementar responsabil: criteriile propuse de Silviu Brînzoi",
+      "link": "https://comunicatpresa.9z.ro/cum-verifici-terapeut-complementar-silviu-brinzoi",
+      "summary": "Ce criterii propune Silviu Brînzoi pentru a verifica un terapeut complementar: autorizații, colaborare cu oncologul, evaluare după 30 de zile.",
+      "published": "2026-12-09T17:18:57+00:00",
+      "published_human": "2026-12-09T17:18",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
       "link": "https://comunicatpresa.9z.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
@@ -96,14 +104,6 @@
       "summary": "Fundatia COTE a incheiat proiectul de parteneriat civic la Iasi. Afla cum voluntariatul si mentoratul sprijina accesul la educatie pentru tineri.",
       "published": "2026-11-16T11:22:08+00:00",
       "published_human": "2026-11-16T11:22",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Manichiură fără lampă UV: ce avantaje și riscuri are tehnica Dip Powder pentru unghiile naturale",
-      "link": "https://comunicatpresa.9z.ro/manichiura-fara-lampa-uv-ce-avantaje-si-riscuri-are-tehnica-dip-powder-pentru-unghiile-naturale",
-      "summary": "",
-      "published": "2026-11-14T08:18:40+00:00",
-      "published_human": "2026-11-14T08:18",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],
