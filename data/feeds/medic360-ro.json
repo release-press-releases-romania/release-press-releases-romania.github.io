@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Primul consult la gastroenterolog: cum îți dai seama că ai ajuns la medicul potrivit",
+      "link": "https://medic360.ro/prim-consult-gastroenterolog-pregatire/",
+      "summary": "Descopera cum sa te pregatesti pentru un prim consult la gastroenterolog si ce intrebari sa pui pentru a pleca cu un plan clar de diagnostic si tratament. Articolul Primul consult la gastroenterolog: cum îți dai seama că ai ajuns la medicul potrivit apare prima dată în Medic 360 .",
+      "published": "2026-12-10T13:30:42+00:00",
+      "published_human": "2026-12-10T13:30",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Alcoolul de sărbători: cât rămâne în sânge a doua zi",
       "link": "https://medic360.ro/alcoolul-de-sarbatori-cat-ramane-in-sange/",
@@ -72,14 +80,6 @@
       "summary": "Descopera cum chirurgia robotica poate sprijini o recuperare mai rapida si ce criterii iau in considerare medicii la alegerea acestei tehnici. Articolul Precizie și recuperare accelerată prin chirurgia robotică asistată apare prima dată în Medic 360 .",
       "published": "2026-10-19T06:31:46+00:00",
       "published_human": "2026-10-19T06:31",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "La cât timp după extracție pacientul poate beneficia de implant dentar și unde te programezi în sector 1",
-      "link": "https://medic360.ro/implant-dentar-dupa-extractie-sector-1/",
-      "summary": "Descopera intervalul de timp recomandat intre extractie si implant dentar. Informatii despre riscurile amanaresului si optiunile de tratament. Articolul La cât timp după extracție pacientul poate beneficia de implant dentar și unde te programezi în sector 1 apare prima dată în Medic 360 .",
-      "published": "2026-10-16T11:17:14+00:00",
-      "published_human": "2026-10-16T11:17",
       "source": "https://medic360.ro/"
     }
   ],

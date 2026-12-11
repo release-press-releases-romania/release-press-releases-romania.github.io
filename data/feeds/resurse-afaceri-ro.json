@@ -7,9 +7,17 @@
     "rss": "https://resurse-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Platforma fintriks.com – o combinație între instrumente profesionale și o interfață ușor de utilizat",
+      "link": "https://resurse-afaceri.ro/platforma-fintriks-tranzactionare-online",
+      "summary": "Afla cum functioneaza platforma fintriks.com, cu acces la peste 250 de instrumente CFD, interfata intuitiva si securitate avansata pentru tranzactii.",
+      "published": "2026-12-10T18:35:32+00:00",
+      "published_human": "2026-12-10T18:35",
+      "source": "https://resurse-afaceri.ro/"
+    },
     {
       "title": "Garanția lucrării: ce păstrezi după o reparație",
       "link": "https://resurse-afaceri.ro/garantia-lucrarii-reparatie",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-14T07:32:14+00:00",
       "published_human": "2025-11-14T07:32",
-      "source": "https://resurse-afaceri.ro/"
-    },
-    {
-      "title": "Biletul zilei: ce este, cum îl construiești și ce așteptări să ai",
-      "link": "https://resurse-afaceri.ro/biletul-zilei-ce-este-cum-il-construiesti-si-ce-asteptari-sa-ai",
-      "summary": "",
-      "published": "2025-11-13T19:31:26+00:00",
-      "published_human": "2025-11-13T19:31",
       "source": "https://resurse-afaceri.ro/"
     }
   ],

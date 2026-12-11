@@ -7,9 +7,17 @@
     "rss": "https://recomandari-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Calprotectina din lichid sinovial LYFSTONE",
+      "link": "https://recomandari-medicale.ro/calprotectina-lichid-sinovial-lyfstone/",
+      "summary": "IRYO SYSTEMS introduce in Romania Lyfstone, un test rapid pentru masurarea calprotectinei din lichidul sinovial. Rezultatele sunt disponibile in aproximativ 15 minute, sprijinind diagnosticul infectiilor periprotetice. Articolul Calprotectina din lichid sinovial LYFSTONE apare prima dată în Recomandari Medicale .",
+      "published": "2026-12-10T10:16:30+00:00",
+      "published_human": "2026-12-10T10:16",
+      "source": "https://recomandari-medicale.ro/"
+    },
     {
       "title": "Ce rol au terapiile personalizate în tratamentul cancerului?",
       "link": "https://recomandari-medicale.ro/ce-rol-au-terapiile-personalizate-in-tratamentul-cancerului/",
@@ -96,14 +104,6 @@
       "summary": "Presbiopia afecteaza vederea de aproape dupa 40 de ani. Iti prezentam solutii pentru a gestiona simptomele si a reduce nevoia de corectie optica. Articolul Cum să gestionezi prezbiopia și ce soluții există pentru a scăpa de ochelarii de citit apare prima dată în Recomandari Medicale .",
       "published": "2026-10-05T07:51:30+00:00",
       "published_human": "2026-10-05T07:51",
-      "source": "https://recomandari-medicale.ro/"
-    },
-    {
-      "title": "Partenerii care fac posibil HER SPACE FESTIVAL ROMANIA – TINEREȚE FĂRĂ BĂTRÂNEȚE?",
-      "link": "https://recomandari-medicale.ro/partenerii-care-fac-posibil-her-space-festival-romania-tinerete-fara-batranete/",
-      "summary": "Tinerețe fără bătr&#226;nețe? HER SPACE FESTIVAL ROMANIA aduce &#238;mpreună medicina, știința și experiențele de viață Mai sunt doar c&#226;teva zile&#8230; Articolul Partenerii care fac posibil HER SPACE FESTIVAL ROMANIA – TINEREȚE FĂRĂ BĂTRÂNEȚE? apare prima dată în Recomandari Medicale .",
-      "published": "2026-10-05T03:23:58+00:00",
-      "published_human": "2026-10-05T03:23",
       "source": "https://recomandari-medicale.ro/"
     }
   ],

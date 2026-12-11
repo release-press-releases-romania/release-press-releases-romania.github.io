@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "MedFlow devine Medio: start-up-ul românesc de medtech intră în grupul Medio și aduce clinicilor private un marketplace de soluții digitale cu activare dintr-un singur clic",
+      "link": "https://doctorite.ro/medflow-intra-in-grupul-medio",
+      "summary": "MedFlow a fost preluat de grupul medio. Afla cum clinicile private acceseaza un marketplace digital cu activare rapida si testare gratuita de 90 de zile.",
+      "published": "2026-12-10T18:15:16+00:00",
+      "published_human": "2026-12-10T18:15",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Chimioterapia: ce este, cum se face și cât durează tratamentul",
       "link": "https://doctorite.ro/chimioterapie-ce-este-cum-se-face-cat-dureaza",
@@ -99,14 +107,6 @@
       "summary": "Ghid practic pentru părinți: cum periezi corect dinții de lapte, câtă pastă folosești și ce semne de dezvoltare merită discutate cu medicul.",
       "published": "2026-09-11T08:22:14+00:00",
       "published_human": "2026-09-11T08:22",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Ridurile de expresie versus ridurile statice: de ce tratamentul diferă?",
-      "link": "https://doctorite.ro/ridurile-de-expresie-versus-ridurile-statice-de-ce-tratamentul-difera",
-      "summary": "Ridurile fac parte din procesul natural de îmbătrânire a pielii, însă nu toate apar din aceleași motive și, implicit, nu toate răspund la aceleași metode de.",
-      "published": "2026-08-27T11:40:42+00:00",
-      "published_human": "2026-08-27T11:40",
       "source": "https://doctorite.ro/"
     }
   ],

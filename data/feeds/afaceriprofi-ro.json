@@ -10,7 +10,7 @@
     "url": "https://social.5th.ro/@AfaceriProfi",
     "rss": "https://social.5th.ro/@AfaceriProfi.rss"
   },
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
     {
@@ -19,6 +19,14 @@
       "summary": "Ce intră în abonamentul lunar de contabilitate pentru un SRL, cei patru factori care schimbă prețul și ce întrebi înainte să compari două oferte.",
       "published": "2026-12-10T03:04:53+00:00",
       "published_human": "2026-12-10T03:04",
+      "source": "https://afaceriprofi.ro/"
+    },
+    {
+      "title": "Alegeri inteligente pentru un stil de viață modern",
+      "link": "https://afaceriprofi.ro/alegeri-inteligente-stil-de-viata",
+      "summary": "Afla cum alegi mobilierul potrivit, periuta electrica corecta si piese auto compatibile pentru un stil de viata echilibrat si sigur.",
+      "published": "2026-12-09T18:20:00+00:00",
+      "published_human": "2026-12-09T18:20",
       "source": "https://afaceriprofi.ro/"
     },
     {
@@ -99,14 +107,6 @@
       "summary": "Afla cand este obligatoriu certificat energetic, ce cladiri sunt scutite de acest document si care sunt exceptiile legale pentru proprietari.",
       "published": "2026-09-29T17:36:06+00:00",
       "published_human": "2026-09-29T17:36",
-      "source": "https://afaceriprofi.ro/"
-    },
-    {
-      "title": "Ce conține certificatul energetic și cum îl citiți",
-      "link": "https://afaceriprofi.ro/citesti-certificat-energetic",
-      "summary": "Aflati cum sa cititi corect un certificat energetic, de la clasa A+ pana la G, consumul de energie si recomandarile auditorului pentru eficientizarea.",
-      "published": "2026-09-29T17:32:51+00:00",
-      "published_human": "2026-09-29T17:32",
       "source": "https://afaceriprofi.ro/"
     }
   ],

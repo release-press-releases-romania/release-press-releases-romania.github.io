@@ -7,9 +7,17 @@
     "rss": "https://sanatate-mentala.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "10 sfaturi utile pentru dinți și gingii sănătoase",
+      "link": "https://sanatate-mentala.ro/sfaturi-dinti-si-gingii-sanatoase/",
+      "summary": "Descopera 10 masuri practice pentru o igiena orala eficienta, de la periaj la controalele regulate la medicul dentist. Articolul 10 sfaturi utile pentru dinți și gingii sănătoase apare prima dată în Sanatate Mentala .",
+      "published": "2026-12-10T13:24:42+00:00",
+      "published_human": "2026-12-10T13:24",
+      "source": "https://sanatate-mentala.ro/"
+    },
     {
       "title": "Mai puține obstacole pentru părinți, mai multe șanse pentru copii grav bolnavi",
       "link": "https://sanatate-mentala.ro/parinti-sprijin-copii-boli-grave/",
@@ -96,14 +104,6 @@
       "summary": "Uneori, cele mai sincere conversații apar din propriul fotoliu, cu o cană de cafea lângă... Articolul De ce unii oameni se deschid mai repede în terapia online decât în cabinet? apare prima dată în Sanatate Mentala .",
       "published": "2026-06-10T13:03:22+00:00",
       "published_human": "2026-06-10T13:03",
-      "source": "https://sanatate-mentala.ro/"
-    },
-    {
-      "title": "Kinetoterapia în sarcină: beneficii, indicații și contraindicații",
-      "link": "https://sanatate-mentala.ro/kinetoterapia-in-sarcina-beneficii-indicatii-si-contraindicatii/",
-      "summary": "În timpul celor nouă luni de sarcină în corpul femeii se întâmplă numeroase transformări fiziologice... Articolul Kinetoterapia în sarcină: beneficii, indicații și contraindicații apare prima dată în Sanatate Mentala .",
-      "published": "2026-05-19T12:33:49+00:00",
-      "published_human": "2026-05-19T12:33",
       "source": "https://sanatate-mentala.ro/"
     }
   ],

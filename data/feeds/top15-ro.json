@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@top",
     "rss": "https://social.5th.ro/@top.rss"
   },
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Acasă de sărbători: ghid pentru românii din diaspora care vin în București",
+      "link": "https://top15.ro/cazare-bucuresti-sarbatori-diaspora",
+      "summary": "Cand romanii din diaspora revin in Bucuresti pentru sarbatorile de Craciun, aici gasesti un ghid pentru a petrece o seara in oras.",
+      "published": "2026-12-10T14:52:35+00:00",
+      "published_human": "2026-12-10T14:52",
+      "source": "https://top15.ro/"
+    },
     {
       "title": "Iubirea de lângă tine: de ce tot mai mulți români își caută perechea în orașul lor",
       "link": "https://top15.ro/iubirea-de-langa-tine-de-ce-tot-mai-multi-romani-isi-cauta-perechea-in-orasul-lor",
@@ -99,14 +107,6 @@
       "summary": "Afla cum sa identifici cauza incarcarii lente a magazinului. Verifica gazduire prestashop, cache-ul si backup-ul pentru a asigura un functionament stabil.",
       "published": "2026-11-24T08:28:34+00:00",
       "published_human": "2026-11-24T08:28",
-      "source": "https://top15.ro/"
-    },
-    {
-      "title": "Produs second-hand: stare, fotografii și preț",
-      "link": "https://top15.ro/produs-second-hand-stare-pret",
-      "summary": "Un anunț pentru produse folosite devine mai util când descrii exact ce vinzi, ce funcționează, ce lipsește și cum se face predarea.",
-      "published": "2026-11-19T06:55:12+00:00",
-      "published_human": "2026-11-19T06:55",
       "source": "https://top15.ro/"
     }
   ],

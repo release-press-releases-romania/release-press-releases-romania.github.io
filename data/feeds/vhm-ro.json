@@ -7,9 +7,17 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Alegeri practice pentru o viață mai bună",
+      "link": "https://vhm.ro/alegeri-practice-viata",
+      "summary": "Investe in alegeri care simplifica rutina: de la pomi fructiferi la produse de curatenie si piese auto.",
+      "published": "2026-12-09T18:29:00+00:00",
+      "published_human": "2026-12-09T18:29",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "Cum devii bucatar: calificare, primii pasi si cum cresti in bucatarie",
       "link": "https://vhm.ro/cum-devii-bucatar-calificare-primii-pasi-si-cum-cresti-in-bucatarie",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-18T13:23:00+00:00",
       "published_human": "2026-09-18T13:23",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Valabilitatea whisky-ului după deschidere se decide la dop, nu în calendar",
-      "link": "https://vhm.ro/valabilitatea-whisky-ului-dupa-deschidere-se-decide-la-dop-nu-in-calendar",
-      "summary": "",
-      "published": "2026-09-18T11:53:51+00:00",
-      "published_human": "2026-09-18T11:53",
       "source": "https://vhm.ro/"
     }
   ],

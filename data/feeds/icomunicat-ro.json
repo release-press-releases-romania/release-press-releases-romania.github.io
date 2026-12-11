@@ -7,9 +7,25 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-10T06:58:38.944893+00:00",
+  "updated_at": "2026-12-11T00:23:36.846383+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Idei aplicabile pentru scalarea unui business în funcție de industrie",
+      "link": "https://icomunicat.ro/2026/12/10/scalare-business-functie-de-industrie/",
+      "summary": "Identifica punctul care te limiteaza si alege echipamente sau spatii potrivite, functie de industrie, pentru o extindere controlata a afacerii. Articolul Idei aplicabile pentru scalarea unui business în funcție de industrie apare prima dată în iComunicat .",
+      "published": "2026-12-10T11:31:59+00:00",
+      "published_human": "2026-12-10T11:31",
+      "source": "https://iComunicat.ro/"
+    },
+    {
+      "title": "Copiere chei in Floresti – Elite Keys",
+      "link": "https://icomunicat.ro/2026/12/10/copiere-chei-floresti-elite-keys/",
+      "summary": "Elite Keys Florești oferă servicii de copiere chei auto și de locuință, programare telecomenzi, carcase auto, taguri de interfon și deblocări auto non-stop în Florești, Cluj și Gilău. Articolul Copiere chei in Floresti &#8211; Elite Keys apare prima dată în iComunicat .",
+      "published": "2026-12-10T10:16:49+00:00",
+      "published_human": "2026-12-10T10:16",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Apex Solar Mount extinde exportul sistemelor de montaj fotovoltaice",
       "link": "https://icomunicat.ro/2026/12/09/apex-solar-mount-sistemelor-de-montaj/",
@@ -72,22 +88,6 @@
       "summary": "Organizațiile aprobate pot publica gratuit până la opt comunicate pe lună, pe 19 publicații, fără abonament și fără obligații. Articolul Comunicate.eu lansează un program național de publicare gratuită pentru ONG-uri, școli, spitale și primării apare prima dată în iComunicat .",
       "published": "2026-10-31T08:25:37+00:00",
       "published_human": "2026-10-31T08:25",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Increderea in sine incepe in clasa: educatie si autonomie pentru copiii cu cerinte speciale",
-      "link": "https://icomunicat.ro/2026/10/29/increderea-in-sine-incepe-in-clasa-educatie-si-autonomie-pentru-copiii-cu-cerinte-speciale/",
-      "summary": "Noul spatiu de autoservire al Asociatiei CONIL transforma teoria in abilitati practice pentru tinerii cu nevoi speciale. Articolul Increderea in sine incepe in clasa: educatie si autonomie pentru copiii cu cerinte speciale apare prima dată în iComunicat .",
-      "published": "2026-10-29T10:25:22+00:00",
-      "published_human": "2026-10-29T10:25",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "AdPhoto lansează o secțiune cu sfaturi pentru miri și mirese",
-      "link": "https://icomunicat.ro/2026/10/22/adphoto-lanseaza-sectiune-sfaturi-pentru-miri-si-mirese/",
-      "summary": "AdPhoto dezvoltă pe blog o secțiune dedicată viitorilor miri, cu ghiduri, sfaturi și informații practice despre organizarea nunții, furnizori, fotografie și principalele etape ale pregătirii evenimentului. Articolul AdPhoto lansează o secțiune cu sfaturi pentru miri și mirese apare prima dată în iComunicat .",
-      "published": "2026-10-22T12:25:30+00:00",
-      "published_human": "2026-10-22T12:25",
       "source": "https://iComunicat.ro/"
     }
   ],
