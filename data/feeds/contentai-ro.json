@@ -7,9 +7,17 @@
     "rss": "https://contentai.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-11T00:23:36.846383+00:00",
+  "updated_at": "2026-12-11T16:34:46.039478+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cadouri pentru prietena cea mai bună, pe stilul ei",
+      "link": "https://contentai.ro/cadouri-prietena-stilul-ei",
+      "summary": "Descopera idei de cadouri potrivite pentru prietena ta, in functie de stilul ei, buget si pasiuni. Ghid practic pentru a alege accesoriile perfecte.",
+      "published": "2026-12-11T10:49:47+00:00",
+      "published_human": "2026-12-11T10:49",
+      "source": "https://contentai.ro/"
+    },
     {
       "title": "Cele mai vorbite limbi din lume",
       "link": "https://contentai.ro/cele-mai-vorbite-limbi-din-lume",
@@ -96,14 +104,6 @@
       "summary": "Electrocasnice second-hand: verifică modelul, starea, funcțiile, accesoriile, documentele și transportul înainte de a confirma cumpărarea.",
       "published": "2026-11-19T18:38:08+00:00",
       "published_human": "2026-11-19T18:38",
-      "source": "https://contentai.ro/"
-    },
-    {
-      "title": "Cum conectezi Claude sau ChatGPT la un server MCP de publicare",
-      "link": "https://contentai.ro/conectare-server-mcp-asistent-ai",
-      "summary": "Ca sa lucrezi din Claude sau ChatGPT cu un server MCP de publicare, ii dai asistentului o adresa. Uneltele, catalogul si planurile pe buget vin prin conexiune.",
-      "published": "2026-11-14T11:34:38+00:00",
-      "published_human": "2026-11-14T11:34",
       "source": "https://contentai.ro/"
     }
   ],

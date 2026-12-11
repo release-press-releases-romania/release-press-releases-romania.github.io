@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-11T00:23:36.846383+00:00",
+  "updated_at": "2026-12-11T16:34:46.039478+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Povestea parfumurilor care au rezistat decenii",
+      "link": "https://icomunicat.ro/2026/12/11/povestea-parfumurilor-care-au-rezistat-decenii/",
+      "summary": "Unele parfumuri rămân populare ani la rând, deși apar constant lansări noi și tendințe rapide. Explicația ține de miros, dar și de felul în care aroma se potrivește cu stilul, amintirile și obiceiurile celor care o poartă. Un parfum poate deveni alegerea ta de zi cu zi sau poate marca o seară specială. Mai jos [&#8230;] Articolul Povestea parfumurilor care au rezistat decenii apare prima dată în iComunicat .",
+      "published": "2026-12-11T08:09:00+00:00",
+      "published_human": "2026-12-11T08:09",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Idei aplicabile pentru scalarea unui business în funcție de industrie",
       "link": "https://icomunicat.ro/2026/12/10/scalare-business-functie-de-industrie/",
@@ -80,14 +88,6 @@
       "summary": "Primul sanctuar pentru animale din România, NIMA, a împlinit opt ani. Astăzi, 140 de animăluțe salvate din 11 specii trăiesc în siguranță, cu sprijinul donatorilor. Articolul Sanctuarul NIMA, primul sanctuar din România, la 8 ani apare prima dată în iComunicat .",
       "published": "2026-11-12T08:02:37+00:00",
       "published_human": "2026-11-12T08:02",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Comunicate.eu lansează un program național de publicare gratuită pentru ONG-uri, școli, spitale și primării",
-      "link": "https://icomunicat.ro/2026/10/31/comunicate-eu-lanseaza-un-program-national-de-publicare-gratuita-pentru-ong-uri-scoli-spitale-si-primarii/",
-      "summary": "Organizațiile aprobate pot publica gratuit până la opt comunicate pe lună, pe 19 publicații, fără abonament și fără obligații. Articolul Comunicate.eu lansează un program național de publicare gratuită pentru ONG-uri, școli, spitale și primării apare prima dată în iComunicat .",
-      "published": "2026-10-31T08:25:37+00:00",
-      "published_human": "2026-10-31T08:25",
       "source": "https://iComunicat.ro/"
     }
   ],

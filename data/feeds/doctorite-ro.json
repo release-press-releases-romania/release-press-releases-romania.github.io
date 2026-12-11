@@ -10,9 +10,25 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-11T00:23:36.846383+00:00",
+  "updated_at": "2026-12-11T16:34:46.039478+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce sunt peptidele de cercetare și de ce documentația contează mai mult decât eticheta",
+      "link": "https://doctorite.ro/peptidele-de-cercetare-documentatie",
+      "summary": "Afla cum functioneaza peptidele de cercetare si de ce verificarea certificatului de analiza este esentiala pentru siguranta datelor din laborator.",
+      "published": "2026-12-11T09:47:55+00:00",
+      "published_human": "2026-12-11T09:47",
+      "source": "https://doctorite.ro/"
+    },
+    {
+      "title": "După chimioterapie: ce urmează, cât durează durerile și cum se reface organismul",
+      "link": "https://doctorite.ro/dupa-chimioterapie-ce-urmeaza-refacerea-organismului",
+      "summary": "Ce simți în zilele de după ședință, cât durează oboseala și durerile, ce arată analizele de control și care sunt semnele pentru care suni imediat medicul.",
+      "published": "2026-12-11T07:20:00+00:00",
+      "published_human": "2026-12-11T07:20",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "MedFlow devine Medio: start-up-ul românesc de medtech intră în grupul Medio și aduce clinicilor private un marketplace de soluții digitale cu activare dintr-un singur clic",
       "link": "https://doctorite.ro/medflow-intra-in-grupul-medio",
@@ -91,22 +107,6 @@
       "summary": "Informații despre neurologie Craiova și programări sunt disponibile pe site-ul Centrului Medical de Neurologie Dr. Călugaru. Diabetul poate afecta nervii.",
       "published": "2026-09-20T10:34:00+00:00",
       "published_human": "2026-09-20T10:34",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Stilurile de atașament în relații: de ce repetăm aceleași tipare toxice și cum ne putem vindeca emoțional",
-      "link": "https://doctorite.ro/stilurile-de-atasament-in-relatii",
-      "summary": "Afla cum functioneaza stilurile de atasament in cuplu si de ce repeti tipare toxice. Descopera pasii concreti pentru a vindeca rani emotionale.",
-      "published": "2026-09-18T09:42:33+00:00",
-      "published_human": "2026-09-18T09:42",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Ce trebuie să știe părinții despre dezvoltarea dinților la vârstă mică?",
-      "link": "https://doctorite.ro/ingrijire-primul-dinte-copil",
-      "summary": "Ghid practic pentru părinți: cum periezi corect dinții de lapte, câtă pastă folosești și ce semne de dezvoltare merită discutate cu medicul.",
-      "published": "2026-09-11T08:22:14+00:00",
-      "published_human": "2026-09-11T08:22",
       "source": "https://doctorite.ro/"
     }
   ],

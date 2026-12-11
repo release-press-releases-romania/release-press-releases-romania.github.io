@@ -7,9 +7,25 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-11T00:23:36.846383+00:00",
+  "updated_at": "2026-12-11T16:34:46.039478+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce să ai la tine dacă ești internată: lucruri utile pentru confortul tău",
+      "link": "https://medic360.ro/ce-sa-ai-la-tine-daca-esti-internata-lucruri-utile-pentru-confortul-tau/",
+      "summary": "O internare planificată poate părea mai ușor de gestionat dacă îți pregătești bagajul din timp. Nu ai nevoie de multe&#8230; Articolul Ce să ai la tine dacă ești internată: lucruri utile pentru confortul tău apare prima dată în Medic 360 .",
+      "published": "2026-12-11T10:57:34+00:00",
+      "published_human": "2026-12-11T10:57",
+      "source": "https://medic360.ro/"
+    },
+    {
+      "title": "Curajul de a-ți regăsi direcția: de la dorința de schimbare la primul pas",
+      "link": "https://medic360.ro/georgiana-ilie-consilier-dezvoltare-personala-ploiesti/",
+      "summary": "După 17 ani de experiență în industria medicală, dintre care 7 în management, Georgiana Ilie a dezvoltat The Lion’s Way, un proiect dedicat oamenilor care își doresc claritate, încredere, motivație și schimbări autentice în viața personală sau profesională. Prin sesiuni individuale de consiliere pentru dezvoltare personală, în Ploiești și online, dorința de schimbare poate deveni un plan concret de acțiune. Articolul Curajul de a-ți regăsi direcția: de la dorința de schimbare la primul pas apare prima dată în Medic 360 .",
+      "published": "2026-12-11T06:25:19+00:00",
+      "published_human": "2026-12-11T06:25",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Primul consult la gastroenterolog: cum îți dai seama că ai ajuns la medicul potrivit",
       "link": "https://medic360.ro/prim-consult-gastroenterolog-pregatire/",
@@ -64,22 +80,6 @@
       "summary": "Fibrele de par Hairify ofera o solutie imediata pentru aspectul vizual al parului rar. Afla cum functioneaza si cum se compara cu alte optiuni. Articolul Hairify: fibre de păr pentru zilele în care nu vrei să te mai gândești la scalpul vizibil apare prima dată în Medic 360 .",
       "published": "2026-10-23T07:36:20+00:00",
       "published_human": "2026-10-23T07:36",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Creme și geluri pentru mărirea penisului: cum funcționează și la ce să fii atent",
-      "link": "https://medic360.ro/creme-geluri-marierea-penisului/",
-      "summary": "Inveleste mecanismul de actiune al produselor topice pentru performanta masculina si descopera cum sa le folosesti in siguranta. Articolul Creme și geluri pentru mărirea penisului: cum funcționează și la ce să fii atent apare prima dată în Medic 360 .",
-      "published": "2026-10-19T06:33:44+00:00",
-      "published_human": "2026-10-19T06:33",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Precizie și recuperare accelerată prin chirurgia robotică asistată",
-      "link": "https://medic360.ro/chirurgia-robotica-precizie-recuperare/",
-      "summary": "Descopera cum chirurgia robotica poate sprijini o recuperare mai rapida si ce criterii iau in considerare medicii la alegerea acestei tehnici. Articolul Precizie și recuperare accelerată prin chirurgia robotică asistată apare prima dată în Medic 360 .",
-      "published": "2026-10-19T06:31:46+00:00",
-      "published_human": "2026-10-19T06:31",
       "source": "https://medic360.ro/"
     }
   ],

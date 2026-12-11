@@ -7,9 +7,25 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-11T00:23:36.846383+00:00",
+  "updated_at": "2026-12-11T16:34:46.039478+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Bagajul de mână pentru un city break de iarnă",
+      "link": "https://vhm.ro/bagajul-de-mana-pentru-un-city-break-de-iarna",
+      "summary": "",
+      "published": "2026-12-11T10:58:03+00:00",
+      "published_human": "2026-12-11T10:58",
+      "source": "https://vhm.ro/"
+    },
+    {
+      "title": "Transport internațional cu șofer: autoutilitare de 3,5t",
+      "link": "https://vhm.ro/transport-international-cu-sofer",
+      "summary": "Ai nevoie de transport internațional de bunuri personale ? Descoperă serviciile cu șofer oferite de www.transport-marfa-urgent.ro în toată Europa.",
+      "published": "2026-12-11T10:47:25+00:00",
+      "published_human": "2026-12-11T10:47",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "Alegeri practice pentru o viață mai bună",
       "link": "https://vhm.ro/alegeri-practice-viata",
@@ -88,22 +104,6 @@
       "summary": "",
       "published": "2026-10-09T11:38:41+00:00",
       "published_human": "2026-10-09T11:38",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "În sala de box, locul sacului se decide înaintea modelului",
-      "link": "https://vhm.ro/in-sala-de-box-locul-sacului-se-decide-inaintea-modelului",
-      "summary": "",
-      "published": "2026-10-06T11:54:08+00:00",
-      "published_human": "2026-10-06T11:54",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "De ce sunt calculate diferit tarifele RCA pentru mașini electrice față de modelele pe benzină sau motorină?",
-      "link": "https://vhm.ro/de-ce-sunt-calculate-diferit-tarifele-rca-pentru-masini-electrice-fata-de-modelele-pe-benzina-sau-motorina",
-      "summary": "",
-      "published": "2026-09-18T13:23:00+00:00",
-      "published_human": "2026-09-18T13:23",
       "source": "https://vhm.ro/"
     }
   ],
