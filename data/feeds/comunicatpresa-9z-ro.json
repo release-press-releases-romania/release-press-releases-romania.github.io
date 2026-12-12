@@ -7,9 +7,17 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-11T16:34:46.039478+00:00",
+  "updated_at": "2026-12-12T08:51:19.543199+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce fac copiii cu banii primiți de sărbători? O aplicație românească îi învață să-i împartă în patru pușculițe",
+      "link": "https://comunicatpresa.9z.ro/educatie-financiara-copii-aplicatie-romaneasca",
+      "summary": "Leul Isteț, aplicație românească pentru copii de 5–12 ani: banii primiți de sărbători devin o lecție, cu 4 pușculițe și sfaturi pentru părinți.",
+      "published": "2026-12-12T07:15:38+00:00",
+      "published_human": "2026-12-12T07:15",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Cadouri practice pentru bărbați care apreciază calitatea",
       "link": "https://comunicatpresa.9z.ro/cadouri-practice-pentru-barbati-care-apreciaza-calitatea",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-11-23T09:47:58+00:00",
       "published_human": "2026-11-23T09:47",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Un mic dejun rapid și gustos: de ce merită să ai un sandwich maker sau un prăjitor de pâine în bucătărie",
-      "link": "https://comunicatpresa.9z.ro/un-mic-dejun-rapid-si-gustos-de-ce-merita-sa-ai-un-sandwich-maker-sau-un-prajitor-de-paine-in-bucatarie",
-      "summary": "",
-      "published": "2026-11-19T23:48:39+00:00",
-      "published_human": "2026-11-19T23:48",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-11T16:34:46.039478+00:00",
+  "updated_at": "2026-12-12T08:51:19.543199+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Radioterapia: ce este, cum se face și ce urmează după tratament",
+      "link": "https://doctorite.ro/radioterapie-ce-este-ce-urmeaza-dupa-tratament",
+      "summary": "Ce este radioterapia, cum se fac ședințele, ce efecte apar în timpul și după tratament, cum îngrijești pielea și ce controale urmează după ultima ședință.",
+      "published": "2026-12-12T08:05:00+00:00",
+      "published_human": "2026-12-12T08:05",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Ce sunt peptidele de cercetare și de ce documentația contează mai mult decât eticheta",
       "link": "https://doctorite.ro/peptidele-de-cercetare-documentatie",
@@ -99,14 +107,6 @@
       "summary": "Descopera pasii esentiali pentru a trimite analizele tale unui medic din strainatate, asigurandu-te ca documentele sunt complete si corect traduse.",
       "published": "2026-09-24T10:37:42+00:00",
       "published_human": "2026-09-24T10:37",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Neuropatia diabetică: simptomele care trebuie evaluate și rolul electromiografiei",
-      "link": "https://doctorite.ro/neuropatia-diabetica-simptomele-care-trebuie-evaluate-si-rolul-electromiografiei",
-      "summary": "Informații despre neurologie Craiova și programări sunt disponibile pe site-ul Centrului Medical de Neurologie Dr. Călugaru. Diabetul poate afecta nervii.",
-      "published": "2026-09-20T10:34:00+00:00",
-      "published_human": "2026-09-20T10:34",
       "source": "https://doctorite.ro/"
     }
   ],
