@@ -7,9 +7,17 @@
     "rss": "https://iAntreprenor.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-12T08:51:19.543199+00:00",
+  "updated_at": "2026-12-13T01:19:46.216792+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Acum firmele nou înființate beneficiază de leasing auto preaprobat",
+      "link": "https://iantreprenor.ro/leasing-startup/",
+      "summary": "Firmele nou infiintate pot accesa leasing auto online prin adnfinanz.ro, cu un avans de 30% si o aprobare rapida. Programul se adreseaza companiilor fara istoric financiar activ. Articolul Acum firmele nou înființate beneficiază de leasing auto preaprobat apare prima dată în iAntreprenor .",
+      "published": "2026-12-12T14:18:12+00:00",
+      "published_human": "2026-12-12T14:18",
+      "source": "https://iAntreprenor.ro/"
+    },
     {
       "title": "GLS Imob – Soluții imobiliare complete în București",
       "link": "https://iantreprenor.ro/gls-imob-solutii-imobiliare-bucuresti/",
@@ -96,14 +104,6 @@
       "summary": "Dacă organizezi cadourile companiei de Crăciun pentru angajați, clienți sau parteneri, o sticlă de vin poate părea o alegere simplă.&#8230; Articolul Cadouri corporate de Crăciun fără alcool: când și cum le alegi pentru echipă apare prima dată în iAntreprenor .",
       "published": "2026-11-10T11:53:16+00:00",
       "published_human": "2026-11-10T11:53",
-      "source": "https://iAntreprenor.ro/"
-    },
-    {
-      "title": "Cum pot face primii pași traderii începători?",
-      "link": "https://iantreprenor.ro/cum-pot-face-primii-pasi-traderii-incepatori/",
-      "summary": "Ghid practic pentru tranzacționarea online cu Fintriks Tranzacționarea online atrage atenția tot mai multor persoane interesate de piețele financiare. Accesul&#8230; Articolul Cum pot face primii pași traderii începători? apare prima dată în iAntreprenor .",
-      "published": "2026-10-22T13:35:43+00:00",
-      "published_human": "2026-10-22T13:35",
       "source": "https://iAntreprenor.ro/"
     }
   ],
