@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:57:08 +0000</lastBuildDate>
-    <pubDate>Sun, 13 Dec 2026 10:57:08 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:59:23 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 02:59:23 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,33 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Cutremur Vrancea 14-12-2026 ora 03:10</title>
+      <link>https://cutremurul.ro/cutremur-vrancea-14-12-2026-ora-0310</link>
+      <description><![CDATA[From Cutremurul: ]]></description>
+      <pubDate>Mon, 14 Dec 2026 01:10:31 +0000</pubDate>
+      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
+      <dc:creator>Cutremurul</dc:creator>
+      <dc:date>2026-12-14T01:10:31+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
+      <guid isPermaLink="true">https://cutremurul.ro/cutremur-vrancea-14-12-2026-ora-0310</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
+      <comments>https://cutremurul.ro/cutremur-vrancea-14-12-2026-ora-0310#comments</comments>
+    </item>
+    <item>
+      <title>TwinStore.ro – Parfumuri originale și cosmetice online</title>
+      <link>https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online/</link>
+      <description><![CDATA[From iFemeie: Într-o lume în care frumusețea și îngrijirea personală ocupă un loc tot mai important în viața de zi cu zi, alegerea unui magazin online care pune accent pe autenticitate, diversitate și calitate este esențială. TwinStore.ro vine în întâmpinarea consumatorilor din România cu o gamă variată de parfumuri originale, cosmetice, produse de machiaj și articole de îngrijire personală, reunind branduri...]]></description>
+      <pubDate>Sun, 13 Dec 2026 11:40:00 +0000</pubDate>
+      <author>iFemeie (https://release-press-releases-romania.github.io/publisher/ifemeie-ro/)</author>
+      <dc:creator>iFemeie</dc:creator>
+      <dc:date>2026-12-13T11:40:00+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
+      <guid isPermaLink="true">https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
+      <content:encoded><![CDATA[From iFemeie: Într-o lume în care frumusețea și îngrijirea personală ocupă un loc tot mai important în viața de zi cu zi, alegerea unui magazin online care pune accent pe autenticitate, diversitate și calitate este esențială. TwinStore.ro vine în întâmpinarea consumatorilor din România cu o gamă variată de parfumuri originale, cosmetice, produse de machiaj și articole de îngrijire personală, reunind branduri...]]></content:encoded>
+      <comments>https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online/#comments</comments>
+    </item>
     <item>
       <title>Câtă tablă îți trebuie pentru acoperiș? Cum calculezi singur necesarul, în 5 pași</title>
       <link>https://casa-moderna.ro/cata-tabla-iti-trebuie-pentru-acoperis-cum-calculezi-singur-necesarul-in-5-pasi/</link>
@@ -483,19 +510,6 @@
       <comments>https://e-faq.ro/licenta-windows-11-pro-ghid/#comments</comments>
     </item>
     <item>
-      <title>Cutremur Buzău 10-12-2026 ora 22:58</title>
-      <link>https://cutremurul.ro/cutremur-buzau-10-12-2026-ora-2258</link>
-      <description><![CDATA[From Cutremurul: ]]></description>
-      <pubDate>Thu, 10 Dec 2026 20:58:01 +0000</pubDate>
-      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
-      <dc:creator>Cutremurul</dc:creator>
-      <dc:date>2026-12-10T20:58:01+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://cutremurul.ro/cutremur-buzau-10-12-2026-ora-2258</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
-      <comments>https://cutremurul.ro/cutremur-buzau-10-12-2026-ora-2258#comments</comments>
-    </item>
-    <item>
       <title>Delta Dunării cu autorulota, fără grija cazării</title>
       <link>https://excursie-delta.ro/delta-dunarii-cu-autorulota/</link>
       <description><![CDATA[From Excursie Delta: Primăvara, când apar păsările și se liniștesc apele, mulți bucureșteni își fac planuri pentru Delta Dunării. Problema apare de obicei la cazare: pensiunile bune se ocupă repede, iar la 1 Mai și de Rusalii prețurile cresc. O variantă tot mai căutată este autorulota, care îți ține loc și de mașină, și de cameră. Autorulota stă la mal, tu pleci pe apă În Deltă, drumul asfaltat se oprește în locali...]]></description>
@@ -838,20 +852,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/">Ghid Sanatate</source>
       <content:encoded><![CDATA[From Ghid Sanatate: Senzația de piele care „ține” după spălare, scuamele fine de pe obraji, roșeața sau usturimea apărută după un produs nou pot arăta că bariera cutanată are nevoie de mai multă protecție. Această barieră reprezintă stratul extern al pielii, care limitează pierderea apei și contactul cu factorii iritanți. O rutină foarte încărcată poate agrava disconfortul. În majoritatea cazurilor, pielea uscată ...]]></content:encoded>
       <comments>https://ghid-sanatate.ro/ingrijirea-pielii-uscate/#comments</comments>
-    </item>
-    <item>
-      <title>Ghidul viitoarei mirese: ce să urmărești atunci când îți alegi rochia de mireasă</title>
-      <link>https://ifemeie.ro/ghidul-viitoarei-mirese-ce-sa-urmaresti-atunci-cand-iti-alegi-rochia-de-mireasa/</link>
-      <description><![CDATA[From iFemeie: Sursa foto: Vera Sposa Probele de rochii de mireasă pot transforma pregătirile pentru nuntă într-o experiență memorabilă, dar și într-o adevărată provocare. Printre modelele salvate în fotografii, recomandările celor apropiați și surprizele din cabina de probă, este ușor să pierzi din vedere ce îți dorești cu adevărat. Rochia potrivită nu este neapărat cea mai spectaculoasă sau cea care respect...]]></description>
-      <pubDate>Mon, 07 Dec 2026 11:52:42 +0000</pubDate>
-      <author>iFemeie (https://release-press-releases-romania.github.io/publisher/ifemeie-ro/)</author>
-      <dc:creator>iFemeie</dc:creator>
-      <dc:date>2026-12-07T11:52:42+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://ifemeie.ro/ghidul-viitoarei-mirese-ce-sa-urmaresti-atunci-cand-iti-alegi-rochia-de-mireasa/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
-      <content:encoded><![CDATA[From iFemeie: Sursa foto: Vera Sposa Probele de rochii de mireasă pot transforma pregătirile pentru nuntă într-o experiență memorabilă, dar și într-o adevărată provocare. Printre modelele salvate în fotografii, recomandările celor apropiați și surprizele din cabina de probă, este ușor să pierzi din vedere ce îți dorești cu adevărat. Rochia potrivită nu este neapărat cea mai spectaculoasă sau cea care respect...]]></content:encoded>
-      <comments>https://ifemeie.ro/ghidul-viitoarei-mirese-ce-sa-urmaresti-atunci-cand-iti-alegi-rochia-de-mireasa/#comments</comments>
     </item>
     <item>
       <title>De ce este important controlul periodic la dentist chiar dacă nu ai dureri</title>
