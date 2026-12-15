@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Sănătatea digestivă începe cu obiceiurile zilnice: ce rol au alimentația și rutina",
+      "link": "https://doctorite.ro/sanatatea-digestiva-incepe-cu-obiceiurile-zilnice-ce-rol-au-alimentatia-si-rutina",
+      "summary": "",
+      "published": "2026-12-15T17:38:32+00:00",
+      "published_human": "2026-12-15T17:38",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Oncolog sau „oncoterapeut”: cine poate trata cancerul în România",
       "link": "https://doctorite.ro/medic-oncolog-sau-oncoterapeut-diferente",
@@ -99,14 +107,6 @@
       "summary": "Durerea de spate, umăr sau genunchi revine la aceleași mișcări? De ce reabilitarea nu se oprește când trece durerea și ce rol au fizioterapia și kinetoterapia.",
       "published": "2026-10-24T16:23:01+00:00",
       "published_human": "2026-10-24T16:23",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Ce obiceiuri de zi cu zi îți pot schimba culoarea dinților fără să-ți dai seama?",
-      "link": "https://doctorite.ro/ce-obiceiuri-de-zi-cu-zi-iti-pot-schimba-culoarea-dintilor-fara-sa-ti-dai-seama",
-      "summary": "Îți bei cafeaua dimineața, continui cu un ceai negru după-amiaza și observi abia mai târziu că dinții par mai închiși la culoare. De regulă, schimbarea se.",
-      "published": "2026-10-16T07:38:12+00:00",
-      "published_human": "2026-10-16T07:38",
       "source": "https://doctorite.ro/"
     }
   ],

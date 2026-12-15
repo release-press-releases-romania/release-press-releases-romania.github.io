@@ -7,9 +7,25 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Centrală termică pe gaz sau electrică? Avantaje și dezavantaje",
+      "link": "https://amenajari360.ro/centrala-termica-pe-gaz-sau-electrica-avantaje-si-dezavantaje",
+      "summary": "",
+      "published": "2026-12-15T14:45:39+00:00",
+      "published_human": "2026-12-15T14:45",
+      "source": "https://amenajari360.ro/"
+    },
+    {
+      "title": "Blatul de bucătărie: cum alegi materialul și ce pui pe peretele din spate",
+      "link": "https://amenajari360.ro/blat-bucatarie-cum-alegi-materialul-panou-perete",
+      "summary": "",
+      "published": "2026-12-15T14:40:00+00:00",
+      "published_human": "2026-12-15T14:40",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Menajeră în București: ce face, cum o găsești și cum colaborezi",
       "link": "https://amenajari360.ro/menajera-in-bucuresti-ghid",
@@ -88,22 +104,6 @@
       "summary": "",
       "published": "2026-11-23T12:24:45+00:00",
       "published_human": "2026-11-23T12:24",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Termoizolația unei case cu forme arhitecturale complexe: cum abordezi colțurile, retragerile și suprafețele dificile",
-      "link": "https://amenajari360.ro/termoizolatia-unei-case-cu-forme-arhitecturale-complexe-cum-abordezi-colturile-retragerile-si-suprafetele-dificile",
-      "summary": "",
-      "published": "2026-11-12T13:28:17+00:00",
-      "published_human": "2026-11-12T13:28",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Ce este și când să apelezi la un sistem de control acces?",
-      "link": "https://amenajari360.ro/sistem-control-acces",
-      "summary": "Descopera cum un sistem de control acces iti permite sa gestionezi intrarile cu coduri, cartele sau amprente, eliminand grija legata de cheile clasice.",
-      "published": "2026-10-15T04:15:30+00:00",
-      "published_human": "2026-10-15T04:15",
       "source": "https://amenajari360.ro/"
     }
   ],

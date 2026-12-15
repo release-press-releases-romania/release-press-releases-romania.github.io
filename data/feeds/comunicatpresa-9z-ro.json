@@ -7,9 +7,25 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "IN MEMORIAM EROII REVOLUȚIEI din 1989: BICICLIM!",
+      "link": "https://comunicatpresa.9z.ro/in-memoriam-eroii-revolutiei-din-1989-biciclim",
+      "summary": "La împlinirea a 37 de ani de la Revoluția Română din Decembrie 1989, comunitatea bicicliștilor din București aduce un nou omagiu celor care și-au sacrificat",
+      "published": "2026-12-15T11:47:56+00:00",
+      "published_human": "2026-12-15T11:47",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Cum transformă IMARC Group cercetarea de piață în decizii strategice de afaceri",
+      "link": "https://comunicatpresa.9z.ro/imarc-group-decizii-strategice",
+      "summary": "Modul în care IMARC Group formulează întrebarea potrivită, construiește baza de dovezi, transformă concluziile în opțiuni clare și oferă sprijin clienților după finalizarea proiectului.",
+      "published": "2026-12-15T09:15:00+00:00",
+      "published_human": "2026-12-15T09:15",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
     {
       "title": "Excursie la cabană în vacanța de iarnă: lista completă",
       "link": "https://comunicatpresa.9z.ro/excursie-la-cabana-in-vacanta-de-iarna-lista-completa",
@@ -88,22 +104,6 @@
       "summary": "Marți, 1 decembrie 2026 | Parcul Tineretului, București | 11:45 – 15:00",
       "published": "2026-11-28T12:17:38+00:00",
       "published_human": "2026-11-28T12:17",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Alukönigstahl lansează un nou logo și o nouă identitate de brand:",
-      "link": "https://comunicatpresa.9z.ro/alukonigstahl-lanseaza-un-nou-logo-si-o-noua-identitate-de-brand",
-      "summary": "",
-      "published": "2026-11-26T06:35:23+00:00",
-      "published_human": "2026-11-26T06:35",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Optimizare SEO și mentenanță PrestaShop pentru magazine cu un catalog în schimbare",
-      "link": "https://comunicatpresa.9z.ro/optimizare-seo-mentenanta-prestashop",
-      "summary": "Afla cum verifici paginile si fluxul de comanda dupa fiecare schimbare. Un plan clar de optimizare seo si mentenanta previne erorile inainte de campanii.",
-      "published": "2026-11-24T08:45:06+00:00",
-      "published_human": "2026-11-24T08:45",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

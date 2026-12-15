@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@stiri_democratice",
     "rss": "https://social.5th.ro/@stiri_democratice.rss"
   },
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce găsești pe site-ul Senatului: proiectele de lege, comisiile și ședințele în direct",
+      "link": "https://stiridemocratice.ro/site-senat-proiecte-de-lege-comisii-sedinte",
+      "summary": "",
+      "published": "2026-12-15T15:30:00+00:00",
+      "published_human": "2026-12-15T15:30",
+      "source": "https://stiridemocratice.ro/"
+    },
     {
       "title": "„Pecetea celor Fara de Frica”",
       "link": "https://stiridemocratice.ro/lansarea-pecetea-celor",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2025-11-15T10:03:28+00:00",
       "published_human": "2025-11-15T10:03",
-      "source": "https://stiridemocratice.ro/"
-    },
-    {
-      "title": "Jurnalul pariorului: cum îți notezi și analizezi biletele jucate",
-      "link": "https://stiridemocratice.ro/jurnalul-pariorului-cum-iti-notezi-si-analizezi-biletele-jucate",
-      "summary": "",
-      "published": "2025-11-14T09:07:58+00:00",
-      "published_human": "2025-11-14T09:07",
       "source": "https://stiridemocratice.ro/"
     }
   ],

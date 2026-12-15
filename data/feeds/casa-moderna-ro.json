@@ -7,9 +7,17 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Eticheta energetică europeană: cum o citești înainte să cumperi un aparat",
+      "link": "https://casa-moderna.ro/eticheta-energetica-europeana-cum-o-citesti",
+      "summary": "",
+      "published": "2026-12-15T11:25:00+00:00",
+      "published_human": "2026-12-15T11:25",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Cum faci poze reușite pe pârtie și la munte iarna",
       "link": "https://casa-moderna.ro/cum-faci-poze-reusite-pe-partie-si-la-munte-iarna",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-10-05T08:59:29+00:00",
       "published_human": "2026-10-05T08:59",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "De ce merită să te gândești acum la eficiența energetică a bucătăriei",
-      "link": "https://casa-moderna.ro/eficienta-energetica-a-bucatariei",
-      "summary": "Inveleste sa citesti consumul anual al electrocasnicelor si sa eviti greselile de amplasare care umfla factura. Afla cand merita sa inlocuiesti un aparat vechi.",
-      "published": "2026-10-02T05:34:24+00:00",
-      "published_human": "2026-10-02T05:34",
       "source": "https://casa-moderna.ro/"
     }
   ],

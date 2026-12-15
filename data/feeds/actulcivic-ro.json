@@ -7,9 +7,17 @@
     "rss": "https://actulcivic.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum îți spui părerea despre un proiect de hotărâre pe platforma e-Consultare",
+      "link": "https://actulcivic.ro/e-consultare-parerea-ta-despre-proiecte-de-hotarari",
+      "summary": "",
+      "published": "2026-12-15T15:55:00+00:00",
+      "published_human": "2026-12-15T15:55",
+      "source": "https://actulcivic.ro/"
+    },
     {
       "title": "„Pecetea celor Fara de Frica”",
       "link": "https://actulcivic.ro/lansarea-pecetea-celor",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-08-04T13:44:40+00:00",
       "published_human": "2026-08-04T13:44",
-      "source": "https://actulcivic.ro/"
-    },
-    {
-      "title": "Hernia inghinală: când este momentul potrivit pentru operație?",
-      "link": "https://actulcivic.ro/hernia-inghinala-cand-este-momentul-potrivit-pentru-operatie",
-      "summary": "",
-      "published": "2026-07-31T08:32:01+00:00",
-      "published_human": "2026-07-31T08:32",
       "source": "https://actulcivic.ro/"
     }
   ],

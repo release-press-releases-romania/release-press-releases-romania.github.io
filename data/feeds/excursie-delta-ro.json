@@ -7,9 +7,17 @@
     "rss": "https://excursie-delta.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cursele Navrom din Tulcea: pe ce rute ajungi în Delta Dunării",
+      "link": "https://excursie-delta.ro/curse-navrom-tulcea-rute-delta-dunarii",
+      "summary": "",
+      "published": "2026-12-15T13:10:00+00:00",
+      "published_human": "2026-12-15T13:10",
+      "source": "https://excursie-delta.ro/"
+    },
     {
       "title": "Delta Dunării cu autorulota, fără grija cazării",
       "link": "https://excursie-delta.ro/delta-dunarii-cu-autorulota",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-13T19:31:26+00:00",
       "published_human": "2025-11-13T19:31",
-      "source": "https://excursie-delta.ro/"
-    },
-    {
-      "title": "Ce framework backend alegi: Laravel vs Django vs Spring",
-      "link": "https://excursie-delta.ro/ce-framework-backend-alegi-laravel-vs-django-vs-spring",
-      "summary": "",
-      "published": "2025-09-03T22:17:19+00:00",
-      "published_human": "2025-09-03T22:17",
       "source": "https://excursie-delta.ro/"
     }
   ],

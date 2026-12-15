@@ -7,9 +7,17 @@
     "rss": "https://e-it.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "ChatGPT, Claude și Gemini: cine îi face și prin ce diferă",
+      "link": "https://e-it.ro/chatgpt-claude-gemini-diferente",
+      "summary": "",
+      "published": "2026-12-15T14:50:00+00:00",
+      "published_human": "2026-12-15T14:50",
+      "source": "https://e-it.ro/"
+    },
     {
       "title": "De la documente la o prezentare verificabilă cu Orkas",
       "link": "https://e-it.ro/de-la-documente-la-o-prezentare-verificabila-cu-orkas",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-01T12:07:49+00:00",
       "published_human": "2025-12-01T12:07",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Greșeli tipice ale începătorilor la poker și cum le poți evita",
-      "link": "https://e-it.ro/greseli-tipice-ale-incepatorilor-la-poker-si-cum-le-poti-evita",
-      "summary": "",
-      "published": "2025-11-15T10:03:28+00:00",
-      "published_human": "2025-11-15T10:03",
       "source": "https://e-it.ro/"
     }
   ],

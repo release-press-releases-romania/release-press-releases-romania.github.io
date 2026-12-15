@@ -7,9 +7,17 @@
     "rss": "https://TVaz.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Televiziunea digitală terestră DVB-T2: ce îți trebuie ca să prinzi posturile gratuite prin antenă",
+      "link": "https://tvaz.ro/televiziune-digitala-terestra-dvb-t2-ce-echipament-iti-trebuie",
+      "summary": "",
+      "published": "2026-12-15T11:40:00+00:00",
+      "published_human": "2026-12-15T11:40",
+      "source": "https://TVaz.ro/"
+    },
     {
       "title": "Cum pot proprietarii de masini germane sa evite costurile exagerate de intretinere",
       "link": "https://tvaz.ro/cum-pot-proprietarii-de-masini-germane",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-14T09:07:58+00:00",
       "published_human": "2025-11-14T09:07",
-      "source": "https://TVaz.ro/"
-    },
-    {
-      "title": "Cum construiești un plan editorial SEO pe 6 luni, pas cu pas",
-      "link": "https://tvaz.ro/cum-construiesti-un-plan-editorial-seo-pe-6-luni-pas-cu-pas",
-      "summary": "",
-      "published": "2025-11-14T07:32:14+00:00",
-      "published_human": "2025-11-14T07:32",
       "source": "https://TVaz.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Marketing medical: cum își construiește o clinică privată vizibilitatea și încrederea pacienților",
+      "link": "https://medic360.ro/marketing-medical-promovare-clinici/",
+      "summary": "Ce caută pacientul înainte să se programeze, ce permit regulile de publicitate medicală și cum își construiește o clinică privată vizibilitatea și încrederea. Articolul Marketing medical: cum își construiește o clinică privată vizibilitatea și încrederea pacienților apare prima dată în Medic 360 .",
+      "published": "2026-12-15T08:00:00+00:00",
+      "published_human": "2026-12-15T08:00",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Ce să ai la tine dacă ești internată: lucruri utile pentru confortul tău",
       "link": "https://medic360.ro/ce-sa-ai-la-tine-daca-esti-internata-lucruri-utile-pentru-confortul-tau/",
@@ -72,14 +80,6 @@
       "summary": "Descopera masurile de acasa si semnele de alarma pentru diareea in timpul tratamentului oncologic. Informatii clare pentru o recuperare mai rapida. Articolul Diareea în timpul tratamentului oncologic: ce poți face acasă și când suni medicul apare prima dată în Medic 360 .",
       "published": "2026-10-27T09:11:38+00:00",
       "published_human": "2026-10-27T09:11",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Hairify: fibre de păr pentru zilele în care nu vrei să te mai gândești la scalpul vizibil",
-      "link": "https://medic360.ro/fibre-de-par-hairify/",
-      "summary": "Fibrele de par Hairify ofera o solutie imediata pentru aspectul vizual al parului rar. Afla cum functioneaza si cum se compara cu alte optiuni. Articolul Hairify: fibre de păr pentru zilele în care nu vrei să te mai gândești la scalpul vizibil apare prima dată în Medic 360 .",
-      "published": "2026-10-23T07:36:20+00:00",
-      "published_human": "2026-10-23T07:36",
       "source": "https://medic360.ro/"
     }
   ],

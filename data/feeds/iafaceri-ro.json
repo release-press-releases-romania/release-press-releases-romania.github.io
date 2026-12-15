@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Business Model Canvas: modelul de afaceri al firmei pe o singură pagină",
+      "link": "https://iafaceri.ro/business-model-canvas-model-de-afaceri-pe-o-pagina",
+      "summary": "",
+      "published": "2026-12-15T12:05:00+00:00",
+      "published_human": "2026-12-15T12:05",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Cum verifici istoricul prețurilor și reducerile reale",
       "link": "https://iafaceri.ro/cum-verifici-istoricul-preturilor-si-reducerile-reale",
@@ -96,14 +104,6 @@
       "summary": "STAGE Nice Dining – restaurantul din Galați care redefinește experiența gastronomică",
       "published": "2026-12-09T15:07:36+00:00",
       "published_human": "2026-12-09T15:07",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "MC Regional Webmaster, webmasterul tau de incredere",
-      "link": "https://iafaceri.ro/mc-regional-webmaster",
-      "summary": "MC Regional Webmaster: atunci cand iti doresti un website, solutia e chiar la indemana ta: www.mc-regional.ro. Indiferent de locatia ta, suntem mereu langa tine",
-      "published": "2026-12-09T08:48:46+00:00",
-      "published_human": "2026-12-09T08:48",
       "source": "https://iAfaceri.ro/"
     }
   ],

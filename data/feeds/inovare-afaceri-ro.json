@@ -7,9 +7,17 @@
     "rss": "https://inovare-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T02:16:00.686745+00:00",
+  "updated_at": "2026-12-15T21:52:42.006884+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Automatizări pentru firme mici: ce face Zapier și ce face n8n",
+      "link": "https://inovare-afaceri.ro/automatizari-firme-mici-zapier-n8n",
+      "summary": "",
+      "published": "2026-12-15T13:35:00+00:00",
+      "published_human": "2026-12-15T13:35",
+      "source": "https://inovare-afaceri.ro/"
+    },
     {
       "title": "IZI365: Programări online pentru clinici și saloane",
       "link": "https://inovare-afaceri.ro/programari-online-clinici-saloane-izi365",
@@ -96,14 +104,6 @@
       "summary": "Afla cum influenteaza directiva UE privind transparenta salariala recrutarea prin agentii, obligatiile angajatorilor si termenele aplicabile pana in 2029.",
       "published": "2026-11-03T13:04:51+00:00",
       "published_human": "2026-11-03T13:04",
-      "source": "https://inovare-afaceri.ro/"
-    },
-    {
-      "title": "Iluminatul hotelier: cum creezi spații primitoare și memorabile cu sistemele Visioluce",
-      "link": "https://inovare-afaceri.ro/iluminatul-hotelier-visioluce",
-      "summary": "Afla cum se proiecteaza iluminatul hotelier pentru a crea o atmosfera primitoare. Descopera solutii Visioluce adaptate fiecarui spatiu al hotelului.",
-      "published": "2026-11-03T08:58:15+00:00",
-      "published_human": "2026-11-03T08:58",
       "source": "https://inovare-afaceri.ro/"
     }
   ],
