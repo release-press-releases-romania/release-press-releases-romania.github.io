@@ -7,9 +7,17 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Confortul ca stil: piesele comode pe care le poartă bărbații",
+      "link": "https://ipresa.ro/piese-comode-confortul-barbati/",
+      "summary": "Descopera 12 piese esentiale si sfaturi de asortare pentru o garderoba masculina functionala. Afla cum sa combini materialele pentru un aspect curat in orice sezon. Articolul Confortul ca stil: piesele comode pe care le poartă bărbații apare prima dată în iPresa .",
+      "published": "2026-12-14T13:47:10+00:00",
+      "published_human": "2026-12-14T13:47",
+      "source": "https://iPresa.ro/"
+    },
     {
       "title": "Oud, ambră și tămâie: lumea aromelor orientale",
       "link": "https://ipresa.ro/oud-ambra-si-tamaie-lumea-aromelor-orientale/",
@@ -80,14 +88,6 @@
       "summary": "Programul Comunicate de interes public oferă organizațiilor până la opt publicări gratuite pe lună, cu aprobare făcută de un om. Articolul Asociațiile fără buget de presă pot publica gratuit până la opt comunicate pe lună apare prima dată în iPresa .",
       "published": "2026-10-31T08:25:36+00:00",
       "published_human": "2026-10-31T08:25",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Cum alegi scaunul auto potrivit în funcție de vârsta și greutatea copilului",
-      "link": "https://ipresa.ro/alegi-scaun-auto-copil/",
-      "summary": "Ghid practic pentru selectarea scaunului auto in functie de varsta si dimensiunile copilului. Invele cum verifici compatibilitatea cu masina ta. Articolul Cum alegi scaunul auto potrivit în funcție de vârsta și greutatea copilului apare prima dată în iPresa .",
-      "published": "2026-10-19T07:41:46+00:00",
-      "published_human": "2026-10-19T07:41",
       "source": "https://iPresa.ro/"
     }
   ],

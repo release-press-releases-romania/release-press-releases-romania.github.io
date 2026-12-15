@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Oncolog sau „oncoterapeut”: cine poate trata cancerul în România",
+      "link": "https://doctorite.ro/medic-oncolog-sau-oncoterapeut-diferente",
+      "summary": "Cine este medicul oncolog, ce specialități tratează cancerul, ce înseamnă „oncoterapeut”, ce spune legea despre terapiile complementare, cum verifici.",
+      "published": "2026-12-14T07:35:00+00:00",
+      "published_human": "2026-12-14T07:35",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Radioterapia: ce este, cum se face și ce urmează după tratament",
       "link": "https://doctorite.ro/radioterapie-ce-este-ce-urmeaza-dupa-tratament",
@@ -99,14 +107,6 @@
       "summary": "Îți bei cafeaua dimineața, continui cu un ceai negru după-amiaza și observi abia mai târziu că dinții par mai închiși la culoare. De regulă, schimbarea se.",
       "published": "2026-10-16T07:38:12+00:00",
       "published_human": "2026-10-16T07:38",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "A doua opinie de la un medic din străinătate: cum îi trimiți analizele ca să le poată citi",
-      "link": "https://doctorite.ro/doua-opinie-analize-medicale",
-      "summary": "Descopera pasii esentiali pentru a trimite analizele tale unui medic din strainatate, asigurandu-te ca documentele sunt complete si corect traduse.",
-      "published": "2026-09-24T10:37:42+00:00",
-      "published_human": "2026-09-24T10:37",
       "source": "https://doctorite.ro/"
     }
   ],

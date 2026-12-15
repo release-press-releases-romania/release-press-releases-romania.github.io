@@ -7,9 +7,17 @@
     "rss": "https://casa-sustenabila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "5 lucruri de verificat înainte să oferi cadou un telefon",
+      "link": "https://casa-sustenabila.ro/5-lucruri-de-verificat-inainte-sa-oferi-cadou-un-telefon",
+      "summary": "",
+      "published": "2026-12-14T07:37:56+00:00",
+      "published_human": "2026-12-14T07:37",
+      "source": "https://casa-sustenabila.ro/"
+    },
     {
       "title": "Teren cu utilități: ce verifici înainte de cumpărare",
       "link": "https://casa-sustenabila.ro/teren-cu-utilitati-verifici",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-15T04:39:11+00:00",
       "published_human": "2026-09-15T04:39",
-      "source": "https://casa-sustenabila.ro/"
-    },
-    {
-      "title": "Cât te costă cu adevărat o casă veche: 12 lucruri de verificat înainte de cumpărare",
-      "link": "https://casa-sustenabila.ro/cat-costa-cu-adevarat-casa-veche-verificari-inainte-cumparare",
-      "summary": "Prețul de cumpărare nu spune cât va costa locuința după mutare. Verifică izolația, acoperișul, instalațiile, încălzirea și lucrările necesare.",
-      "published": "2026-08-25T09:51:13+00:00",
-      "published_human": "2026-08-25T09:51",
       "source": "https://casa-sustenabila.ro/"
     }
   ],

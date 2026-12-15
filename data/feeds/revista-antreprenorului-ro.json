@@ -7,9 +7,17 @@
     "rss": "https://revista-antreprenorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Afacere de iarnă: cât costă să deschizi un loc de joacă de interior în 2027",
+      "link": "https://revista-antreprenorului.ro/cost-loc-de-joaca-interior",
+      "summary": "Locurile de joacă de interior rămân un business cu cerere constantă în sezonul rece, însă bugetul de pornire depinde în mare parte de tipul și calitatea echipamentelor alese pentru spațiu.",
+      "published": "2026-12-14T14:48:00+00:00",
+      "published_human": "2026-12-14T14:48",
+      "source": "https://revista-antreprenorului.ro/"
+    },
     {
       "title": "Ce documente emite corect un PFA cu venituri din mai multe surse",
       "link": "https://revista-antreprenorului.ro/documente-pfa-venituri",
@@ -96,14 +104,6 @@
       "summary": "Validarea cererii înainte de investiții mai mari: află ce semnale poți urmări din anunțuri online, întrebările clienților, preț și comenzi pilot.",
       "published": "2026-09-12T10:22:43+00:00",
       "published_human": "2026-09-12T10:22",
-      "source": "https://revista-antreprenorului.ro/"
-    },
-    {
-      "title": "De ce diferă prețul asigurării obligatorii de la un județ la altul pentru exact aceeași mașină?",
-      "link": "https://revista-antreprenorului.ro/de-ce-difera-pretul-asigurarii-obligatorii-de-la-un-judet-la-altul-pentru-exact-aceeasi-masina",
-      "summary": "",
-      "published": "2026-08-27T10:02:00+00:00",
-      "published_human": "2026-08-27T10:02",
       "source": "https://revista-antreprenorului.ro/"
     }
   ],

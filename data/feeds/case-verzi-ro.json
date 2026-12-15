@@ -7,9 +7,17 @@
     "rss": "https://case-verzi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Inteligența artificială pe telefon: la ce te ajută și cum o folosești",
+      "link": "https://case-verzi.ro/inteligenta-artificiala-pe-telefon-la-ce-te-ajuta-si-cum-o-folosesti",
+      "summary": "",
+      "published": "2026-12-14T07:39:48+00:00",
+      "published_human": "2026-12-14T07:39",
+      "source": "https://case-verzi.ro/"
+    },
     {
       "title": "Casă pasivă cu buget mic: misiunea Semper Supra",
       "link": "https://case-verzi.ro/casa-pasiva-buget-mic-semper-supra",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-05-28T07:37:00+00:00",
       "published_human": "2026-05-28T07:37",
-      "source": "https://case-verzi.ro/"
-    },
-    {
-      "title": "Operația de colecist laparoscopică: beneficii pentru pacient",
-      "link": "https://case-verzi.ro/operatia-de-colecist-laparoscopica-beneficii-pentru-pacient",
-      "summary": "",
-      "published": "2026-05-10T06:30:00+00:00",
-      "published_human": "2026-05-10T06:30",
       "source": "https://case-verzi.ro/"
     }
   ],

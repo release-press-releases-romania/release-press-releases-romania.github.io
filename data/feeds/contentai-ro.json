@@ -7,9 +7,17 @@
     "rss": "https://contentai.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Fustele midi iarna: combinații care țin de cald",
+      "link": "https://contentai.ro/fustele-midi-iarna-combinatii-care-tin-de-cald",
+      "summary": "",
+      "published": "2026-12-14T08:02:04+00:00",
+      "published_human": "2026-12-14T08:02",
+      "source": "https://contentai.ro/"
+    },
     {
       "title": "Cadouri pentru prietena cea mai bună, pe stilul ei",
       "link": "https://contentai.ro/cadouri-prietena-stilul-ei",
@@ -96,14 +104,6 @@
       "summary": "În Republica Moldova, limba oficială este româna. Se mai vorbesc rusa, găgăuza și ucraineana. Vezi unde se vorbește fiecare limbă.",
       "published": "2026-11-26T12:23:42+00:00",
       "published_human": "2026-11-26T12:23",
-      "source": "https://contentai.ro/"
-    },
-    {
-      "title": "Electrocasnice second-hand: verificări la ridicare",
-      "link": "https://contentai.ro/electrocasnice-second-hand-verificari-ridicare",
-      "summary": "Electrocasnice second-hand: verifică modelul, starea, funcțiile, accesoriile, documentele și transportul înainte de a confirma cumpărarea.",
-      "published": "2026-11-19T18:38:08+00:00",
-      "published_human": "2026-11-19T18:38",
       "source": "https://contentai.ro/"
     }
   ],

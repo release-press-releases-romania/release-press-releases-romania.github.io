@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-14T05:44:57.593779+00:00",
+  "updated_at": "2026-12-15T02:16:00.686745+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Consultanta în transparență salarială: 7 criterii de alegere",
+      "link": "https://antreprenorclub.ro/transparenta-salariala-7-criterii-pentru-alegerea-consultantului",
+      "summary": "Descopera cum sa alegi consultantul potrivit pentru transparenta salariala. 7 criterii esentiale pentru un proiect de succes.",
+      "published": "2026-12-14T10:38:37+00:00",
+      "published_human": "2026-12-14T10:38",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Ce scrii pe un banner? Exemple de texte pentru fiecare domeniu de activitate",
       "link": "https://antreprenorclub.ro/exemple-de-texte-banner",
@@ -96,14 +104,6 @@
       "summary": "Află cum inventariezi, grupezi, fotografiezi și prezinți stocurile sau echipamentele nefolosite pentru a atrage cumpărători potriviți.",
       "published": "2026-08-14T09:39:26+00:00",
       "published_human": "2026-08-14T09:39",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Recuperarea după o operație laparoscopică: recomandări utile",
-      "link": "https://antreprenorclub.ro/recuperarea-dupa-o-operatie-laparoscopica-recomandari-utile",
-      "summary": "",
-      "published": "2026-07-31T08:32:01+00:00",
-      "published_human": "2026-07-31T08:32",
       "source": "https://antreprenorclub.ro/"
     }
   ],
