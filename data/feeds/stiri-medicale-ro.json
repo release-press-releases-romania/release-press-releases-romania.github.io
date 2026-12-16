@@ -7,9 +7,17 @@
     "rss": "https://stiri-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T21:52:42.006884+00:00",
+  "updated_at": "2026-12-16T09:53:34.908160+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Dăruim prin Mișcare 19.12.2026",
+      "link": "https://stiri-medicale.ro/daruim-prin-miscare-19-12-2026/",
+      "summary": "Dăruim prin Mișcare lansează campania de donații de Crăciun: aproximativ 500 de copii au nevoie de sprijinul comunității Pe 19&#8230; Articolul Dăruim prin Mișcare 19.12.2026 apare prima dată în Stiri Medicale .",
+      "published": "2026-12-16T09:09:17+00:00",
+      "published_human": "2026-12-16T09:09",
+      "source": "https://stiri-medicale.ro/"
+    },
     {
       "title": "Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate",
       "link": "https://stiri-medicale.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate/",
@@ -96,14 +104,6 @@
       "summary": "Cea mai eficientă metodă de prevenție și de protecție în cazul gripei sezoniere este vaccinul antigripal. Modificat anual sau ori&#8230; Articolul Vaccinul antigripal: cine trebuie să se vaccineze și când? apare prima dată în Stiri Medicale .",
       "published": "2026-08-13T09:29:31+00:00",
       "published_human": "2026-08-13T09:29",
-      "source": "https://stiri-medicale.ro/"
-    },
-    {
-      "title": "Când poate fi luată în calcul autohemoterapia ca terapie complementară",
-      "link": "https://stiri-medicale.ro/cand-poate-fi-luata-in-calcul-autohemoterapia-ca-terapie-complementara/",
-      "summary": "În ultimii ani, interesul pentru terapiile complementare a crescut considerabil, în special în rândul persoanelor care urmează tratamente pentru afecțiuni&#8230; Articolul Când poate fi luată în calcul autohemoterapia ca terapie complementară apare prima dată în Stiri Medicale .",
-      "published": "2026-07-25T11:56:06+00:00",
-      "published_human": "2026-07-25T11:56",
       "source": "https://stiri-medicale.ro/"
     }
   ],

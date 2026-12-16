@@ -7,9 +7,17 @@
     "rss": "https://info-santate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-15T21:52:42.006884+00:00",
+  "updated_at": "2026-12-16T09:53:34.908160+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Concentrarea dincolo de cofeină: rolul alimentației și al nutrienților în activitatea cognitivă",
+      "link": "https://info-santate.ro/concentrarea-dincolo-de-cofeina-rolul-alimentatiei-si-al-nutrientilor-in-activitatea-cognitiva/",
+      "summary": "Capacitatea de concentrare ne influențează activitatea profesională, procesul de învățare și modul în care gestionăm responsabilitățile cotidiene. În perioadele solicitante&#8230; Articolul Concentrarea dincolo de cofeină: rolul alimentației și al nutrienților în activitatea cognitivă apare prima dată în Info Sanatate .",
+      "published": "2026-12-16T07:56:19+00:00",
+      "published_human": "2026-12-16T07:56",
+      "source": "https://info-santate.ro/"
+    },
     {
       "title": "Teste rapide (strep, gripă) vs. culturi și antibiograme la copii – când se justifică fiecare abordare? Informații pentru 2026",
       "link": "https://info-santate.ro/teste-rapide-strep-gripa-vs-culturi-si-antibiograme-la-copii-cand-se-justifica-fiecare-abordare-informatii-pentru-2026/",
@@ -72,14 +80,6 @@
       "summary": "Metalele grele se leaga de proteine si minerale esentiale, ceea ce ingreuneaza eliminarea lor naturala din organism. Articolul De ce anumite metale grele persistă în organism ani întregi după încetarea expunerii? apare prima dată în Info Sanatate .",
       "published": "2026-11-26T06:32:33+00:00",
       "published_human": "2026-11-26T06:32",
-      "source": "https://info-santate.ro/"
-    },
-    {
-      "title": "Gingia inflamată în jurul unei coroane dentare: ce poate indica această problemă?",
-      "link": "https://info-santate.ro/gingia-inflamata-in-jurul-unei-coroane-dentare-ce-poate-indica-aceasta-problema/",
-      "summary": "Ai observat că gingia din jurul unei coroane dentare este mai roșie decât în restul gurii sau că sângerează de&#8230; Articolul Gingia inflamată în jurul unei coroane dentare: ce poate indica această problemă? apare prima dată în Info Sanatate .",
-      "published": "2026-11-23T09:47:29+00:00",
-      "published_human": "2026-11-23T09:47",
       "source": "https://info-santate.ro/"
     }
   ],
