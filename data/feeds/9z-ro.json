@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@9z",
     "rss": "https://social.5th.ro/@9z.rss"
   },
-  "updated_at": "2026-12-16T09:53:34.908160+00:00",
+  "updated_at": "2026-12-16T19:58:00.204455+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Trucuri financiare pentru lash artiști independenți",
+      "link": "https://9z.ro/trucuri-financiare-lash-artist",
+      "summary": "Afla cum planifici stocul si folosesti punctele de fidelitate. Aplici trucuri financiare simple ca sa reduci costurile lunare de materiale pentru extensii.",
+      "published": "2026-12-16T14:58:46+00:00",
+      "published_human": "2026-12-16T14:58",
+      "source": "https://9z.ro/"
+    },
     {
       "title": "Ce aduce noua generație de smartphone-uri premium: funcții care contează cu adevărat",
       "link": "https://9z.ro/ce-aduce-noua-generatie-de-smartphone-uri-premium-functii-care-conteaza-cu-adevarat",
@@ -99,14 +107,6 @@
       "summary": "IRDASYS dezvoltă site-uri fără WordPress, aplicații web adaptate proceselor interne și magazine online personalizate, cu integrări ERP, furnizori și curieri.",
       "published": "2026-12-08T12:24:47+00:00",
       "published_human": "2026-12-08T12:24",
-      "source": "https://9z.ro/"
-    },
-    {
-      "title": "Viralio, studioul AI românesc ales de 31.000 de creatori",
-      "link": "https://9z.ro/viralio-studio-ai-romanesc-31000-creatori",
-      "summary": "Viralio adună într-un singur cont peste 60 de modele AI pentru video, imagini și voce, în română, cu plată în lei. Ce poți face cu el și cât costă.",
-      "published": "2026-12-08T11:31:04+00:00",
-      "published_human": "2026-12-08T11:31",
       "source": "https://9z.ro/"
     }
   ],
