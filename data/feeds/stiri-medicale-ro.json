@@ -7,9 +7,17 @@
     "rss": "https://stiri-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Microbiomul intestinal e celebru. Dar cel oral?",
+      "link": "https://stiri-medicale.ro/microbiom-oral-sanatate/",
+      "summary": "Cavitatea orala gazduieste peste 700 de specii bacteriene. Inveleste cum acest ecosistem complex influenteaza sanatatea generala si de ce igiena traditionala poate fi insuficienta. Articolul Microbiomul intestinal e celebru. Dar cel oral? apare prima dată în Stiri Medicale .",
+      "published": "2026-12-17T11:01:08+00:00",
+      "published_human": "2026-12-17T11:01",
+      "source": "https://stiri-medicale.ro/"
+    },
     {
       "title": "Dăruim prin Mișcare 19.12.2026",
       "link": "https://stiri-medicale.ro/daruim-prin-miscare-19-12-2026/",
@@ -96,14 +104,6 @@
       "summary": "Aproape jumătate dintre femei se &#238;nvinovățesc pentru schimbările corporale din menopauză Aproape jumătate (47%) dintre femeile din Rom&#226;nia care trec&#8230; Articolul Sondaj Novo România: greutatea, schimbarea cea mai des observată la menopauză apare prima dată în Stiri Medicale .",
       "published": "2026-09-23T12:54:00+00:00",
       "published_human": "2026-09-23T12:54",
-      "source": "https://stiri-medicale.ro/"
-    },
-    {
-      "title": "Vaccinul antigripal: cine trebuie să se vaccineze și când?",
-      "link": "https://stiri-medicale.ro/vaccinul-antigripal-cine-trebuie-sa-se-vaccineze-si-cand/",
-      "summary": "Cea mai eficientă metodă de prevenție și de protecție în cazul gripei sezoniere este vaccinul antigripal. Modificat anual sau ori&#8230; Articolul Vaccinul antigripal: cine trebuie să se vaccineze și când? apare prima dată în Stiri Medicale .",
-      "published": "2026-08-13T09:29:31+00:00",
-      "published_human": "2026-08-13T09:29",
       "source": "https://stiri-medicale.ro/"
     }
   ],

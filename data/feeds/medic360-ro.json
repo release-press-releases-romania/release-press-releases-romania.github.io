@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "„Codul Anticancer” de Silviu Brînzoi: despre ce este cartea și cui se adresează",
+      "link": "https://medic360.ro/codul-anticancer-silviu-brinzoi/",
+      "summary": "Codul Anticancer, de Silviu Brinzoi, este o carte educationala despre preventie, nutritie, stil de viata si terapii complementare. Autorul precizeaza ca nu inlocuieste tratamentul oncologic. Articolul „Codul Anticancer” de Silviu Brînzoi: despre ce este cartea și cui se adresează apare prima dată în Medic 360 .",
+      "published": "2026-12-17T11:34:24+00:00",
+      "published_human": "2026-12-17T11:34",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Marketing medical: cum își construiește o clinică privată vizibilitatea și încrederea pacienților",
       "link": "https://medic360.ro/marketing-medical-promovare-clinici/",
@@ -72,14 +80,6 @@
       "summary": "Descopera cum adapteaza presiunea modul automat si ce piese primesti in cutie. Ghid practic pentru utilizarea corecta a aparatului. Articolul ResMed AirSense 10 AutoSet: ce face modul automat de presiune și ce primești în pachet apare prima dată în Medic 360 .",
       "published": "2026-11-18T14:42:26+00:00",
       "published_human": "2026-11-18T14:42",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Diareea în timpul tratamentului oncologic: ce poți face acasă și când suni medicul",
-      "link": "https://medic360.ro/diaree-timpul-tratamentului/",
-      "summary": "Descopera masurile de acasa si semnele de alarma pentru diareea in timpul tratamentului oncologic. Informatii clare pentru o recuperare mai rapida. Articolul Diareea în timpul tratamentului oncologic: ce poți face acasă și când suni medicul apare prima dată în Medic 360 .",
-      "published": "2026-10-27T09:11:38+00:00",
-      "published_human": "2026-10-27T09:11",
       "source": "https://medic360.ro/"
     }
   ],

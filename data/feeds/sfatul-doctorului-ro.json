@@ -7,9 +7,33 @@
     "rss": "https://sfatul-doctorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce face modul rampă la aparatul CPAP: acomodarea la presiune în primele minute",
+      "link": "https://sfatul-doctorului.ro/modul-rampa-aparat-cpap/",
+      "summary": "Modul rampa scade presiunea la pornire pentru a facilita adormirea. Afla ce rezolva, ce nu rezolva si cand trebuie sa discuti cu medicul despre setari. Articolul Ce face modul rampă la aparatul CPAP: acomodarea la presiune în primele minute apare prima dată în Sfatul Doctorului .",
+      "published": "2026-12-17T15:19:21+00:00",
+      "published_human": "2026-12-17T15:19",
+      "source": "https://sfatul-doctorului.ro/"
+    },
+    {
+      "title": "Terapii complementare în oncologie: ce înseamnă și ce să întrebați medicul",
+      "link": "https://sfatul-doctorului.ro/codul-anticancer-terapii-complementare/",
+      "summary": "Terapiile complementare in oncologie se folosesc alaturi de tratamentul standard, nu in locul lui. Articolul explica diferenta fata de cele alternative si ce intrebari puneti medicului oncolog. Articolul Terapii complementare în oncologie: ce înseamnă și ce să întrebați medicul apare prima dată în Sfatul Doctorului .",
+      "published": "2026-12-17T11:34:26+00:00",
+      "published_human": "2026-12-17T11:34",
+      "source": "https://sfatul-doctorului.ro/"
+    },
+    {
+      "title": "Greșelile care îți pot compromite implantul dentar de Crăciun",
+      "link": "https://sfatul-doctorului.ro/greseli-implant-dentar-craciun/",
+      "summary": "Un zambet nou nu inseamna os vindecat. Iata ce trebuie sa stii despre ingrijirea implantului in timpul sarbatorilor. Articolul Greșelile care îți pot compromite implantul dentar de Crăciun apare prima dată în Sfatul Doctorului .",
+      "published": "2026-12-17T09:12:01+00:00",
+      "published_human": "2026-12-17T09:12",
+      "source": "https://sfatul-doctorului.ro/"
+    },
     {
       "title": "Doctor stomatolog si stomatologia moderna: sfaturi pentru un zambet sanatos",
       "link": "https://sfatul-doctorului.ro/doctor-stomatolog-si-stomatologia-moderna-sfaturi-pentru-un-zambet-sanatos/",
@@ -56,30 +80,6 @@
       "summary": "Descoperă principalele tipuri de masaj și beneficiile acestora pentru sănătatea fizică și mentală. De la masajul suedez și Deep Tissue până la masajul terapeutic, sportiv, thailandez și Hawaiian Lomi-Lomi, fiecare tehnică răspunde unor nevoi diferite. Află cum poate contribui masajul la reducerea stresului, ameliorarea tensiunilor musculare, îmbunătățirea mobilității și menținerea stării generale de bine, dar și cum să alegi tehnica potrivită stilului tău de viață. Articolul Principalele tipuri de masaj și beneficiile lor pentru sănătate apare prima dată în Sfatul Doctorului .",
       "published": "2026-11-26T14:19:56+00:00",
       "published_human": "2026-11-26T14:19",
-      "source": "https://sfatul-doctorului.ro/"
-    },
-    {
-      "title": "10 avantaje ale unui centru specializat în terapia durerii",
-      "link": "https://sfatul-doctorului.ro/centru-specializat-terapia-durerii/",
-      "summary": "Un centru specializat in terapia durerii ofera un plan personalizat, combinand evaluarea medicala, procedurile necesare si recuperarea pentru a-ti imbunatati mobilitatea. Articolul 10 avantaje ale unui centru specializat în terapia durerii apare prima dată în Sfatul Doctorului .",
-      "published": "2026-11-11T11:19:57+00:00",
-      "published_human": "2026-11-11T11:19",
-      "source": "https://sfatul-doctorului.ro/"
-    },
-    {
-      "title": "De ce este important detartrajul?",
-      "link": "https://sfatul-doctorului.ro/de-ce-este-important-detartrajul/",
-      "summary": "Detartraj: primul pas pentru prevenirea bolii parodontale Periajul efectuat de două ori pe zi și folosirea aței dentare reprezintă obiceiuri esențiale pentru menținerea sănătății orale, însă acestea nu sunt întotdeauna suficiente pentru a îndepărta toate depunerile care se formează pe suprafața dinților. În timp, placa bacteriană se poate transforma în tartru, iar acesta favorizează dezvoltarea [&#8230;] Articolul De ce este important detartrajul? apare prima dată în Sfatul Doctorului .",
-      "published": "2026-10-27T10:37:11+00:00",
-      "published_human": "2026-10-27T10:37",
-      "source": "https://sfatul-doctorului.ro/"
-    },
-    {
-      "title": "Ce conține mierea afrodisiacă și cum acționează în cuplu",
-      "link": "https://sfatul-doctorului.ro/mierea-afrodisiaca-compozitie/",
-      "summary": "Descopera compozitia si mecanismul de actiune al produsului. Afla cum ingredientele vegetale sustin vitalitatea ambilor parteneri in mod natural. Articolul Ce conține mierea afrodisiacă și cum acționează în cuplu apare prima dată în Sfatul Doctorului .",
-      "published": "2026-10-19T07:07:46+00:00",
-      "published_human": "2026-10-19T07:07",
       "source": "https://sfatul-doctorului.ro/"
     }
   ],

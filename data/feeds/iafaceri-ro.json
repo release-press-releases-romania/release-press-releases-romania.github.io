@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Prețurile apartamentelor din Chișinău în decembrie 2026: mediana este de 2.123 €/m²",
+      "link": "https://iafaceri.ro/preturi-apartamente-chisinau-decembrie-2026",
+      "summary": "Mediana pretului apartamentelor din Chisinau in decembrie 2026 este de 2.123 euro/mp. Afla diferenta de pret intre sectoare si chirii tipice.",
+      "published": "2026-12-17T09:39:25+00:00",
+      "published_human": "2026-12-17T09:39",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Business Model Canvas: modelul de afaceri al firmei pe o singură pagină",
       "link": "https://iafaceri.ro/business-model-canvas-model-de-afaceri-pe-o-pagina",
@@ -96,14 +104,6 @@
       "summary": "Descoperă cum poți externaliza producția video în București, de la podcasturi și interviuri la Reels și conținut corporate, cu Fabrica de Podcasturi.",
       "published": "2026-12-09T19:02:00+00:00",
       "published_human": "2026-12-09T19:02",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "STAGE Nice Dining – gastronomia la nivel de artă",
-      "link": "https://iafaceri.ro/un-concept-romanesc-de-ospitalitate-in-care-rafinamentul-culinar",
-      "summary": "STAGE Nice Dining – restaurantul din Galați care redefinește experiența gastronomică",
-      "published": "2026-12-09T15:07:36+00:00",
-      "published_human": "2026-12-09T15:07",
       "source": "https://iAfaceri.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://inovare-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "CRM pentru o firmă mică: când îți trebuie și cum alegi unul",
+      "link": "https://inovare-afaceri.ro/crm-pentru-o-firma-mica-cand-iti-trebuie",
+      "summary": "Semnele că o firmă mică are nevoie de un CRM, ce funcții contează la început și ce verifici înainte să alegi unul.",
+      "published": "2026-12-17T09:05:00+00:00",
+      "published_human": "2026-12-17T09:05",
+      "source": "https://inovare-afaceri.ro/"
+    },
     {
       "title": "Automatizări pentru firme mici: ce face Zapier și ce face n8n",
       "link": "https://inovare-afaceri.ro/automatizari-firme-mici-zapier-n8n",
@@ -96,14 +104,6 @@
       "summary": "Descopera cum fintriks.com integreaza instrumente CFD si analiza in timp real in platforme de tranzactionare moderne, adaptate nevoilor tale de investitor.",
       "published": "2026-11-10T10:18:54+00:00",
       "published_human": "2026-11-10T10:18",
-      "source": "https://inovare-afaceri.ro/"
-    },
-    {
-      "title": "Recrutarea prin agenții și noua directivă europeană: 5 întrebări despre ce se schimbă până în 2029",
-      "link": "https://inovare-afaceri.ro/recrutare-transparenta-salariala-pana-in-2029",
-      "summary": "Afla cum influenteaza directiva UE privind transparenta salariala recrutarea prin agentii, obligatiile angajatorilor si termenele aplicabile pana in 2029.",
-      "published": "2026-11-03T13:04:51+00:00",
-      "published_human": "2026-11-03T13:04",
       "source": "https://inovare-afaceri.ro/"
     }
   ],

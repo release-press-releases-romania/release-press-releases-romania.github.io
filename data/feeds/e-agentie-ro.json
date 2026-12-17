@@ -7,9 +7,17 @@
     "rss": "https://e-agentie.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Raportul SEO: ce conține și cum îl citești",
+      "link": "https://e-agentie.ro/ghiduri/raportul-seo",
+      "summary": "Ce arată un raport SEO lunar (afișări, clicuri, CTR, poziții, indexare, linkuri), cum îl citești corect și semnele unui raport care nu schimbă nimic.",
+      "published": "2026-12-17T09:20:00+00:00",
+      "published_human": "2026-12-17T09:20",
+      "source": "https://e-agentie.ro/"
+    },
     {
       "title": "Google Analytics 4 (GA4): ghid de configurare și rapoartele care contează",
       "link": "https://e-agentie.ro/ghiduri/google-analytics-4",

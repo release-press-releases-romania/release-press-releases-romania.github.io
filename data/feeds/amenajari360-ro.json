@@ -7,9 +7,17 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-17T08:37:58.932531+00:00",
+  "updated_at": "2026-12-17T15:53:55.033068+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cât costă deblocarea unei uși în București? DEBLO explică",
+      "link": "https://amenajari360.ro/cat-costa-deblocarea-unei-usi-in-bucuresti",
+      "summary": "Cât costă deblocarea unei uși în București? Vezi un calcul cu deplasare și TVA și află ce să întrebi înainte de a accepta intervenția.",
+      "published": "2026-12-17T14:50:11+00:00",
+      "published_human": "2026-12-17T14:50",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Centrală termică pe gaz sau electrică? Avantaje și dezavantaje",
       "link": "https://amenajari360.ro/centrala-termica-pe-gaz-sau-electrica-avantaje-si-dezavantaje",
@@ -96,14 +104,6 @@
       "summary": "eScaune.ro a lansat gratuit Studioul de amenajare 2D în browser, fără cont, plus calculatoare pentru scaune dining și bar. Procesare 100% privată.",
       "published": "2026-11-25T05:50:18+00:00",
       "published_human": "2026-11-25T05:50",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Folii din silicon tăiate custom la comandă: Protecție milimetrică pentru navigații auto, imprimante și orice alt ecran la doar 29.90 lei",
-      "link": "https://amenajari360.ro/folii-din-silicon-taiate-custom-la-comanda-protectie-milimetrica-pentru-navigatii-auto-imprimante-si-orice-alt-ecran-la-doar-29-90-lei",
-      "summary": "",
-      "published": "2026-11-23T12:24:45+00:00",
-      "published_human": "2026-11-23T12:24",
       "source": "https://amenajari360.ro/"
     }
   ],
