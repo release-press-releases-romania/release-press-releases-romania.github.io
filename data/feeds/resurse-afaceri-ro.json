@@ -7,9 +7,17 @@
     "rss": "https://resurse-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-18T00:48:57.163283+00:00",
+  "updated_at": "2026-12-18T06:47:31.231871+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Model de contract de închiriere a unui apartament între persoane fizice",
+      "link": "https://resurse-afaceri.ro/model-de-contract-de-inchiriere-a-unui-apartament-intre-persoane",
+      "summary": "",
+      "published": "2026-12-18T05:40:00+00:00",
+      "published_human": "2026-12-18T05:40",
+      "source": "https://resurse-afaceri.ro/"
+    },
     {
       "title": "Platforma fintriks.com – o combinație între instrumente profesionale și o interfață ușor de utilizat",
       "link": "https://resurse-afaceri.ro/platforma-fintriks-tranzactionare-online",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-14T09:07:58+00:00",
       "published_human": "2025-11-14T09:07",
-      "source": "https://resurse-afaceri.ro/"
-    },
-    {
-      "title": "Recuperarea după o penalizare Google: pașii esențiali pentru a reveni în SERP",
-      "link": "https://resurse-afaceri.ro/recuperarea-dupa-o-penalizare-google-pasii-esentiali-pentru-a-reveni-in-serp",
-      "summary": "",
-      "published": "2025-11-14T07:32:14+00:00",
-      "published_human": "2025-11-14T07:32",
       "source": "https://resurse-afaceri.ro/"
     }
   ],
