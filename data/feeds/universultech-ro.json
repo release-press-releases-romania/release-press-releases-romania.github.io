@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@UniversulTech",
     "rss": "https://social.5th.ro/@UniversulTech.rss"
   },
-  "updated_at": "2026-12-17T20:39:23.190398+00:00",
+  "updated_at": "2026-12-18T00:48:57.163283+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Qwen3 TTS aduce sinteza vocală multilingvă în browser",
+      "link": "https://universultech.ro/qwen3-tts-sinteza-vocala-in-browser/",
+      "summary": "Qwen3 TTS este un studio AI în browser pentru sinteză vocală multilingvă, proiectarea vocilor din descrieri și clonare vocală, cu acces gratuit pentru teste. Articolul Qwen3 TTS aduce sinteza vocală multilingvă în browser apare prima dată în Universul Tech .",
+      "published": "2026-12-17T21:42:22+00:00",
+      "published_human": "2026-12-17T21:42",
+      "source": "https://UniversulTech.ro/"
+    },
     {
       "title": "Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone",
       "link": "https://universultech.ro/multisplit-daikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/",
@@ -100,17 +108,17 @@
       "published": "2026-08-27T11:46:06+00:00",
       "published_human": "2026-08-27T11:46",
       "source": "https://UniversulTech.ro/"
-    },
-    {
-      "title": "De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă",
-      "link": "https://universultech.ro/de-la-bord-clasic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/",
-      "summary": "Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe&#8230; Articolul De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă apare prima dată în Universul Tech .",
-      "published": "2026-08-19T19:36:21+00:00",
-      "published_human": "2026-08-19T19:36",
-      "source": "https://UniversulTech.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@UniversulTech/117803826975248652",
+      "summary": "💡Qwen3 TTS este un studio AI în browser pentru sinteză vocală multilingvă, proiectarea vocilor din descrieri și clonare vocală, cu acces gratuit pentru teste. ✅ https:// universultech.ro/qwen3-tts-sin teza-vocala-in-browser/",
+      "published": "2026-12-17T21:42:26+00:00",
+      "published_human": "2026-12-17T21:42",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@UniversulTech/117727911877917403",
@@ -197,14 +205,6 @@
       "summary": "💡La prima vedere, diferența pare simplă: una se montează în casă, cealaltă afară. În realitate, alegerea ține de mai mult decât locul în care fixezi camera. O cameră de exterior este construită să suporte ploaie, praf, variații de temperatură și lumină mult mai dificilă. Una de interior este optimizată pentru spații mai mici, instalare discretă și… ✅ https:// universultech.ro/camera-de-int erior-sau-camera-de-exterior-diferentele-care-conteaza-la-alegere-explicate-de-spy-shop/",
       "published": "2026-08-27T11:46:11+00:00",
       "published_human": "2026-08-27T11:46",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@UniversulTech/117123854133252660",
-      "summary": "💡Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe modele noi seamănă tot mai mult cu niște dispozitive conectate pe patru roți. Ecranele au devenit mai mari, sistemele de operare mai complexe, iar mașina poate primi actualizări software, poate memora preferințele șoferului și poate… ✅ https:// universultech.ro/de-la-bord-cl asic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/",
-      "published": "2026-08-19T19:36:24+00:00",
-      "published_human": "2026-08-19T19:36",
       "source": "Mastodon"
     }
   ]
