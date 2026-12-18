@@ -7,7 +7,7 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-18T06:47:31.231871+00:00",
+  "updated_at": "2026-12-18T14:05:32.298135+00:00",
   "status": "ok",
   "items": [
     {
@@ -91,19 +91,19 @@
       "source": "https://antreprenorclub.ro/"
     },
     {
+      "title": "Distanța de siguranță în trafic. De ce câteva secunde în plus contează la frânare",
+      "link": "https://antreprenorclub.ro/distanta-de-siguranta-in-trafic-de-ce-cateva-secunde-in-plus-conteaza-la-franare",
+      "summary": "",
+      "published": "2026-08-26T08:22:00+00:00",
+      "published_human": "2026-08-26T08:22",
+      "source": "https://antreprenorclub.ro/"
+    },
+    {
       "title": "Materiale promoționale pentru companii mici: ce merită cu adevărat bugetul",
       "link": "https://antreprenorclub.ro/materiale-promotionale-pentru-companii-mici-ce-merita-cu-adevarat-bugetul",
       "summary": "",
       "published": "2026-08-20T04:47:25+00:00",
       "published_human": "2026-08-20T04:47",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Cum transformi stocurile și echipamentele nefolosite în capital de lucru: ghid CSV.RO pentru firme",
-      "link": "https://antreprenorclub.ro/cum-transformi-stocurile-echipamentele-nefolosite-capital-de-lucru",
-      "summary": "Află cum inventariezi, grupezi, fotografiezi și prezinți stocurile sau echipamentele nefolosite pentru a atrage cumpărători potriviți.",
-      "published": "2026-08-14T09:39:26+00:00",
-      "published_human": "2026-08-14T09:39",
       "source": "https://antreprenorclub.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://eadvertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-18T06:47:31.231871+00:00",
+  "updated_at": "2026-12-18T14:05:32.298135+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Exemple de articole SEO: cinci tipuri și planul fiecăruia",
+      "link": "https://eadvertorial.ro/ghiduri/exemple-articole-seo",
+      "summary": "Cinci tipuri de articole SEO, fiecare cu un plan de exemplu: ghidul cu pași, lista, comparația, răspunsul la o întrebare și advertorialul. Ce au în comun și cum le adaptezi.",
+      "published": "2026-12-18T07:47:00+00:00",
+      "published_human": "2026-12-18T07:47",
+      "source": "https://eadvertorial.ro/"
+    },
     {
       "title": "Lista platformelor gratuite pentru comunicate de presă",
       "link": "https://eadvertorial.ro/ghiduri/top-5-platforme-gratuite-pentru-publicarea-comunicatelor-de-presa-online",
@@ -94,14 +102,6 @@
       "title": "Cum scrii un comunicat de presă eficient",
       "link": "https://eadvertorial.ro/ghiduri/cum-sa-scrii-un-comunicat-de-presa-eficient",
       "summary": "Cum scrii un comunicat de presă, pas cu pas: titlul, primul paragraf, corpul cu date, citatele, paragraful despre firmă și verificările de la final.",
-      "published": "2026-04-11T08:00:00+00:00",
-      "published_human": "2026-04-11T08:00",
-      "source": "https://eadvertorial.ro/"
-    },
-    {
-      "title": "Cum folosești ChatGPT pentru redactarea articolelor",
-      "link": "https://eadvertorial.ro/ghiduri/cum-sa-folosesti-chatgpt-ai-pentru-redactarea-articolelor",
-      "summary": "Workflow cu AI: prompturi, fact-check, ton de brand, limite legate de acuratețe și când intervine redactorul uman. Trimiteri la AIO și articole SEO.",
       "published": "2026-04-11T08:00:00+00:00",
       "published_human": "2026-04-11T08:00",
       "source": "https://eadvertorial.ro/"

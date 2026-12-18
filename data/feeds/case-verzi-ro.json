@@ -7,9 +7,17 @@
     "rss": "https://case-verzi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-18T06:47:31.231871+00:00",
+  "updated_at": "2026-12-18T14:05:32.298135+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce spațiu, ce racorduri și ce curent cere montajul unei centrale pe peleți",
+      "link": "https://case-verzi.ro/spatiu-racord-curent-centrale-peleti",
+      "summary": "Afla ce racord si cat spatiu ai nevoie pentru montajul corect al unui cazan pe peleti. Msoara cotele si verifica alimentarea electrica inainte de comanda.",
+      "published": "2026-12-18T08:33:41+00:00",
+      "published_human": "2026-12-18T08:33",
+      "source": "https://case-verzi.ro/"
+    },
     {
       "title": "Inteligența artificială pe telefon: la ce te ajută și cum o folosești",
       "link": "https://case-verzi.ro/inteligenta-artificiala-pe-telefon-la-ce-te-ajuta-si-cum-o-folosesti",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-07-31T08:32:01+00:00",
       "published_human": "2026-07-31T08:32",
-      "source": "https://case-verzi.ro/"
-    },
-    {
-      "title": "Ce funcții AI contează într-o locuință modernă?",
-      "link": "https://case-verzi.ro/ce-functii-ai-conteaza-intr-o-locuinta-moderna",
-      "summary": "",
-      "published": "2026-05-28T07:37:00+00:00",
-      "published_human": "2026-05-28T07:37",
       "source": "https://case-verzi.ro/"
     }
   ],

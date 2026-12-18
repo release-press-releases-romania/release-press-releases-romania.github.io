@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@brasov",
     "rss": "https://social.5th.ro/@brasov.rss"
   },
-  "updated_at": "2026-12-18T06:47:31.231871+00:00",
+  "updated_at": "2026-12-18T14:05:32.298135+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Agenție sau consultant de marketing în Brașov? Ce verifici după un an în care vânzările au fost sub așteptări",
+      "link": "https://brasov-azi.ro/agentie-consultant-marketing-brasov",
+      "summary": "Ce verifică un IMM industrial din Brașov după un an sub plan, înainte să aleagă o agenție de marketing, un consultant sau un director de marketing extern.",
+      "published": "2026-12-18T08:00:00+00:00",
+      "published_human": "2026-12-18T08:00",
+      "source": "https://brasov-azi.ro/"
+    },
     {
       "title": "Pure Glow Cleaning: curățenie scări de bloc în Brașov",
       "link": "https://brasov-azi.ro/pure-glow-curatenie-scari-de-bloc-brasov",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-07-16T19:24:08+00:00",
       "published_human": "2026-07-16T19:24",
-      "source": "https://brasov-azi.ro/"
-    },
-    {
-      "title": "ecomTEAM 2026 – Navigating the New eCommerce Era",
-      "link": "https://brasov-azi.ro/ecomteam-2026-navigating-the-new-ecommerce-era",
-      "summary": "",
-      "published": "2026-06-24T07:10:43+00:00",
-      "published_human": "2026-06-24T07:10",
       "source": "https://brasov-azi.ro/"
     }
   ],
