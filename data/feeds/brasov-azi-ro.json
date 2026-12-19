@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@brasov",
     "rss": "https://social.5th.ro/@brasov.rss"
   },
-  "updated_at": "2026-12-19T14:23:49.000266+00:00",
+  "updated_at": "2026-12-19T19:11:04.836140+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Unic în România: elevii din Adjud fac recensământul acustic",
+      "link": "https://brasov-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071",
+      "summary": "NOCTURNA 0071: elevii din Adjud, Vrancea, construiesc la „Principele Radu” și „Emil Botta” stațiile pentru recensământul acustic al păsărilor migratoare.",
+      "published": "2026-12-19T16:24:05+00:00",
+      "published_human": "2026-12-19T16:24",
+      "source": "https://brasov-azi.ro/"
+    },
     {
       "title": "Agenție sau consultant de marketing în Brașov? Ce verifici după un an în care vânzările au fost sub așteptări",
       "link": "https://brasov-azi.ro/agentie-consultant-marketing-brasov",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-08-31T12:07:34+00:00",
       "published_human": "2026-08-31T12:07",
-      "source": "https://brasov-azi.ro/"
-    },
-    {
-      "title": "Ai sub 30 de ani și nu lucrezi, nici nu studiezi? Nu ești singur — și ai o soluție",
-      "link": "https://brasov-azi.ro/ai-sub-30-de-ani-si-nu-lucrezi-nici-nu-studiezi-nu-esti-singur-si-ai-o-solutie",
-      "summary": "",
-      "published": "2026-07-16T19:24:08+00:00",
-      "published_human": "2026-07-16T19:24",
       "source": "https://brasov-azi.ro/"
     }
   ],
