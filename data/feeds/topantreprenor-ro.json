@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@topantreprenor",
     "rss": "https://social.5th.ro/@topantreprenor.rss"
   },
-  "updated_at": "2026-12-19T02:22:01.462940+00:00",
+  "updated_at": "2026-12-19T08:16:11.276382+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cei mai bogați români: cine sunt și de unde vin cifrele",
+      "link": "https://topantreprenor.ro/cei-mai-bogati-romani",
+      "summary": "",
+      "published": "2026-12-19T07:50:00+00:00",
+      "published_human": "2026-12-19T07:50",
+      "source": "https://topantreprenor.ro/"
+    },
     {
       "title": "Ce pachet de găzduire web alegi pentru un magazin online?",
       "link": "https://topantreprenor.ro/gazduire-web-pentru-magazin-online",
@@ -99,14 +107,6 @@
       "summary": "Vinzi mai greu, deși oferta e mai bună? Semnele că afacerea a depășit brandul, când ajută un rebranding și ce verifici înainte să compari oferte.",
       "published": "2026-12-04T20:53:02+00:00",
       "published_human": "2026-12-04T20:53",
-      "source": "https://topantreprenor.ro/"
-    },
-    {
-      "title": "Piese auto second-hand: verificarea compatibilității",
-      "link": "https://topantreprenor.ro/verificarea-compatibilitatii-piese-auto",
-      "summary": "O piesă care arată identic poate să nu fie compatibilă cu vehiculul tău. Cum reduci riscul unei achiziții greșite.",
-      "published": "2026-11-20T06:52:44+00:00",
-      "published_human": "2026-11-20T06:52",
       "source": "https://topantreprenor.ro/"
     }
   ],

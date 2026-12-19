@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@cutremur",
     "rss": "https://social.5th.ro/@cutremur.rss"
   },
-  "updated_at": "2026-12-19T02:22:01.462940+00:00",
+  "updated_at": "2026-12-19T08:16:11.276382+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cutremur Vaslui 19-12-2026 ora 08:13",
+      "link": "https://cutremurul.ro/cutremur-vaslui-19-12-2026-ora-0813",
+      "summary": "",
+      "published": "2026-12-19T06:13:46+00:00",
+      "published_human": "2026-12-19T06:13",
+      "source": "https://cutremurul.ro/"
+    },
     {
       "title": "Cutremur Buzău 17-12-2026 ora 04:19",
       "link": "https://cutremurul.ro/cutremur-buzau-17-12-2026-ora-0419",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-11-21T03:26:26+00:00",
       "published_human": "2026-11-21T03:26",
-      "source": "https://cutremurul.ro/"
-    },
-    {
-      "title": "Mobilier înalt second-hand: stabilitate și fixare",
-      "link": "https://cutremurul.ro/mobilier-inalt-second-stabilitate",
-      "summary": "Mobilier înalt second-hand: verifică stabilitatea, îmbinările, transportul și ancorarea sigură a bibliotecilor și dulapurilor.",
-      "published": "2026-11-20T10:13:24+00:00",
-      "published_human": "2026-11-20T10:13",
       "source": "https://cutremurul.ro/"
     }
   ],
