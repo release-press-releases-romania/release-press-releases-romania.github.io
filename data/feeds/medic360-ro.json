@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-19T19:11:04.836140+00:00",
+  "updated_at": "2026-12-19T22:21:59.829769+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Retatrutide: ce este primul „agonist triplu” și în ce stadiu se află cercetarea",
+      "link": "https://medic360.ro/retatrutide-agonist-triplu-cercetare/",
+      "summary": "Molecula activa simultan receptii GIP, GLP-1 si glucagon. Textul detaliaza etapele clinice si diferenta fata de alte compusi similari. Articolul Retatrutide: ce este primul „agonist triplu” și în ce stadiu se află cercetarea apare prima dată în Medic 360 .",
+      "published": "2026-12-19T21:23:00+00:00",
+      "published_human": "2026-12-19T21:23",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "„Codul Anticancer” de Silviu Brînzoi: despre ce este cartea și cui se adresează",
       "link": "https://medic360.ro/codul-anticancer-silviu-brinzoi/",
@@ -72,14 +80,6 @@
       "summary": "Timpul petrecut in fata ecranelor se asociaza cu cresterea riscului de miopie. Afla ce semne trebuie sa observi si cum poti sustine sanatatea vizuala a copilului. Articolul Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție apare prima dată în Medic 360 .",
       "published": "2026-11-28T22:09:13+00:00",
       "published_human": "2026-11-28T22:09",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "ResMed AirSense 10 AutoSet: ce face modul automat de presiune și ce primești în pachet",
-      "link": "https://medic360.ro/resmed-airsense-10-modul-automat/",
-      "summary": "Descopera cum adapteaza presiunea modul automat si ce piese primesti in cutie. Ghid practic pentru utilizarea corecta a aparatului. Articolul ResMed AirSense 10 AutoSet: ce face modul automat de presiune și ce primești în pachet apare prima dată în Medic 360 .",
-      "published": "2026-11-18T14:42:26+00:00",
-      "published_human": "2026-11-18T14:42",
       "source": "https://medic360.ro/"
     }
   ],
