@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:18:41 +0000</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 16:18:41 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:45:31 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 20:45:31 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,19 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Unic în România: elevii din Adjud fac recensământul acustic</title>
+      <link>https://iasi-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071</link>
+      <description><![CDATA[From Iasi Azi: NOCTURNA 0071: elevii din Adjud, Vrancea, construiesc la „Principele Radu” și „Emil Botta” stațiile pentru recensământul acustic al păsărilor migratoare.]]></description>
+      <pubDate>Sat, 19 Dec 2026 16:23:54 +0000</pubDate>
+      <author>Iasi Azi (https://release-press-releases-romania.github.io/publisher/iasi-azi-ro/)</author>
+      <dc:creator>Iasi Azi</dc:creator>
+      <dc:date>2026-12-19T16:23:54+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">News &amp; Society</category>
+      <guid isPermaLink="true">https://iasi-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/iasi-azi-ro/">Iasi Azi</source>
+      <comments>https://iasi-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071#comments</comments>
+    </item>
     <item>
       <title>Închizi biroul între Crăciun și Anul Nou? Ce mai rămâne de stabilit după ce ai aprobat concediile?</title>
       <link>https://topcomunicate.ro/organizare-birou-craciun-si-anul</link>
@@ -1083,19 +1096,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/drepturisociale-ro/">Drepturisociale</source>
       <content:encoded><![CDATA[From Drepturisociale: Titlu Introducere Cauți sau vrei să postezi o ofertă? Află cum cauți eficient, cum verifici un anunț și cum scrii unul care se vinde, cu sfaturi practice pentru job, locuință, mașină și servicii, pe oferte-online.buzz. Conținut Ce sunt ofertele online și de ce contează Ofertele online sunt anunțuri publicate de persoane și firme care vând, cumpără, închiriază sau oferă servicii, iar cine caută ...]]></content:encoded>
       <comments>https://drepturisociale.ro/oferte-online-ghid-complet-pentru-cumparat-si-vandut-prin-anunturi/#comments</comments>
-    </item>
-    <item>
-      <title>Ședința foto de nuntă în Iași: unde o faci și ce întrebi fotograful înainte de contract</title>
-      <link>https://iasi-azi.ro/sedinta-foto-nunta-iasi</link>
-      <description><![CDATA[From Iasi Azi: Afla unde faci sedinta foto in Iasi, ce locuri necesita aprobare si ce intrebi fotograful inainte sa semnezi contractul.]]></description>
-      <pubDate>Tue, 08 Dec 2026 11:19:36 +0000</pubDate>
-      <author>Iasi Azi (https://release-press-releases-romania.github.io/publisher/iasi-azi-ro/)</author>
-      <dc:creator>Iasi Azi</dc:creator>
-      <dc:date>2026-12-08T11:19:36+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">News &amp; Society</category>
-      <guid isPermaLink="true">https://iasi-azi.ro/sedinta-foto-nunta-iasi</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/iasi-azi-ro/">Iasi Azi</source>
-      <comments>https://iasi-azi.ro/sedinta-foto-nunta-iasi#comments</comments>
     </item>
     <item>
       <title>Cum alegi o cremă hidratantă potrivită pentru corpul tău? Ghid după tipul de piele și nevoi</title>
