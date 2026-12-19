@@ -7,9 +7,17 @@
     "rss": "https://stiri-razboi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-19T08:16:11.276382+00:00",
+  "updated_at": "2026-12-19T14:23:49.000266+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce este NATO și ce prevede articolul 5",
+      "link": "https://stiri-razboi.ro/ce-este-nato-si-ce-prevede-articolul-5",
+      "summary": "NATO e alianța de apărare a 32 de state. Ce spune articolul 5, de ce nu înseamnă război automat, când a fost invocat și din ce zi e România membră.",
+      "published": "2026-12-19T14:05:00+00:00",
+      "published_human": "2026-12-19T14:05",
+      "source": "https://stiri-razboi.ro/"
+    },
     {
       "title": "Fisura anală: cauze, simptome și soluții de tratament",
       "link": "https://stiri-razboi.ro/fisura-anala-cauze-simptome-si-solutii-de-tratament",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-09-03T22:11:26+00:00",
       "published_human": "2025-09-03T22:11",
-      "source": "https://stiri-razboi.ro/"
-    },
-    {
-      "title": "Integrarea advertorialelor în funnelul de vânzare",
-      "link": "https://stiri-razboi.ro/integrarea-advertorialelor-in-funnelul-de-vanzare",
-      "summary": "",
-      "published": "2025-08-14T07:12:11+00:00",
-      "published_human": "2025-08-14T07:12",
       "source": "https://stiri-razboi.ro/"
     }
   ],
