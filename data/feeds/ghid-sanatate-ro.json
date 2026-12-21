@@ -7,9 +7,17 @@
     "rss": "https://ghid-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T02:22:40.714010+00:00",
+  "updated_at": "2026-12-21T09:22:21.573947+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Câte litiere sunt necesare într-o casă cu mai multe pisici",
+      "link": "https://ghid-sanatate.ro/litiere-pentru-multe-pisici/",
+      "summary": "Descopera cati litiere sunt necesari pentru multe pisici si cum sa le distribui in locuinta. Sfaturi practice despre amplasare, curatenie si evitarea conflictelor. Articolul Câte litiere sunt necesare într-o casă cu mai multe pisici apare prima dată în Ghid Sanatate .",
+      "published": "2026-12-21T08:29:42+00:00",
+      "published_human": "2026-12-21T08:29",
+      "source": "https://ghid-sanatate.ro/"
+    },
     {
       "title": "Cum alegi salteaua potrivită corpului tău: metoda de 4 întrebări folosită de consultanții Sleep Expert",
       "link": "https://ghid-sanatate.ro/alege-salteaua-sleep-expert/",
@@ -96,14 +104,6 @@
       "summary": "Descopera cum formatele de pliere si absorbtia influenteaza costurile in spatiile profesionale. Ghid practic pentru selectarea consumabilelor. Articolul Cum alegi prosoapele de hârtie pliate pentru igienă și consum eficient în spațiile profesionale apare prima dată în Ghid Sanatate .",
       "published": "2026-11-17T10:27:00+00:00",
       "published_human": "2026-11-17T10:27",
-      "source": "https://ghid-sanatate.ro/"
-    },
-    {
-      "title": "Recuperarea copiilor cu afecțiuni grave: de ce este esențială colaborarea dintre mai mulți specialiști",
-      "link": "https://ghid-sanatate.ro/recuperarea-copiilor-cu-afectiuni-grave/",
-      "summary": "Cooperarea dintre kinetoterapeuti, logopedi si psihologi esentiala pentru un plan de recuperare eficient. Asociatia M.A.M.E. faciliteaza accesul la servicii complementare. Articolul Recuperarea copiilor cu afecțiuni grave: de ce este esențială colaborarea dintre mai mulți specialiști apare prima dată în Ghid Sanatate .",
-      "published": "2026-11-11T16:39:40+00:00",
-      "published_human": "2026-11-11T16:39",
       "source": "https://ghid-sanatate.ro/"
     }
   ],

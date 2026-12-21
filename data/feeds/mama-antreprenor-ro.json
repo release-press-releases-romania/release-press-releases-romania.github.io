@@ -7,9 +7,17 @@
     "rss": "https://mama-antreprenor.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T02:22:40.714010+00:00",
+  "updated_at": "2026-12-21T09:22:21.573947+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Un cadou digital de Crăciun, fără să depinzi de curier",
+      "link": "https://mama-antreprenor.ro/cadou-digital-de-craciun/",
+      "summary": "Două idei pentru un mesaj de Crăciun care îi spune copilului ce ai observat la el, plus o variantă de cadou digital pentru familiile aflate la distanță. Articolul Un cadou digital de Crăciun, fără să depinzi de curier apare prima dată în Mama Antreprenor .",
+      "published": "2026-12-21T05:14:33+00:00",
+      "published_human": "2026-12-21T05:14",
+      "source": "https://mama-antreprenor.ro/"
+    },
     {
       "title": "Stilul preppy iarna: ținute clasice pentru femei",
       "link": "https://mama-antreprenor.ro/stilul-preppy-iarna-tinute-clasice-pentru-femei/",
@@ -80,14 +88,6 @@
       "summary": "Indiferent unde te-ai afla — într-un oraș mare, într-un orășel liniștit sau într-un sat — un lucru rămâne constant: oamenii cumpără. Au nevoie de magazine, de cineva care să așeze marfa, să recomande produse, să încaseze și să țină evidența. De aceea meseria de lucrător comercial este una dintre cele mai răspândite și mai sigure [&#8230;] Articolul Lucrător comercial: o meserie căutată în fiecare oraș și sat apare prima dată în Mama Antreprenor .",
       "published": "2026-07-14T09:31:53+00:00",
       "published_human": "2026-07-14T09:31",
-      "source": "https://mama-antreprenor.ro/"
-    },
-    {
-      "title": "Operație de colecist: recuperare, alimentație și recomandări după intervenție",
-      "link": "https://mama-antreprenor.ro/operatie-de-colecist-recuperare-alimentatie-si-recomandari-dupa-interventie/",
-      "summary": "Articol informativ pentru pacienți din București: Operație de colecist: recuperare, alimentație și recomandări după intervenție. Articolul Operație de colecist: recuperare, alimentație și recomandări după intervenție apare prima dată în Mama Antreprenor .",
-      "published": "2026-06-23T08:05:55+00:00",
-      "published_human": "2026-06-23T08:05",
       "source": "https://mama-antreprenor.ro/"
     }
   ],

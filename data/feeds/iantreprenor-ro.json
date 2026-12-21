@@ -7,9 +7,17 @@
     "rss": "https://iAntreprenor.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T02:22:40.714010+00:00",
+  "updated_at": "2026-12-21T09:22:21.573947+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "CreditHub Timișoara lansează o fișă gratuită de buget pentru cumpărătorii de locuințe",
+      "link": "https://iantreprenor.ro/credithub-timisoara-fisa-buget-locuinta/",
+      "summary": "CreditHub Timișoara pune la dispoziția cumpărătorilor de locuințe o fișă gratuită de planificare a bugetului înainte de antecontract. Articolul CreditHub Timișoara lansează o fișă gratuită de buget pentru cumpărătorii de locuințe apare prima dată în iAntreprenor .",
+      "published": "2026-12-21T05:14:49+00:00",
+      "published_human": "2026-12-21T05:14",
+      "source": "https://iAntreprenor.ro/"
+    },
     {
       "title": "5 accesorii de la PetPal utile pentru o pisică de apartament",
       "link": "https://iantreprenor.ro/accesorii-pisica-de-apartament/",
@@ -96,14 +104,6 @@
       "summary": "Regulamentul ue privind defrisarile impune noi obligatii de trasabilitate si raportare. Iata cum sa pregatesti compania pentru conformare in 2026. Articolul Noile reguli UE privind defrișările: 6 pași de pregătire până la 30 decembrie apare prima dată în iAntreprenor .",
       "published": "2026-12-03T09:08:16+00:00",
       "published_human": "2026-12-03T09:08",
-      "source": "https://iAntreprenor.ro/"
-    },
-    {
-      "title": "Releu GSM sau control inteligent al porților și barierelor?",
-      "link": "https://iantreprenor.ro/releu-gsm-pentru-poarta/",
-      "summary": "De la module GSM clasice la sisteme inteligente de control acces: descoperă cum tehnologia modernă simplifică administrarea porților și barierelor prin aplicații mobile, invitații digitale și gestionarea centralizată a utilizatorilor. Articolul Releu GSM sau control inteligent al porților și barierelor? apare prima dată în iAntreprenor .",
-      "published": "2026-12-02T06:46:35+00:00",
-      "published_human": "2026-12-02T06:46",
       "source": "https://iAntreprenor.ro/"
     }
   ],
