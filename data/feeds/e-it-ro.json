@@ -7,9 +7,17 @@
     "rss": "https://e-it.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T09:22:21.573947+00:00",
+  "updated_at": "2026-12-21T19:17:23.644970+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Unde ieșim în weekend? NOXT, aplicația românească în care găsești concerte și petreceri",
+      "link": "https://e-it.ro/noxt-concerte-si-petreceri",
+      "summary": "Descoperă concerte și petreceri pe gustul tău, vezi ce se întâmplă în apropiere și trimite planul prietenilor, chiar dacă nu au aplicația.",
+      "published": "2026-12-21T10:42:38+00:00",
+      "published_human": "2026-12-21T10:42",
+      "source": "https://e-it.ro/"
+    },
     {
       "title": "ChatGPT, Claude și Gemini: cine îi face și prin ce diferă",
       "link": "https://e-it.ro/chatgpt-claude-gemini-diferente",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-17T16:58:54+00:00",
       "published_human": "2025-12-17T16:58",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Cele mai frecvente greșeli în advertoriale SEO în 2025",
-      "link": "https://e-it.ro/cele-mai-frecvente-greseli-in-advertoriale-seo-in-2025",
-      "summary": "",
-      "published": "2025-12-01T12:07:49+00:00",
-      "published_human": "2025-12-01T12:07",
       "source": "https://e-it.ro/"
     }
   ],

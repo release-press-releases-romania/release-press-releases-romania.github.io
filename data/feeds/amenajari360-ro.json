@@ -7,9 +7,17 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T09:22:21.573947+00:00",
+  "updated_at": "2026-12-21T19:17:23.644970+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pardoseala în living: parchet, laminat sau gresie porțelanată",
+      "link": "https://amenajari360.ro/pardoseala-in-living-parchet-laminat-sau-gresie",
+      "summary": "Cum alegi pardoseala pentru living: ce oferă parchetul, laminatul și gresia porțelanată la căldură, zgomot, întreținere și încălzire în pardoseală.",
+      "published": "2026-12-21T08:25:00+00:00",
+      "published_human": "2026-12-21T08:25",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Cât costă deblocarea unei uși în București? DEBLO explică",
       "link": "https://amenajari360.ro/cat-costa-deblocarea-unei-usi-in-bucuresti",
@@ -96,14 +104,6 @@
       "summary": "Afla cum sa identifici materialele si zonele uzate ale scaunelor tapitate. Ghid practic pentru intretinerea corecta a mobilierului textil din casa ta.",
       "published": "2026-11-25T08:37:00+00:00",
       "published_human": "2026-11-25T08:37",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Magazinul românesc eScaune.ro introduce gratuit probarea vizuală a scaunelor direct în fotografia camerei",
-      "link": "https://amenajari360.ro/magazinul-romanesc-escaune-probare-vizuala",
-      "summary": "eScaune.ro a lansat gratuit Studioul de amenajare 2D în browser, fără cont, plus calculatoare pentru scaune dining și bar. Procesare 100% privată.",
-      "published": "2026-11-25T05:50:18+00:00",
-      "published_human": "2026-11-25T05:50",
       "source": "https://amenajari360.ro/"
     }
   ],

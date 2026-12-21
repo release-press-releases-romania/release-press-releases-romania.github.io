@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T09:22:21.573947+00:00",
+  "updated_at": "2026-12-21T19:17:23.644970+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Un parfum, două fotografii de produs semnate de IAVgraphy",
+      "link": "https://iafaceri.ro/iavgraphy-fotografii-de-produs-parfum",
+      "summary": "IAVgraphy arată cum alegi fotografia principală pentru un magazin online și ce merită să ceri în plus pentru o campanie, folosind același flacon de parfum.",
+      "published": "2026-12-21T10:42:36+00:00",
+      "published_human": "2026-12-21T10:42",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Business Model Canvas: modelul de afaceri al firmei pe o singură pagină",
       "link": "https://iafaceri.ro/business-model-canvas-model-de-afaceri-pe-o-pagina",
@@ -96,14 +104,6 @@
       "summary": "Descoperă cum poți externaliza producția video în București, de la podcasturi și interviuri la Reels și conținut corporate, cu Fabrica de Podcasturi.",
       "published": "2026-12-09T19:02:00+00:00",
       "published_human": "2026-12-09T19:02",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "STAGE Nice Dining – gastronomia la nivel de artă",
-      "link": "https://iafaceri.ro/un-concept-romanesc-de-ospitalitate-in-care-rafinamentul-culinar",
-      "summary": "STAGE Nice Dining – restaurantul din Galați care redefinește experiența gastronomică",
-      "published": "2026-12-09T15:07:36+00:00",
-      "published_human": "2026-12-09T15:07",
       "source": "https://iAfaceri.ro/"
     }
   ],

@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@UniversulTech",
     "rss": "https://social.5th.ro/@UniversulTech.rss"
   },
-  "updated_at": "2026-12-21T09:22:21.573947+00:00",
+  "updated_at": "2026-12-21T19:17:23.644970+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Modelfy 3D transformă fotografii și descrieri text în modele 3D direct în browser",
+      "link": "https://universultech.ro/modelfy-3d-modele-3d-in-browser/",
+      "summary": "Modelfy 3D transformă fotografii și texte în modele 3D cu topologie curată și texturi PBR, cu previzualizare în browser și export STL, GLB și OBJ. Articolul Modelfy 3D transformă fotografii și descrieri text în modele 3D direct în browser apare prima dată în Universul Tech .",
+      "published": "2026-12-21T10:42:50+00:00",
+      "published_human": "2026-12-21T10:42",
+      "source": "https://UniversulTech.ro/"
+    },
     {
       "title": "Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone",
       "link": "https://universultech.ro/multisplit-daikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/",
@@ -100,17 +108,17 @@
       "published": "2026-08-27T11:46:06+00:00",
       "published_human": "2026-08-27T11:46",
       "source": "https://UniversulTech.ro/"
-    },
-    {
-      "title": "De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă",
-      "link": "https://universultech.ro/de-la-bord-clasic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/",
-      "summary": "Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe&#8230; Articolul De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă apare prima dată în Universul Tech .",
-      "published": "2026-08-19T19:36:21+00:00",
-      "published_human": "2026-08-19T19:36",
-      "source": "https://UniversulTech.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@UniversulTech/117823882733194888",
+      "summary": "💡Modelfy 3D transformă fotografii și texte în modele 3D cu topologie curată și texturi PBR, cu previzualizare în browser și export STL, GLB și OBJ. ✅ https:// universultech.ro/modelfy-3d-mo dele-3d-in-browser/",
+      "published": "2026-12-21T10:42:53+00:00",
+      "published_human": "2026-12-21T10:42",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@UniversulTech/117803826975248652",
@@ -197,14 +205,6 @@
       "summary": "💡Un aparat de aer condiționat este, pentru mulți, una dintre investițiile importante în confortul locuinței. Totuși, deși majoritatea oamenilor acordă atenție brandului, puterii sau clasei energetice în momentul achiziției, foarte puțini se gândesc la ce urmează după montaj. Realitatea este că durata de viață a unui sistem de climatizare depinde mai puțin ✅ https:// universultech.ro/secretul-unui -aer-conditionat-care-tine-15-ani-reguli-simple-de-intretinere-pe-care-aproape-nimeni-nu-le-respecta/",
       "published": "2026-08-27T11:56:40+00:00",
       "published_human": "2026-08-27T11:56",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@UniversulTech/117167303634215174",
-      "summary": "💡La prima vedere, diferența pare simplă: una se montează în casă, cealaltă afară. În realitate, alegerea ține de mai mult decât locul în care fixezi camera. O cameră de exterior este construită să suporte ploaie, praf, variații de temperatură și lumină mult mai dificilă. Una de interior este optimizată pentru spații mai mici, instalare discretă și… ✅ https:// universultech.ro/camera-de-int erior-sau-camera-de-exterior-diferentele-care-conteaza-la-alegere-explicate-de-spy-shop/",
-      "published": "2026-08-27T11:46:11+00:00",
-      "published_human": "2026-08-27T11:46",
       "source": "Mastodon"
     }
   ]

@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-21T09:22:21.573947+00:00",
+  "updated_at": "2026-12-21T19:17:23.644970+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Imunoterapia în cancer: cum funcționează și când se folosește",
+      "link": "https://doctorite.ro/imunoterapie-cancer-cum-functioneaza",
+      "summary": "Ce este imunoterapia în cancer, ce tipuri există, la ce cancere se folosește, ce efecte secundare are și de ce nu seamănă cu suplimentele pentru imunitate.",
+      "published": "2026-12-21T07:25:00+00:00",
+      "published_human": "2026-12-21T07:25",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Doctor implant dentar: cum alegi medicul potrivit pentru un tratament sigur și de durată",
       "link": "https://doctorite.ro/doctor-implant-dentar-cum-alegi-medicul-potrivit-pentru-un-tratament-sigur-si-de-durata",
@@ -99,14 +107,6 @@
       "summary": "Afla cum kinetoterapia sprijina mobilitatii si imbunatatirea functiilor corporale prin exercitii adaptate nevoilor tale.",
       "published": "2026-11-27T13:32:20+00:00",
       "published_human": "2026-11-27T13:32",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Cinci obiceiuri zilnice prin care îți susții imunitatea iarna",
-      "link": "https://doctorite.ro/cinci-obiceiuri-zilnice-prin-care-iti-sustii-imunitatea-iarna",
-      "summary": "",
-      "published": "2026-11-27T11:02:41+00:00",
-      "published_human": "2026-11-27T11:02",
       "source": "https://doctorite.ro/"
     }
   ],
