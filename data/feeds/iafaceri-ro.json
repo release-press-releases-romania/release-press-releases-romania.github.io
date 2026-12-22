@@ -7,9 +7,25 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T01:39:21.371777+00:00",
+  "updated_at": "2026-12-22T09:13:51.764063+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Analiza SWOT pentru o afacere mică: cum o faci concret",
+      "link": "https://iafaceri.ro/analiza-swot-pentru-o-afacere-mica",
+      "summary": "Ce înseamnă puncte tari, puncte slabe, oportunități și amenințări, cum completezi o analiză SWOT pentru o firmă mică și cum o transformi în decizii.",
+      "published": "2026-12-22T08:35:00+00:00",
+      "published_human": "2026-12-22T08:35",
+      "source": "https://iAfaceri.ro/"
+    },
+    {
+      "title": "Plata facturilor în mediul rural: provocări și soluții pentru comercianți",
+      "link": "https://iafaceri.ro/plata-facturilor-rural-comercianti",
+      "summary": "Afla cum poti oferi plata facturilor in magazinul rural, ce servicii activezi prin terminal si cum organizezi fluxul la casa pentru a reduce erorile.",
+      "published": "2026-12-22T04:50:09+00:00",
+      "published_human": "2026-12-22T04:50",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Merită să obții rezidența în Bulgaria în 2027? Avantaje, costuri și obligații legale",
       "link": "https://iafaceri.ro/rezidenta-in-bulgaria-2027",
@@ -88,22 +104,6 @@
       "summary": "Gestionarea contractelor într-o firmă: prelungiri automate neobservate, termene de reziliere ratate și ore pierdute căutând o cifră în foldere și Excel.",
       "published": "2026-12-11T12:58:00+00:00",
       "published_human": "2026-12-11T12:58",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Adrian Moldovan, Business Broker, despre oportunitățile de vânzare și achiziție a companiilor",
-      "link": "https://iafaceri.ro/adrian-moldovan-business-broker",
-      "summary": "iața de fuziuni și achiziții din România a înregistrat 275 de tranzacții în 2025, potrivit EY, iar valoarea totală estimată a acestora a ajuns la 6,7 miliarde",
-      "published": "2026-12-10T10:44:51+00:00",
-      "published_human": "2026-12-10T10:44",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Vibroblast: linie completă pentru structuri metalice",
-      "link": "https://iafaceri.ro/linie-completa-structuri-metalice",
-      "summary": "Vibroblast a publicat configurația unei linii complete pentru structuri metalice: sablare, găurire CNC, sudură și vopsire, în 213 minute, cu simulare 3D.",
-      "published": "2026-12-10T10:16:22+00:00",
-      "published_human": "2026-12-10T10:16",
       "source": "https://iAfaceri.ro/"
     }
   ],

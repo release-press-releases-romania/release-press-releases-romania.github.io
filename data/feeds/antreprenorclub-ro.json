@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T01:39:21.371777+00:00",
+  "updated_at": "2026-12-22T09:13:51.764063+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Timpul, reinventat: Calendarul Zaboliyan oferă fiecărui oraș de pe Pământ exact aceeași oră și datează Luna și Marte după aceeași numărătoare",
+      "link": "https://antreprenorclub.ro/calendarul-zaboliyan-timp-universal",
+      "summary": "Calendarul Zaboliyan ofera o singura citire a timpului pentru intreaga lume, Luna si Marte. Afla cum functioneaza acest sistem unic de datare.",
+      "published": "2026-12-22T04:24:13+00:00",
+      "published_human": "2026-12-22T04:24",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "De la două aparate la o rețea de francize de cafenele: povestea LATTE.ro, spusă de cofondatorul Dima Melnic",
       "link": "https://antreprenorclub.ro/dima-melnic-latte-ro-francize",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-05T05:22:00+00:00",
       "published_human": "2026-09-05T05:22",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Distanța de siguranță în trafic. De ce câteva secunde în plus contează la frânare",
-      "link": "https://antreprenorclub.ro/distanta-de-siguranta-in-trafic-de-ce-cateva-secunde-in-plus-conteaza-la-franare",
-      "summary": "",
-      "published": "2026-08-26T08:22:00+00:00",
-      "published_human": "2026-08-26T08:22",
       "source": "https://antreprenorclub.ro/"
     }
   ],

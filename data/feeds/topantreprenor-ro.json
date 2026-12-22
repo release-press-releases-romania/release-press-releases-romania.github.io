@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@topantreprenor",
     "rss": "https://social.5th.ro/@topantreprenor.rss"
   },
-  "updated_at": "2026-12-22T01:39:21.371777+00:00",
+  "updated_at": "2026-12-22T09:13:51.764063+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum legi e-Factura de e-Transport ca să nu introduci aceleași date de două ori",
+      "link": "https://topantreprenor.ro/legatura-e-transport-factura",
+      "summary": "Aflati cum preluati datele din factura pentru e transport si evitati erorile de introducere manuala. Un ghid practic pentru un flux corect.",
+      "published": "2026-12-22T08:53:41+00:00",
+      "published_human": "2026-12-22T08:53",
+      "source": "https://topantreprenor.ro/"
+    },
     {
       "title": "Ai un magazin? Câte ore pe lună îți ia să depui încasările la bancă?",
       "link": "https://topantreprenor.ro/ore-pe-luna-depuneri-bancare",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-12-11T08:20:20+00:00",
       "published_human": "2026-12-11T08:20",
-      "source": "https://topantreprenor.ro/"
-    },
-    {
-      "title": "Vată bazaltică de 10 cm: ajunge sau e doar începutul?",
-      "link": "https://topantreprenor.ro/vata-bazaltica-10-cm",
-      "summary": "Afla daca 10 cm de vata bazaltica sunt suficienti pentru izolarea casei. Analizam cerintele MC 001-2022 pentru pereti, mansarde si acoperisuri.",
-      "published": "2026-12-09T09:42:00+00:00",
-      "published_human": "2026-12-09T09:42",
       "source": "https://topantreprenor.ro/"
     }
   ],
