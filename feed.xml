@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:57:06 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 23:57:06 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:59:42 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 04:59:42 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -41,6 +41,19 @@
       <source url="https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/">iAntreprenor</source>
       <content:encoded><![CDATA[From iAntreprenor: Un pensionar român care vrea să se stabilească în Bulgaria se poate muta în baza dreptului de liberă circulație al cetățenilor Uniunii Europene. Nu este necesar să se angajeze în țara vecină pentru a solicita ședere prelungită. Trebuie să demonstreze însă că are resursele necesare întreținerii și asigurarea medicală corespunzătoare, dacă acesta este temeiul pe care se bazează cererea. Pensionar...]]></content:encoded>
       <comments>https://iantreprenor.ro/rezidenta-in-bulgaria-pensionari/#comments</comments>
+    </item>
+    <item>
+      <title>Cum te ajută rezidența în Bulgaria dacă vrei să îți deschizi un cont bancar?</title>
+      <link>https://topcomunicate.ro/cont-bancar-rezidenta-bulgaria</link>
+      <description><![CDATA[From Topcomunicate: Afla ce documente si conditii de rezidenta sunt necesare pentru a deschide un cont bancar in Bulgaria si cum gestionezi costurile.]]></description>
+      <pubDate>Mon, 21 Dec 2026 22:33:11 +0000</pubDate>
+      <author>Topcomunicate (https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/)</author>
+      <dc:creator>Topcomunicate</dc:creator>
+      <dc:date>2026-12-21T22:33:11+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
+      <guid isPermaLink="true">https://topcomunicate.ro/cont-bancar-rezidenta-bulgaria</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
+      <comments>https://topcomunicate.ro/cont-bancar-rezidenta-bulgaria#comments</comments>
     </item>
     <item>
       <title>Merită să obții rezidența în Bulgaria în 2027? Avantaje, costuri și obligații legale</title>
@@ -337,19 +350,6 @@
       <guid isPermaLink="true">https://topcomunicate.ro/pizza-blat-crocant-cuptor-electric</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
       <comments>https://topcomunicate.ro/pizza-blat-crocant-cuptor-electric#comments</comments>
-    </item>
-    <item>
-      <title>Ce conține pachetul de bun venit pentru angajații care nu vorbesc română?</title>
-      <link>https://topcomunicate.ro/pachetul-de-bun-venit-angajati-straini</link>
-      <description><![CDATA[From Topcomunicate: Afla ce contine pachetul de bun venit pentru angajatii straini: curs de limba romana, documente in limba materna si plan de integrare clar.]]></description>
-      <pubDate>Sat, 19 Dec 2026 08:33:59 +0000</pubDate>
-      <author>Topcomunicate (https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/)</author>
-      <dc:creator>Topcomunicate</dc:creator>
-      <dc:date>2026-12-19T08:33:59+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
-      <guid isPermaLink="true">https://topcomunicate.ro/pachetul-de-bun-venit-angajati-straini</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
-      <comments>https://topcomunicate.ro/pachetul-de-bun-venit-angajati-straini#comments</comments>
     </item>
     <item>
       <title>Studiu SiteConform: doar 3,4% dintre site-urile românești respectă regulile pentru cookie-uri, cu trei luni înainte de termenul Legii 219/2026</title>
