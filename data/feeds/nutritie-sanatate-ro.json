@@ -7,9 +7,17 @@
     "rss": "https://nutritie-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie",
+      "link": "https://nutritie-sanatate.ro/sacele-daniela-olariu-usr/",
+      "summary": "Daniela Olariu a intrat in politica pornind de la problemele comunitatii si candideaza acum din partea USR la Primaria Sacele. Articolul Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie apare prima dată în Nutritie &amp; Sanatate .",
+      "published": "2026-12-19T16:23:00+00:00",
+      "published_human": "2026-12-19T16:23",
+      "source": "https://nutritie-sanatate.ro/"
+    },
     {
       "title": "Riscul cardiovascular în perimenopauză: de ce crește și cum îl poți reduce",
       "link": "https://nutritie-sanatate.ro/riscul-cardiovascular-perimenopauza/",
@@ -96,14 +104,6 @@
       "summary": "Dr. Bogdan Serban explică, pentru pacienți din București, ce afecțiuni pot fi evaluate chirurgical. Informații despre cancer gastric chirurgie și când merită o Articolul Cancer gastric: când intră chirurgia în planul de tratament apare prima dată în Nutritie &amp; Sanatate .",
       "published": "2026-06-23T08:05:55+00:00",
       "published_human": "2026-06-23T08:05",
-      "source": "https://nutritie-sanatate.ro/"
-    },
-    {
-      "title": "Popularitatea pudelului teacup în România și confuziile din piață",
-      "link": "https://nutritie-sanatate.ro/popularitatea-pudelului-teacup-in-romania-si-confuziile-din-piata/",
-      "summary": "cățeluși Pudel teacup &#8211; https://tinytreasuresteacups.com/ro/rase/pudel/ Popularitatea pudelului teacup în România și confuziile din piață Interesul... Articolul Popularitatea pudelului teacup în România și confuziile din piață apare prima dată în Nutritie &amp; Sanatate .",
-      "published": "2026-06-14T06:06:00+00:00",
-      "published_human": "2026-06-14T06:06",
       "source": "https://nutritie-sanatate.ro/"
     }
   ],

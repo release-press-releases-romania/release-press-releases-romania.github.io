@@ -7,7 +7,7 @@
     "rss": "https://stiri-razboi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -16,6 +16,14 @@
       "summary": "NATO e alianța de apărare a 32 de state. Ce spune articolul 5, de ce nu înseamnă război automat, când a fost invocat și din ce zi e România membră.",
       "published": "2026-12-19T14:05:00+00:00",
       "published_human": "2026-12-19T14:05",
+      "source": "https://stiri-razboi.ro/"
+    },
+    {
+      "title": "Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării",
+      "link": "https://stiri-razboi.ro/candidati-usr-harman-bunesti-sacele-cristian",
+      "summary": "USR Brasov are candidati la primarie in Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea pentru alegerile locale din 2028.",
+      "published": "2026-12-18T21:22:00+00:00",
+      "published_human": "2026-12-18T21:22",
       "source": "https://stiri-razboi.ro/"
     },
     {
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-09-03T23:15:38+00:00",
       "published_human": "2025-09-03T23:15",
-      "source": "https://stiri-razboi.ro/"
-    },
-    {
-      "title": "Wedding guest: rochia potrivită pentru fiecare tip de nuntă",
-      "link": "https://stiri-razboi.ro/wedding-guest-rochia-potrivita-pentru-fiecare-tip-de-nunta",
-      "summary": "",
-      "published": "2025-09-03T22:11:26+00:00",
-      "published_human": "2025-09-03T22:11",
       "source": "https://stiri-razboi.ro/"
     }
   ],

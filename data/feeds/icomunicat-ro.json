@@ -7,15 +7,31 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Vizibilitatea clinicilor în ChatGPT: un audit din Cluj",
+      "link": "https://icomunicat.ro/2026/12/22/vizibilitatea-clinicilor-in-chatgpt/",
+      "summary": "O clinică privată din Cluj, bine cotată pe Google, avea date greșite în codul site-ului și era aproape absentă pe Reddit și YouTube. Ce a găsit auditul EWdigital și ce recomandă OpenAI, Google și Microsoft. Articolul Vizibilitatea clinicilor în ChatGPT: un audit din Cluj apare prima dată în iComunicat .",
+      "published": "2026-12-22T10:05:42+00:00",
+      "published_human": "2026-12-22T10:05",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Poți beneficia de servicii medicale în Bulgaria dacă ai card de rezidență?",
       "link": "https://icomunicat.ro/2026/12/22/card-de-rezidenta-servicii-medicale/",
       "summary": "Cardul de rezidenta nu garantea singur accesul la sanatate. Trebuie verificat statutul de asigurat si formularul S1 pentru tratamentele acoperite. Articolul Poți beneficia de servicii medicale în Bulgaria dacă ai card de rezidență? apare prima dată în iComunicat .",
       "published": "2026-12-21T22:33:00+00:00",
       "published_human": "2026-12-21T22:33",
+      "source": "https://iComunicat.ro/"
+    },
+    {
+      "title": "Daniela Olariu, candidata USR pentru Primăria Săcele",
+      "link": "https://icomunicat.ro/2026/12/20/daniela-olariu-candidat-primaria-sacele/",
+      "summary": "Daniela Olariu, membra USR din 2018, candideaza la Primaria Sacele la alegerile locale din 2028. Articolul Daniela Olariu, candidata USR pentru Primăria Săcele apare prima dată în iComunicat .",
+      "published": "2026-12-20T20:22:00+00:00",
+      "published_human": "2026-12-20T20:22",
       "source": "https://iComunicat.ro/"
     },
     {
@@ -72,22 +88,6 @@
       "summary": "Apex Solarmount Co., Ltd., producător din Haining, Zhejiang, extinde furnizarea la export a sistemelor de montaj pentru energie solară pentru companii EPC, distribuitori și instalatori. Articolul Apex Solar Mount extinde exportul sistemelor de montaj fotovoltaice apare prima dată în iComunicat .",
       "published": "2026-12-09T08:18:38+00:00",
       "published_human": "2026-12-09T08:18",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Dosarul prețurilor de transfer: ce presupune colaborarea cu EY România și când este justificată investiția",
-      "link": "https://icomunicat.ro/2026/12/07/dosarul-preturilor-de-transfer-ey/",
-      "summary": "Descopera livrabilele concrete ale colaborarii cu EY Romania, factorii care influenteaza costurile si criteriile de alegere a furnizorului potrivit. Articolul Dosarul prețurilor de transfer: ce presupune colaborarea cu EY România și când este justificată investiția apare prima dată în iComunicat .",
-      "published": "2026-12-07T15:41:44+00:00",
-      "published_human": "2026-12-07T15:41",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa",
-      "link": "https://icomunicat.ro/2026/12/02/numarul-cadastral-dupa-adresa/",
-      "summary": "Descopera pasii pentru a identifica un imobil in evidenta cadastrala atunci cand nu ai actele proprietatii, folosind datele de amplasament. Articolul Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa apare prima dată în iComunicat .",
-      "published": "2026-12-02T09:53:58+00:00",
-      "published_human": "2026-12-02T09:53",
       "source": "https://iComunicat.ro/"
     }
   ],

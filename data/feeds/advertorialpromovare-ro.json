@@ -7,9 +7,17 @@
     "rss": "https://advertorialpromovare.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Fostul primar Allen Coliban vrea înapoi la Primăria Brașov la alegerile locale din 2028",
+      "link": "https://advertorialpromovare.ro/fostul-primar-allen-coliban-revine",
+      "summary": "Fostul primar Allen Coliban candideaza din nou la Primaria Brasov. Anuntul a fost facut la evenimentul USR Brasov de la Hotel Aro.",
+      "published": "2026-12-19T17:53:00+00:00",
+      "published_human": "2026-12-19T17:53",
+      "source": "https://advertorialpromovare.ro/"
+    },
     {
       "title": "Tipuri de comunicate de presă: cum îl alegi pe cel potrivit",
       "link": "https://advertorialpromovare.ro/tipuri-de-comunicate-de-presa",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-06-01T05:17:53+00:00",
       "published_human": "2026-06-01T05:17",
-      "source": "https://advertorialpromovare.ro/"
-    },
-    {
-      "title": "Torturi cu stevia: o alternativă rafinată pentru deserturi mai echilibrate",
-      "link": "https://advertorialpromovare.ro/torturi-cu-stevia-o-alternativa-rafinata-pentru-deserturi-mai-echilibrate",
-      "summary": "",
-      "published": "2026-05-14T05:08:08+00:00",
-      "published_human": "2026-05-14T05:08",
       "source": "https://advertorialpromovare.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://casa-sustenabila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Obiectivele USR Brașov pentru 2028: Primăria Brașov, Consiliul Județean și mai multe primării",
+      "link": "https://casa-sustenabila.ro/obiectivele-usr-brasov-alegeri-locale",
+      "summary": "USR Brasov tinteste Primaria Brasov, presedintia Consiliului Judetean si mai multe primarii. Primii noua candidati au fost anuntati.",
+      "published": "2026-12-19T09:26:00+00:00",
+      "published_human": "2026-12-19T09:26",
+      "source": "https://casa-sustenabila.ro/"
+    },
     {
       "title": "5 lucruri de verificat înainte să oferi cadou un telefon",
       "link": "https://casa-sustenabila.ro/5-lucruri-de-verificat-inainte-sa-oferi-cadou-un-telefon",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-15T15:46:00+00:00",
       "published_human": "2026-09-15T15:46",
-      "source": "https://casa-sustenabila.ro/"
-    },
-    {
-      "title": "CONFERINTA Energia in priza",
-      "link": "https://casa-sustenabila.ro/conferinta-energia-in-priza",
-      "summary": "",
-      "published": "2026-09-15T04:39:11+00:00",
-      "published_human": "2026-09-15T04:39",
       "source": "https://casa-sustenabila.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://analize-financiare.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Comuna Cristian, o „problemă frumoasă”: Bogdana Grapă, candidata USR la primărie",
+      "link": "https://analize-financiare.ro/comuna-cristian-bogdana-grapa-usr/",
+      "summary": "Bogdana Grapa, candidata USR la Primaria Cristian, vrea o dezvoltare a comunei adaptata cresterii demografice. Articolul Comuna Cristian, o „problemă frumoasă”: Bogdana Grapă, candidata USR la primărie apare prima dată în Analize Financiare .",
+      "published": "2026-12-21T18:11:00+00:00",
+      "published_human": "2026-12-21T18:11",
+      "source": "https://analize-financiare.ro/"
+    },
     {
       "title": "Carpathian Robotics automatizează curățenia în spații comerciale din România",
       "link": "https://analize-financiare.ro/carpathian-robotics-automatizeaza-curatenia/",
@@ -72,14 +80,6 @@
       "summary": "Descopera 15 metode concrete pentru a atrage mai multi clienti in magazinul tau de proximitate, folosind servicii suplimentare si marketing local. Articolul 15 strategii care contribuie la creșterea traficului într-un magazin de cartier apare prima dată în Analize Financiare .",
       "published": "2026-10-06T14:05:34+00:00",
       "published_human": "2026-10-06T14:05",
-      "source": "https://analize-financiare.ro/"
-    },
-    {
-      "title": "Cum testezi cererea pentru un produs nou prin precomenzi",
-      "link": "https://analize-financiare.ro/testezi-cererea-produs-nou-precomenzi/",
-      "summary": "Descopera cum sa masori interesul real pentru un produs nou. Testeaza pretul si publicul tinta prin precomenzi inainte sa produci stoc. Articolul Cum testezi cererea pentru un produs nou prin precomenzi apare prima dată în Analize Financiare .",
-      "published": "2026-09-22T13:28:14+00:00",
-      "published_human": "2026-09-22T13:28",
       "source": "https://analize-financiare.ro/"
     }
   ],

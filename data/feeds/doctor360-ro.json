@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@doctor360",
     "rss": "https://social.5th.ro/@doctor360.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028",
+      "link": "https://doctor360.ro/usr-brasov-lansare-candidati-alegeri-locale/",
+      "summary": "USR Brasov si-a lansat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la primariile din judet. Articolul USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028 apare prima dată în Doctor 360 .",
+      "published": "2026-12-22T07:45:00+00:00",
+      "published_human": "2026-12-22T07:45",
+      "source": "https://doctor360.ro/"
+    },
     {
       "title": "Laserul în tratamentul parodontal: descoperă ce se întâmplă dincolo de procedură",
       "link": "https://doctor360.ro/laserul-in-tratamentul-parodontal-descopera-ce-se-intampla-dincolo-de-procedura/",
@@ -100,17 +108,17 @@
       "published": "2026-06-10T13:40:31+00:00",
       "published_human": "2026-06-10T13:40",
       "source": "https://doctor360.ro/"
-    },
-    {
-      "title": "Când se recomandă testul cu spirometru și ce rezultate oferă?",
-      "link": "https://doctor360.ro/cand-se-recomanda-testul-cu-spirometru-si-ce-rezultate-ofera/",
-      "summary": "Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca [&#8230;] Articolul Când se recomandă testul cu spirometru și ce rezultate oferă? apare prima dată în Doctor 360 .",
-      "published": "2026-05-22T15:40:14+00:00",
-      "published_human": "2026-05-22T15:40",
-      "source": "https://doctor360.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@doctor360/117829927692359493",
+      "summary": "💡USR Brasov si-a lansat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la primariile din judet. 💡 https:// doctor360.ro/usr-brasov-lansar e-candidati-alegeri-locale/",
+      "published": "2026-12-22T12:20:11+00:00",
+      "published_human": "2026-12-22T12:20",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@doctor360/117789504057687038",
@@ -197,14 +205,6 @@
       "summary": "💡Asociația Stop Ambroziei organizează sâmbătă, 13 iunie, între orele 08:00 și 14:00, o acțiune de curățare a ambroziei din Parcul Natural Văcărești, în parteneriat cu Administrația Parcului Natural Văcărești și Primăria Capitalei. Acțiunea este prima dintr-o serie de intervenții programate de Asociația Stop Ambroziei în luna iunie, o perioadă-cheie pentru combaterea 💡 https:// doctor360.ro/ambrozia-trebuie- smulsa-acum-apel-la-voluntari-pentru-actiune-de-curatare-in-parcul-natural-vacaresti/",
       "published": "2026-06-10T13:40:31+00:00",
       "published_human": "2026-06-10T13:40",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@doctor360/116618979897271116",
-      "summary": "💡Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca… 💡 https:// doctor360.ro/cand-se-recomanda -testul-cu-spirometru-si-ce-rezultate-ofera/",
-      "published": "2026-05-22T15:40:14+00:00",
-      "published_human": "2026-05-22T15:40",
       "source": "Mastodon"
     }
   ]

@@ -10,7 +10,7 @@
     "url": "https://social.5th.ro/@cutremur",
     "rss": "https://social.5th.ro/@cutremur.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -19,6 +19,14 @@
       "summary": "",
       "published": "2026-12-21T11:18:09+00:00",
       "published_human": "2026-12-21T11:18",
+      "source": "https://cutremurul.ro/"
+    },
+    {
+      "title": "Bunești: Cristian Radu, candidatul USR la primărie, pune accent pe majorități și colaborare",
+      "link": "https://cutremurul.ro/bunesti-cristian-radu-usr",
+      "summary": "Cristian Radu, viceprimar si candidat USR la Primaria Bunesti, vorbeste despre majoritati construite in jurul intereselor comunitatii.",
+      "published": "2026-12-20T09:51:00+00:00",
+      "published_human": "2026-12-20T09:51",
       "source": "https://cutremurul.ro/"
     },
     {
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-12-08T16:22:59+00:00",
       "published_human": "2026-12-08T16:22",
-      "source": "https://cutremurul.ro/"
-    },
-    {
-      "title": "Cutremur Bacău 7-12-2026 ora 02:51",
-      "link": "https://cutremurul.ro/cutremur-bacau-7-12-2026-ora-0251",
-      "summary": "",
-      "published": "2026-12-07T00:51:40+00:00",
-      "published_human": "2026-12-07T00:51",
       "source": "https://cutremurul.ro/"
     }
   ],

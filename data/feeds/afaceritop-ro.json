@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@afaceri_top",
     "rss": "https://social.5th.ro/@afaceri_top.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Președintele USR Brașov, Irineu Darău, intră în cursa pentru Consiliul Județean",
+      "link": "https://afaceritop.ro/presedintele-usr-brasov-candidat-cj",
+      "summary": "Presedintele USR Brasov, Irineu Darau, isi anunta candidatura pentru Consiliul Judetean la evenimentul aniversar de la Hotel Aro.",
+      "published": "2026-12-20T16:21:00+00:00",
+      "published_human": "2026-12-20T16:21",
+      "source": "https://afaceritop.ro/"
+    },
     {
       "title": "De ce claritatea condițiilor contează pentru relația dintre companii și clienți",
       "link": "https://afaceritop.ro/claritate-conditii-relatia-companii-clienti",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-06-01T05:23:17+00:00",
       "published_human": "2026-06-01T05:23",
-      "source": "https://afaceritop.ro/"
-    },
-    {
-      "title": "Ce înseamnă productivitate conectată în 2026?",
-      "link": "https://afaceritop.ro/ce-inseamna-productivitate-conectata-in-2026",
-      "summary": "",
-      "published": "2026-05-26T07:44:00+00:00",
-      "published_human": "2026-05-26T07:44",
       "source": "https://afaceritop.ro/"
     }
   ],

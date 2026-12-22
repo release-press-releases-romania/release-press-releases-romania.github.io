@@ -7,9 +7,17 @@
     "rss": "https://actulcivic.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Președintele USR Brașov, Irineu Darău, intră în cursa pentru Consiliul Județean",
+      "link": "https://actulcivic.ro/presedintele-usr-brasov-candidat-cj",
+      "summary": "Presedintele USR Brasov, Irineu Darau, isi anunta candidatura pentru Consiliul Judetean la evenimentul aniversar de la Hotel Aro.",
+      "published": "2026-12-20T16:21:00+00:00",
+      "published_human": "2026-12-20T16:21",
+      "source": "https://actulcivic.ro/"
+    },
     {
       "title": "Cum îți spui părerea despre un proiect de hotărâre pe platforma e-Consultare",
       "link": "https://actulcivic.ro/e-consultare-parerea-ta-despre-proiecte-de-hotarari",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-08-28T13:46:17+00:00",
       "published_human": "2026-08-28T13:46",
-      "source": "https://actulcivic.ro/"
-    },
-    {
-      "title": "Lansarea proiectului „O nouă șansă independenței”",
-      "link": "https://actulcivic.ro/lansarea-proiectului-o-noua-sansa-independentei",
-      "summary": "",
-      "published": "2026-08-04T13:44:40+00:00",
-      "published_human": "2026-08-04T13:44",
       "source": "https://actulcivic.ro/"
     }
   ],

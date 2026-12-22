@@ -7,9 +7,17 @@
     "rss": "https://excursie-delta.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Filofteia Matei candidează la Primăria Hărman din partea USR",
+      "link": "https://excursie-delta.ro/filofteia-matei-candidat-primaria-harman",
+      "summary": "Filofteia Matei, consilier local din 2020, candideaza din partea USR la Primaria Harman la alegerile locale din 2028.",
+      "published": "2026-12-21T19:48:00+00:00",
+      "published_human": "2026-12-21T19:48",
+      "source": "https://excursie-delta.ro/"
+    },
     {
       "title": "Cursele Navrom din Tulcea: pe ce rute ajungi în Delta Dunării",
       "link": "https://excursie-delta.ro/curse-navrom-tulcea-rute-delta-dunarii",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-14T07:32:14+00:00",
       "published_human": "2025-11-14T07:32",
-      "source": "https://excursie-delta.ro/"
-    },
-    {
-      "title": "Strategii populare la păcănele: mituri, realitate și joc responsabil",
-      "link": "https://excursie-delta.ro/strategii-populare-la-pacanele-mituri-realitate-si-joc-responsabil",
-      "summary": "",
-      "published": "2025-11-13T19:31:26+00:00",
-      "published_human": "2025-11-13T19:31",
       "source": "https://excursie-delta.ro/"
     }
   ],

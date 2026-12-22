@@ -10,7 +10,7 @@
     "url": "https://social.5th.ro/@topcomunicate_ro",
     "rss": "https://social.5th.ro/@topcomunicate_ro.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -19,6 +19,14 @@
       "summary": "Afla ce documente si conditii de rezidenta sunt necesare pentru a deschide un cont bancar in Bulgaria si cum gestionezi costurile.",
       "published": "2026-12-21T22:33:11+00:00",
       "published_human": "2026-12-21T22:33",
+      "source": "https://topcomunicate.ro/"
+    },
+    {
+      "title": "Filofteia Matei candidează la Primăria Hărman din partea USR",
+      "link": "https://topcomunicate.ro/filofteia-matei-candidat-primaria-harman",
+      "summary": "Filofteia Matei, consilier local din 2020, candideaza din partea USR la Primaria Harman la alegerile locale din 2028.",
+      "published": "2026-12-21T19:48:00+00:00",
+      "published_human": "2026-12-21T19:48",
       "source": "https://topcomunicate.ro/"
     },
     {
@@ -99,14 +107,6 @@
       "summary": "Peste 330 de elevi din Romania au creat jocuri in Alice pentru a-si exprima viziunea despre viitorul cu AI. Descopera cum au abordat tema si ce au invatat.",
       "published": "2026-12-07T12:15:34+00:00",
       "published_human": "2026-12-07T12:15",
-      "source": "https://topcomunicate.ro/"
-    },
-    {
-      "title": "Cum redactăm mesaje informative fără promisiuni care induc în eroare",
-      "link": "https://topcomunicate.ro/mesaje-informative-fara-promisiuni",
-      "summary": "Afla cum sa redactezi texte clare, fara promisiuni care induc in eroare. Verifica sursele si respecta regulile de etica in comunicarea comerciala.",
-      "published": "2026-12-06T17:45:07+00:00",
-      "published_human": "2026-12-06T17:45",
       "source": "https://topcomunicate.ro/"
     }
   ],

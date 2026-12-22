@@ -7,9 +7,17 @@
     "rss": "https://pr.1az.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Hălchiu: consilierul local Cristian Mihail Cojocaru își anunță candidatura la primărie",
+      "link": "https://pr.1az.ro/halchiu-cristian-mihail-cojocaru-usr",
+      "summary": "Consilierul local Cristian Mihail Cojocaru isi anunta candidatura din partea USR pentru Primaria Halchiu.",
+      "published": "2026-12-20T19:13:00+00:00",
+      "published_human": "2026-12-20T19:13",
+      "source": "https://pr.1az.ro/"
+    },
     {
       "title": "Comunicat finalizare proiect: ce scrii diferit de început",
       "link": "https://pr.1az.ro/comunicat-finalizare-proiect-ce-scrii",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-14T14:53:15+00:00",
       "published_human": "2026-09-14T14:53",
-      "source": "https://pr.1az.ro/"
-    },
-    {
-      "title": "Peluza Sud a ales identitatea",
-      "link": "https://pr.1az.ro/peluza-sud-a-ales-identitatea",
-      "summary": "",
-      "published": "2026-09-14T14:40:57+00:00",
-      "published_human": "2026-09-14T14:40",
       "source": "https://pr.1az.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://inovare-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Aniversare cu miză electorală: USR Brașov își prezintă primii nouă candidați",
+      "link": "https://inovare-afaceri.ro/usr-brasov-primii-noua-candidati",
+      "summary": "USR Brasov si-a prezentat primii noua candidati pentru administratiile locale si judetene la evenimentul de 10 ani de la Hotel Aro.",
+      "published": "2026-12-21T15:08:00+00:00",
+      "published_human": "2026-12-21T15:08",
+      "source": "https://inovare-afaceri.ro/"
+    },
     {
       "title": "CRM pentru o firmă mică: când îți trebuie și cum alegi unul",
       "link": "https://inovare-afaceri.ro/crm-pentru-o-firma-mica-cand-iti-trebuie",
@@ -96,14 +104,6 @@
       "summary": "Afla la ce tipuri de lucrari folosesti picoane hidraulice pe santier, de la demolarea betonului armat pana la spargerea asfaltului si a straturilor.",
       "published": "2026-11-17T10:01:18+00:00",
       "published_human": "2026-11-17T10:01",
-      "source": "https://inovare-afaceri.ro/"
-    },
-    {
-      "title": "Soluții inteligente pentru traderi: de ce fintriks.com reprezintă noua generație de platforme de tranzacționare",
-      "link": "https://inovare-afaceri.ro/platforme-de-tranzactionare-fintriks",
-      "summary": "Descopera cum fintriks.com integreaza instrumente CFD si analiza in timp real in platforme de tranzactionare moderne, adaptate nevoilor tale de investitor.",
-      "published": "2026-11-10T10:18:54+00:00",
-      "published_human": "2026-11-10T10:18",
       "source": "https://inovare-afaceri.ro/"
     }
   ],

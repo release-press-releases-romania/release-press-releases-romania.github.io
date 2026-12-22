@@ -7,7 +7,7 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -40,6 +40,14 @@
       "summary": "IAVgraphy arată cum alegi fotografia principală pentru un magazin online și ce merită să ceri în plus pentru o campanie, folosind același flacon de parfum.",
       "published": "2026-12-21T10:42:36+00:00",
       "published_human": "2026-12-21T10:42",
+      "source": "https://iAfaceri.ro/"
+    },
+    {
+      "title": "Allen Coliban, candidatul USR pentru Primăria Brașov: ce a criticat la administrația actuală",
+      "link": "https://iafaceri.ro/allen-coliban-critica-administratia-brasov",
+      "summary": "Allen Coliban candideaza la Primaria Brasov si critica administratia din ultimii doi ani: fonduri PNRR pierdute, Sala Polivalenta, cresele.",
+      "published": "2026-12-20T11:37:00+00:00",
+      "published_human": "2026-12-20T11:37",
       "source": "https://iAfaceri.ro/"
     },
     {
@@ -96,14 +104,6 @@
       "summary": "Zepen Archery cauta un partener strategic pentru a extinde activitatea in tirul cu arc. Afla cum poti contribui la dezvoltarea companiei.",
       "published": "2026-12-11T13:08:11+00:00",
       "published_human": "2026-12-11T13:08",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Gestionarea contractelor: unde se pierd banii într-o firmă",
-      "link": "https://iafaceri.ro/gestionarea-contractelor-unde-se-pierd-banii",
-      "summary": "Gestionarea contractelor într-o firmă: prelungiri automate neobservate, termene de reziliere ratate și ore pierdute căutând o cifră în foldere și Excel.",
-      "published": "2026-12-11T12:58:00+00:00",
-      "published_human": "2026-12-11T12:58",
       "source": "https://iAfaceri.ro/"
     }
   ],

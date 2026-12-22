@@ -10,7 +10,7 @@
     "url": "https://social.5th.ro/@brasov",
     "rss": "https://social.5th.ro/@brasov.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -27,6 +27,14 @@
       "summary": "NOCTURNA 0071: elevii din Adjud, Vrancea, construiesc la „Principele Radu” și „Emil Botta” stațiile pentru recensământul acustic al păsărilor migratoare.",
       "published": "2026-12-19T16:24:05+00:00",
       "published_human": "2026-12-19T16:24",
+      "source": "https://brasov-azi.ro/"
+    },
+    {
+      "title": "USR Brașov, la 10 ani de la înființare: Allen Coliban candidează la Primăria Brașov, Irineu Darău la președinția Consiliului Județean",
+      "link": "https://brasov-azi.ro/usr-brasov-10-ani-coliban-darau-candidaturi",
+      "summary": "USR Brasov a marcat 10 ani de la infiintare si si-a anuntat primii noua candidati: Allen Coliban la Primaria Brasov, Irineu Darau la Consiliul Judetean.",
+      "published": "2026-12-18T19:12:00+00:00",
+      "published_human": "2026-12-18T19:12",
       "source": "https://brasov-azi.ro/"
     },
     {
@@ -99,14 +107,6 @@
       "summary": "Afla cum sa organizezi onomastica pentru Andrei atunci cand minivacanta complica planurile. Sfaturi practice pentru cadouri si urari.",
       "published": "2026-10-28T17:26:08+00:00",
       "published_human": "2026-10-28T17:26",
-      "source": "https://brasov-azi.ro/"
-    },
-    {
-      "title": "Evenimentele business din Brașov se schimbă: de ce networkingul devine tot mai important",
-      "link": "https://brasov-azi.ro/networking-b2b-brasov",
-      "summary": "",
-      "published": "2026-09-15T11:55:30+00:00",
-      "published_human": "2026-09-15T11:55",
       "source": "https://brasov-azi.ro/"
     }
   ],

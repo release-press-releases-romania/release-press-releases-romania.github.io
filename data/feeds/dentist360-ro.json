@@ -7,9 +7,17 @@
     "rss": "https://dentist360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Daniela Olariu, candidata USR pentru Primăria Săcele",
+      "link": "https://dentist360.ro/daniela-olariu-candidat-primaria-sacele/",
+      "summary": "Daniela Olariu, membra USR din 2018, candideaza la Primaria Sacele la alegerile locale din 2028. Articolul Daniela Olariu, candidata USR pentru Primăria Săcele apare prima dată în Dentist 360 .",
+      "published": "2026-12-20T20:22:00+00:00",
+      "published_human": "2026-12-20T20:22",
+      "source": "https://dentist360.ro/"
+    },
     {
       "title": "De ce este important controlul periodic la dentist chiar dacă nu ai dureri",
       "link": "https://dentist360.ro/de-ce-este-important-controlul-periodic-la-dentist-chiar-daca-nu-ai-dureri/",
@@ -80,14 +88,6 @@
       "summary": "Există un tip de frustrare specific lumii stomatologiei: ești trimis de la un medic la... Articolul De ce tot mai mulți pacienți preferă o clinică stomatologică cu mai multe specialități sub același acoperiș apare prima dată în Dentist 360 .",
       "published": "2026-07-28T04:35:08+00:00",
       "published_human": "2026-07-28T04:35",
-      "source": "https://dentist360.ro/"
-    },
-    {
-      "title": "Inamicul tăcut al zâmbetului tău: ce trebuie să știi despre carii și cum să le învingi",
-      "link": "https://dentist360.ro/inamicul-tacut-al-zambetului-tau-ce-trebuie-sa-stii-despre-carii-si-cum-sa-le-invingi/",
-      "summary": "Cariile dentare reprezintă cea mai răspândită afecțiune cronică la nivel mondial, afectând oameni de toate... Articolul Inamicul tăcut al zâmbetului tău: ce trebuie să știi despre carii și cum să le învingi apare prima dată în Dentist 360 .",
-      "published": "2026-07-20T18:23:03+00:00",
-      "published_human": "2026-07-20T18:23",
       "source": "https://dentist360.ro/"
     }
   ],

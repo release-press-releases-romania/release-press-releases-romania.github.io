@@ -7,9 +7,17 @@
     "rss": "https://stomatologie360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Fostul primar Allen Coliban vrea înapoi la Primăria Brașov la alegerile locale din 2028",
+      "link": "https://stomatologie360.ro/fostul-primar-allen-coliban-revine/",
+      "summary": "Fostul primar Allen Coliban candideaza din nou la Primaria Brasov. Anuntul a fost facut la evenimentul USR Brasov de la Hotel Aro. Articolul Fostul primar Allen Coliban vrea înapoi la Primăria Brașov la alegerile locale din 2028 apare prima dată în Stomatologie 360 .",
+      "published": "2026-12-19T17:53:00+00:00",
+      "published_human": "2026-12-19T17:53",
+      "source": "https://stomatologie360.ro/"
+    },
     {
       "title": "Stomatologie în București: cum alegi servicii stomatologice de calitate în Sectorul 1",
       "link": "https://stomatologie360.ro/stomatologie-in-bucuresti-cum-alegi-servicii-stomatologice-de-calitate-in-sectorul-1/",
@@ -96,14 +104,6 @@
       "summary": "Te-ai uitat vreodată în oglindă și ai simțit că zâmbetul tău nu reflectă exact cine... Articolul Zâmbetul „de revistă”: Mituri și adevăruri despre fațetele dentare în 2026 apare prima dată în Stomatologie 360 .",
       "published": "2026-03-31T15:37:44+00:00",
       "published_human": "2026-03-31T15:37",
-      "source": "https://stomatologie360.ro/"
-    },
-    {
-      "title": "Cum îți faci un profil bilingv pe Mastodon România",
-      "link": "https://stomatologie360.ro/cum-iti-faci-un-profil-bilingv-pe-mastodon-romania/",
-      "summary": "Vrei să te extinzi online, dar ești blocat între dorința de a comunica eficient în... Articolul Cum îți faci un profil bilingv pe Mastodon România apare prima dată în Stomatologie 360 .",
-      "published": "2025-12-17T16:58:54+00:00",
-      "published_human": "2025-12-17T16:58",
       "source": "https://stomatologie360.ro/"
     }
   ],

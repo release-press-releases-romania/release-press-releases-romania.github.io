@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "USR Brașov începe pregătirile pentru alegerile locale: Coliban la municipiu, Darău la județ",
+      "link": "https://medic360.ro/usr-brasov-pregatiri-alegeri-locale/",
+      "summary": "USR Brasov incepe pregatirile pentru alegerile locale: Allen Coliban la Primaria Brasov, Irineu Darau la Consiliul Judetean. Articolul USR Brașov începe pregătirile pentru alegerile locale: Coliban la municipiu, Darău la județ apare prima dată în Medic 360 .",
+      "published": "2026-12-21T09:15:00+00:00",
+      "published_human": "2026-12-21T09:15",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Retatrutide: ce este primul „agonist triplu” și în ce stadiu se află cercetarea",
       "link": "https://medic360.ro/retatrutide-agonist-triplu-cercetare/",
@@ -72,14 +80,6 @@
       "summary": "Steatoza hepatica poate aparea fara simptome. Afla cum se face diagnosticul si ce investigatii suplimentare poate recomanda medicul. Articolul Ficatul gras, tot mai frecvent la 30-40 de ani: cum se monitorizează, explicat de medicii Medikali apare prima dată în Medic 360 .",
       "published": "2026-12-02T10:52:00+00:00",
       "published_human": "2026-12-02T10:52",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție",
-      "link": "https://medic360.ro/vederea-copilului-are-nevoie-de-atentie/",
-      "summary": "Timpul petrecut in fata ecranelor se asociaza cu cresterea riscului de miopie. Afla ce semne trebuie sa observi si cum poti sustine sanatatea vizuala a copilului. Articolul Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție apare prima dată în Medic 360 .",
-      "published": "2026-11-28T22:09:13+00:00",
-      "published_human": "2026-11-28T22:09",
       "source": "https://medic360.ro/"
     }
   ],

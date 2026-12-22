@@ -7,15 +7,31 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "DoiCCleaning – curățenie în Sibiu pentru locuințe și firme",
+      "link": "https://amenajari360.ro/curatenie-in-sibiu",
+      "summary": "DoiCCleaning oferă curățenie în Sibiu pentru locuințe, birouri și hale. Află ce detalii să trimiți pentru o ofertă după renovare sau pentru întreținere.",
+      "published": "2026-12-22T15:33:49+00:00",
+      "published_human": "2026-12-22T15:33",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Pardoseala în living: parchet, laminat sau gresie porțelanată",
       "link": "https://amenajari360.ro/pardoseala-in-living-parchet-laminat-sau-gresie",
       "summary": "Cum alegi pardoseala pentru living: ce oferă parchetul, laminatul și gresia porțelanată la căldură, zgomot, întreținere și încălzire în pardoseală.",
       "published": "2026-12-21T08:25:00+00:00",
       "published_human": "2026-12-21T08:25",
+      "source": "https://amenajari360.ro/"
+    },
+    {
+      "title": "Allen Coliban, candidatul USR pentru Primăria Brașov: ce a criticat la administrația actuală",
+      "link": "https://amenajari360.ro/allen-coliban-critica-administratia-brasov",
+      "summary": "Allen Coliban candideaza la Primaria Brasov si critica administratia din ultimii doi ani: fonduri PNRR pierdute, Sala Polivalenta, cresele.",
+      "published": "2026-12-20T11:37:00+00:00",
+      "published_human": "2026-12-20T11:37",
       "source": "https://amenajari360.ro/"
     },
     {
@@ -88,22 +104,6 @@
       "summary": "",
       "published": "2026-11-30T20:50:46+00:00",
       "published_human": "2026-11-30T20:50",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Cum transformi locuința într-un spațiu practic și primitor: mobilierul și accesoriile care fac diferența",
-      "link": "https://amenajari360.ro/mobilier-si-accesorii-pentru-locuinta",
-      "summary": "Afla cum alegi mobilierul potrivit pentru fiecare incapere si ce accesorii te ajuta sa mentii casa organizata si confortabila in fiecare zi.",
-      "published": "2026-11-27T12:26:42+00:00",
-      "published_human": "2026-11-27T12:26",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Fotolii și scaune tapițate în amenajarea casei: cum le păstrezi aspectul",
-      "link": "https://amenajari360.ro/fotolii-scaune-tapitate-intretinere",
-      "summary": "Afla cum sa identifici materialele si zonele uzate ale scaunelor tapitate. Ghid practic pentru intretinerea corecta a mobilierului textil din casa ta.",
-      "published": "2026-11-25T08:37:00+00:00",
-      "published_human": "2026-11-25T08:37",
       "source": "https://amenajari360.ro/"
     }
   ],

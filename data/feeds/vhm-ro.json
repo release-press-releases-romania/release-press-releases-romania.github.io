@@ -7,9 +7,17 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Low Cost Parking Otopeni: parcare la 2 minute de Aeroportul Henri Coandă, cu transfer gratuit non-stop",
+      "link": "https://vhm.ro/low-cost-parking-otopeni",
+      "summary": "Low Cost Parking Otopeni: parcare privată la 500 de metri de Aeroportul Henri Coandă, cu transfer gratuit non-stop, 600 de locuri și supraveghere video.",
+      "published": "2026-12-22T10:04:14+00:00",
+      "published_human": "2026-12-22T10:04",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "Trebuie să locuiești efectiv în Bulgaria pentru a obține și păstra rezidența?",
       "link": "https://vhm.ro/rezidenta-in-bulgaria-conditii",
@@ -32,6 +40,14 @@
       "summary": "Afla ce produse merita investitia cand renovezi locuinta. De la instalatii la ferestre, descopera 5 alegeri care iti asigura confortul pe termen lung.",
       "published": "2026-12-19T08:45:56+00:00",
       "published_human": "2026-12-19T08:45",
+      "source": "https://vhm.ro/"
+    },
+    {
+      "title": "Viceprimarul Cristian Radu candidează la Primăria Bunești",
+      "link": "https://vhm.ro/cristian-radu-candidat-primaria-bunesti",
+      "summary": "Viceprimarul Cristian Radu candideaza din partea USR la Primaria Bunesti la alegerile locale din 2028.",
+      "published": "2026-12-18T20:11:00+00:00",
+      "published_human": "2026-12-18T20:11",
       "source": "https://vhm.ro/"
     },
     {
@@ -88,22 +104,6 @@
       "summary": "Afla cum functioneaza mentenanta prestashop: teste de compatibilitate, plan de recuperare si prioritati pentru incidentele din magazinul online.",
       "published": "2026-11-24T08:28:36+00:00",
       "published_human": "2026-11-24T08:28",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Curățenia podelelor nu trebuie să dureze ore întregi. Ce aparate te ajută să economisești timp",
-      "link": "https://vhm.ro/curatenia-podelelor-nu-trebuie-sa-dureze-ore-intregi-ce-aparate-te-ajuta-sa-economisesti-timp",
-      "summary": "",
-      "published": "2026-11-24T06:55:07+00:00",
-      "published_human": "2026-11-24T06:55",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Mai mult timp pentru tine, mai puțin timp în bucătărie: aparatele care simplifică pregătirea meselor",
-      "link": "https://vhm.ro/mai-mult-timp-pentru-tine-mai-putin-timp-in-bucatarie-aparatele-care-simplifica-pregatirea-meselor",
-      "summary": "",
-      "published": "2026-11-20T15:41:13+00:00",
-      "published_human": "2026-11-20T15:41",
       "source": "https://vhm.ro/"
     }
   ],

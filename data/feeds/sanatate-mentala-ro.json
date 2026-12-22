@@ -7,9 +7,17 @@
     "rss": "https://sanatate-mentala.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării",
+      "link": "https://sanatate-mentala.ro/candidati-usr-harman-bunesti-sacele-cristian/",
+      "summary": "USR Brasov are candidati la primarie in Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea pentru alegerile locale din 2028. Articolul Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării apare prima dată în Sanatate Mentala .",
+      "published": "2026-12-18T21:22:00+00:00",
+      "published_human": "2026-12-18T21:22",
+      "source": "https://sanatate-mentala.ro/"
+    },
     {
       "title": "10 sfaturi utile pentru dinți și gingii sănătoase",
       "link": "https://sanatate-mentala.ro/sfaturi-dinti-si-gingii-sanatoase/",
@@ -96,14 +104,6 @@
       "summary": "Sănătatea mintală este la fel de importantă ca sănătatea fizică, dar mulți pacienți amână să... Articolul Clinica Prevencia explică: când ai nevoie de psihiatrie și psihologie prin CAS apare prima dată în Sanatate Mentala .",
       "published": "2026-06-17T07:39:19+00:00",
       "published_human": "2026-06-17T07:39",
-      "source": "https://sanatate-mentala.ro/"
-    },
-    {
-      "title": "De ce unii oameni se deschid mai repede în terapia online decât în cabinet?",
-      "link": "https://sanatate-mentala.ro/de-ce-unii-oameni-se-deschid-mai-repede-in-terapia-online-decat-in-cabinet/",
-      "summary": "Uneori, cele mai sincere conversații apar din propriul fotoliu, cu o cană de cafea lângă... Articolul De ce unii oameni se deschid mai repede în terapia online decât în cabinet? apare prima dată în Sanatate Mentala .",
-      "published": "2026-06-10T13:03:22+00:00",
-      "published_human": "2026-06-10T13:03",
       "source": "https://sanatate-mentala.ro/"
     }
   ],

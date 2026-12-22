@@ -10,7 +10,7 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -35,6 +35,14 @@
       "summary": "",
       "published": "2026-12-19T19:03:38+00:00",
       "published_human": "2026-12-19T19:03",
+      "source": "https://doctorite.ro/"
+    },
+    {
+      "title": "Candidatura lui Allen Coliban la Brașov: PNRR, Sala Polivalentă și creșele, în discursul fostului primar",
+      "link": "https://doctorite.ro/coliban-pnrr-sala-polivalenta-crese",
+      "summary": "Allen Coliban si-a anuntat candidatura la Primaria Brasov. Discursul a vizat fondurile PNRR pierdute, Sala Polivalenta, cresele si urbanismul.",
+      "published": "2026-12-19T12:52:00+00:00",
+      "published_human": "2026-12-19T12:52",
       "source": "https://doctorite.ro/"
     },
     {
@@ -99,14 +107,6 @@
       "summary": "MedFlow a fost preluat de grupul medio. Afla cum clinicile private acceseaza un marketplace digital cu activare rapida si testare gratuita de 90 de zile.",
       "published": "2026-12-10T18:15:16+00:00",
       "published_human": "2026-12-10T18:15",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Chimioterapia: ce este, cum se face și cât durează tratamentul",
-      "link": "https://doctorite.ro/chimioterapie-ce-este-cum-se-face-cat-dureaza",
-      "summary": "Ce este chimioterapia, cum acționează citostaticele, cum decurge o ședință, câte cicluri se fac și ce efecte secundare trebuie raportate imediat medicului.",
-      "published": "2026-12-09T22:41:00+00:00",
-      "published_human": "2026-12-09T22:41",
       "source": "https://doctorite.ro/"
     }
   ],

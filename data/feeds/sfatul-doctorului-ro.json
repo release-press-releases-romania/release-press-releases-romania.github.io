@@ -7,7 +7,7 @@
     "rss": "https://sfatul-doctorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -16,6 +16,14 @@
       "summary": "NAD+ transporta electroni spre mitocondrii pentru a genera ATP. Raportul NAD+/NADH influenteaza eficienta metabolismului energetic al celulei. Articolul Articol sfatul doctorului NAD mitocondrii apare prima dată în Sfatul Doctorului .",
       "published": "2026-12-21T14:34:00+00:00",
       "published_human": "2026-12-21T14:34",
+      "source": "https://sfatul-doctorului.ro/"
+    },
+    {
+      "title": "Cine sunt candidații USR pentru primăriile din județul Brașov",
+      "link": "https://sfatul-doctorului.ro/candidatii-usr-primarii-judetul-brasov/",
+      "summary": "Candidatii USR pentru primariile din judetul Brasov: Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea. Articolul Cine sunt candidații USR pentru primăriile din județul Brașov apare prima dată în Sfatul Doctorului .",
+      "published": "2026-12-20T17:40:00+00:00",
+      "published_human": "2026-12-20T17:40",
       "source": "https://sfatul-doctorului.ro/"
     },
     {
@@ -72,14 +80,6 @@
       "summary": "Un RMN cerebral standard nu ofera imagini precise pentru structuri mici. Protocoalele dedicate pentru hipofiza, nervul auditiv si vase cerebrale completeaza evaluarea clinica. Articolul Hipofiza, nervul auditiv, vasele cerebrale: ce poate vedea un RMN și ce nu – ghid Medikali apare prima dată în Sfatul Doctorului .",
       "published": "2026-12-02T10:02:08+00:00",
       "published_human": "2026-12-02T10:02",
-      "source": "https://sfatul-doctorului.ro/"
-    },
-    {
-      "title": "Urcior sau chalazion? Cum deosebești cele două umflături ale pleoapei și când trebuie să mergi la medic",
-      "link": "https://sfatul-doctorului.ro/urcior-sau-chalazion-pleoapa/",
-      "summary": "Descopera diferenta dintre urcior si chalazion, simptomele specifice si masurile de ingrijire recomandate acasa. Articolul Urcior sau chalazion? Cum deosebești cele două umflături ale pleoapei și când trebuie să mergi la medic apare prima dată în Sfatul Doctorului .",
-      "published": "2026-11-29T00:28:34+00:00",
-      "published_human": "2026-11-29T00:28",
       "source": "https://sfatul-doctorului.ro/"
     }
   ],

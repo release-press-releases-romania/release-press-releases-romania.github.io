@@ -7,9 +7,17 @@
     "rss": "https://case-verzi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cine sunt candidații USR pentru primăriile din județul Brașov",
+      "link": "https://case-verzi.ro/candidatii-usr-primarii-judetul-brasov",
+      "summary": "Candidatii USR pentru primariile din judetul Brasov: Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea.",
+      "published": "2026-12-20T17:40:00+00:00",
+      "published_human": "2026-12-20T17:40",
+      "source": "https://case-verzi.ro/"
+    },
     {
       "title": "Ce spațiu, ce racorduri și ce curent cere montajul unei centrale pe peleți",
       "link": "https://case-verzi.ro/spatiu-racord-curent-centrale-peleti",
@@ -96,14 +104,6 @@
       "summary": "Casă eficientă energetic: ce verifici la izolație, încălzire, tâmplărie, consumuri și certificat energetic înainte să cumperi o locuință.",
       "published": "2026-09-14T22:35:04+00:00",
       "published_human": "2026-09-14T22:35",
-      "source": "https://case-verzi.ro/"
-    },
-    {
-      "title": "Beneficiile chirurgiei robotice în tratamentul cancerului digestiv",
-      "link": "https://case-verzi.ro/beneficiile-chirurgiei-robotice-in-tratamentul-cancerului-digestiv",
-      "summary": "",
-      "published": "2026-07-31T08:32:01+00:00",
-      "published_human": "2026-07-31T08:32",
       "source": "https://case-verzi.ro/"
     }
   ],

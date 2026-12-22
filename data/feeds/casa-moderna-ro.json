@@ -7,9 +7,17 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Allen Coliban candidează din nou la Primăria Brașov: „Mă întorc pentru că am lăsat proiecte”",
+      "link": "https://casa-moderna.ro/allen-coliban-candideaza-primaria-brasov",
+      "summary": "Allen Coliban, fost primar al Brasovului si actual deputat, isi anunta candidatura pentru recastigarea Primariei Brasov la alegerile locale din 2028.",
+      "published": "2026-12-21T07:30:00+00:00",
+      "published_human": "2026-12-21T07:30",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Ordinea lucrărilor la renovarea unei case: de la demolări la finisaje",
       "link": "https://casa-moderna.ro/ordinea-lucrarilor-la-renovare",
@@ -96,14 +104,6 @@
       "summary": "Afla cum calculezi doza corecta a insecticidului Affirm si cat dureaza pauza pana la recolta pentru a respecta limitele de reziduuri.",
       "published": "2026-11-18T14:44:41+00:00",
       "published_human": "2026-11-18T14:44",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "Fațada casei este expusă zilnic la vânt puternic? Proiectarea termoizolației contează. Află de ce:",
-      "link": "https://casa-moderna.ro/fatada-casei-este-expusa-zilnic-la-vant-puternic-proiectarea-termoizolatiei-conteaza-afla-de-ce",
-      "summary": "",
-      "published": "2026-11-12T13:30:02+00:00",
-      "published_human": "2026-11-12T13:30",
       "source": "https://casa-moderna.ro/"
     }
   ],

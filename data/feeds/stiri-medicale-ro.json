@@ -7,9 +7,17 @@
     "rss": "https://stiri-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie",
+      "link": "https://stiri-medicale.ro/ucea-lorinn-lazar-usr/",
+      "summary": "Lorinn Lazar isi asuma candidatura din partea USR pentru Primaria Ucea, dupa ani de implicare civica si politica. Articolul Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie apare prima dată în Stiri Medicale .",
+      "published": "2026-12-22T08:58:00+00:00",
+      "published_human": "2026-12-22T08:58",
+      "source": "https://stiri-medicale.ro/"
+    },
     {
       "title": "Microbiomul intestinal e celebru. Dar cel oral?",
       "link": "https://stiri-medicale.ro/microbiom-oral-sanatate/",
@@ -96,14 +104,6 @@
       "summary": "Descopera detaliile despre procedura smile, de la tehnica minim invaziva fara flap cornean pana la monitorizarea postoperatorie. Informatii clare pentru o decizie informata. Articolul Ce presupune procedura SMILE la Ama Optimex pentru corectarea viciilor de refracție și cum decurge perioada postoperatorie? apare prima dată în Stiri Medicale .",
       "published": "2026-10-01T04:48:27+00:00",
       "published_human": "2026-10-01T04:48",
-      "source": "https://stiri-medicale.ro/"
-    },
-    {
-      "title": "Sondaj Novo România: greutatea, schimbarea cea mai des observată la menopauză",
-      "link": "https://stiri-medicale.ro/sondaj-novo-romania-greutatea-schimbarea-cea-mai-des-observata-la-menopauza/",
-      "summary": "Aproape jumătate dintre femei se &#238;nvinovățesc pentru schimbările corporale din menopauză Aproape jumătate (47%) dintre femeile din Rom&#226;nia care trec&#8230; Articolul Sondaj Novo România: greutatea, schimbarea cea mai des observată la menopauză apare prima dată în Stiri Medicale .",
-      "published": "2026-09-23T12:54:00+00:00",
-      "published_human": "2026-09-23T12:54",
       "source": "https://stiri-medicale.ro/"
     }
   ],

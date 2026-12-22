@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@prbusiness",
     "rss": "https://social.5th.ro/@prbusiness.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Lorinn Lazăr candidează la Primăria Ucea din partea USR",
+      "link": "https://prbusiness.ro/lorinn-lazar-candidat-primaria-ucea",
+      "summary": "Lorinn Lazar, locuitor al comunei Ucea de 16 ani, candideaza din partea USR la Primaria Ucea la alegerile locale din 2028.",
+      "published": "2026-12-20T05:39:00+00:00",
+      "published_human": "2026-12-20T05:39",
+      "source": "https://prbusiness.ro/"
+    },
     {
       "title": "Imaginea unei firme mici: de unde începi",
       "link": "https://prbusiness.ro/imaginea-unei-firme-mici",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-08-26T13:02:00+00:00",
       "published_human": "2026-08-26T13:02",
-      "source": "https://prbusiness.ro/"
-    },
-    {
-      "title": "Hernia strangulată: simptome de alarmă și riscuri dacă amâni operația",
-      "link": "https://prbusiness.ro/hernia-strangulata-simptome-de-alarma-si-riscuri-daca-amani-operatia",
-      "summary": "Dr. Bogdan Serban explică, pentru pacienți din București, ce afecțiuni pot fi evaluate chirurgical. Informații despre hernie strangulată și când merită o",
-      "published": "2026-06-23T08:05:55+00:00",
-      "published_human": "2026-06-23T08:05",
       "source": "https://prbusiness.ro/"
     }
   ],

@@ -7,7 +7,7 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
     {
@@ -24,6 +24,14 @@
       "summary": "Nu este obligatorie achizitia unui apartament pentru rezidenta. Poti folosi un contract de inchiriere sau o declaratie de la gazda. Articolul Poți obține rezidența în Bulgaria fără să deții o locuință în această țară? apare prima dată în iPresa .",
       "published": "2026-12-21T22:32:57+00:00",
       "published_human": "2026-12-21T22:32",
+      "source": "https://iPresa.ro/"
+    },
+    {
+      "title": "Viceprimarul Cristian Radu candidează la Primăria Bunești",
+      "link": "https://ipresa.ro/cristian-radu-candidat-primaria-bunesti/",
+      "summary": "Viceprimarul Cristian Radu candideaza din partea USR la Primaria Bunesti la alegerile locale din 2028. Articolul Viceprimarul Cristian Radu candidează la Primăria Bunești apare prima dată în iPresa .",
+      "published": "2026-12-18T20:11:00+00:00",
+      "published_human": "2026-12-18T20:11",
       "source": "https://iPresa.ro/"
     },
     {
@@ -80,14 +88,6 @@
       "summary": "Nenos Software ofera servicii de consultanta, migrare si management cloud, sustinute de echipe certificate si experienta in proiecte enterprise. Articolul Nenos Software, AWS Advanced Tier Services Partner: expertiză certificată pentru proiecte cloud enterprise apare prima dată în iPresa .",
       "published": "2026-11-11T15:49:29+00:00",
       "published_human": "2026-11-11T15:49",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Comunicatele de presă intră în conversația cu AI: Comunicate.eu lansează un server MCP pentru PR",
-      "link": "https://ipresa.ro/server-mcp-comunicate-de-presa-comunicate-eu/",
-      "summary": "Prin serverul MCP Comunicate.eu, un asistent AI scrie ciorne de comunicate, verifica textul si pregateste publicarea, cu acordul firmei. Articolul Comunicatele de presă intră în conversația cu AI: Comunicate.eu lansează un server MCP pentru PR apare prima dată în iPresa .",
-      "published": "2026-11-05T07:00:00+00:00",
-      "published_human": "2026-11-05T07:00",
       "source": "https://iPresa.ro/"
     }
   ],

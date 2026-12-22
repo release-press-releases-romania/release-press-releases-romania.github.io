@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@stiri_democratice",
     "rss": "https://social.5th.ro/@stiri_democratice.rss"
   },
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce propune Irineu Darău pentru județul Brașov: prioritățile anunțate la lansarea candidaturii pentru CJ",
+      "link": "https://stiridemocratice.ro/prioritatile-lui-irineu-darau-judetul-brasov",
+      "summary": "Prioritatile lui Irineu Darau pentru judetul Brasov: dezvoltare echilibrata, investitii, servicii publice si reducerea decalajelor urban-rural.",
+      "published": "2026-12-21T10:44:00+00:00",
+      "published_human": "2026-12-21T10:44",
+      "source": "https://stiridemocratice.ro/"
+    },
     {
       "title": "Ce găsești pe site-ul Senatului: proiectele de lege, comisiile și ședințele în direct",
       "link": "https://stiridemocratice.ro/site-senat-proiecte-de-lege-comisii-sedinte",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2025-12-01T12:07:49+00:00",
       "published_human": "2025-12-01T12:07",
-      "source": "https://stiridemocratice.ro/"
-    },
-    {
-      "title": "Cum eviți să combini alcoolul cu sesiunile lungi la păcănele",
-      "link": "https://stiridemocratice.ro/cum-eviti-sa-combini-alcoolul-cu-sesiunile-lungi-la-pacanele",
-      "summary": "",
-      "published": "2025-11-15T10:03:28+00:00",
-      "published_human": "2025-11-15T10:03",
       "source": "https://stiridemocratice.ro/"
     }
   ],

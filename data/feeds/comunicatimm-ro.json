@@ -7,9 +7,17 @@
     "rss": "https://comunicatimm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Zece ani de USR Brașov: aproape 500 de participanți la evenimentul aniversar al organizației",
+      "link": "https://comunicatimm.ro/usr-brasov-aniversare-500-participanti",
+      "summary": "Evenimentul aniversar USR Brasov de la Hotel Aro a adunat aproape 500 de participanti si a deschis pregatirile pentru alegerile din 2028.",
+      "published": "2026-12-19T07:49:00+00:00",
+      "published_human": "2026-12-19T07:49",
+      "source": "https://comunicatimm.ro/"
+    },
     {
       "title": "Salariul minim în 2026: 4.050 de lei, apoi 4.325 de lei din 1 iulie",
       "link": "https://comunicatimm.ro/salariul-minim-2026",
@@ -96,14 +104,6 @@
       "summary": "Ce a schimbat OUG nr. 89/2025 pentru firmele mici: impozitul micro de 1%, impozitul minim pe cifra de afaceri, salariul minim scutit, RO e-TVA.",
       "published": "2026-11-26T13:57:15+00:00",
       "published_human": "2026-11-26T13:57",
-      "source": "https://comunicatimm.ro/"
-    },
-    {
-      "title": "SAF-T (D406) pentru firmele mici: cine depune, cât de des și până când",
-      "link": "https://comunicatimm.ro/saf-t-d406-firme-mici",
-      "summary": "Declarația informativă D406 (SAF-T) pentru contribuabilii mici: de când se depune, lunar sau trimestrial, termenul și perioada de grație din ordinul ANAF.",
-      "published": "2026-11-26T13:56:15+00:00",
-      "published_human": "2026-11-26T13:56",
       "source": "https://comunicatimm.ro/"
     }
   ],

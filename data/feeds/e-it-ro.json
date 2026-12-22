@@ -7,9 +7,25 @@
     "rss": "https://e-it.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-22T09:13:51.764063+00:00",
+  "updated_at": "2026-12-22T16:59:37.668647+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "De la strângerea de semnături la candidați pentru 2028: un deceniu de USR în județul Brașov",
+      "link": "https://e-it.ro/un-deceniu-de-usr-in-judetul-brasov",
+      "summary": "De la primele campanii de strangere de semnaturi la candidatii pentru 2028: zece ani de USR in judetul Brasov.",
+      "published": "2026-12-22T11:12:00+00:00",
+      "published_human": "2026-12-22T11:12",
+      "source": "https://e-it.ro/"
+    },
+    {
+      "title": "Hotspot pe telefon: cum îl pornești pe Android și pe iPhone",
+      "link": "https://e-it.ro/hotspot-pe-telefon-android-iphone",
+      "summary": "Cum pornești hotspotul pe un telefon Android sau pe iPhone, cum conectezi laptopul și ce să știi despre parolă, baterie și datele mobile.",
+      "published": "2026-12-22T09:20:00+00:00",
+      "published_human": "2026-12-22T09:20",
+      "source": "https://e-it.ro/"
+    },
     {
       "title": "Unde ieșim în weekend? NOXT, aplicația românească în care găsești concerte și petreceri",
       "link": "https://e-it.ro/noxt-concerte-si-petreceri",
@@ -88,22 +104,6 @@
       "summary": "O strategie de advertoriale bună în 2026 înseamnă relevanță, conținut util și măsurare corectă. Vezi pași, checklist și KPI.",
       "published": "2025-12-28T12:15:49+00:00",
       "published_human": "2025-12-28T12:15",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Vor mai funcționa advertorialele în 2026? Ghid practic după ultimele update-uri Google",
-      "link": "https://e-it.ro/advertoriale-2026-ghid-dupa-update-uri-google",
-      "summary": "Află cum să faci advertoriale care rezistă în 2026: ce au schimbat Core Updates & Spam Updates Google și ce reguli merită urmate.",
-      "published": "2025-12-28T12:10:35+00:00",
-      "published_human": "2025-12-28T12:10",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Cum găsești oameni relevanți pe Mastodon fără algoritm",
-      "link": "https://e-it.ro/cum-gasesti-oameni-relevanti-pe-mastodon-fara-algoritm",
-      "summary": "",
-      "published": "2025-12-17T16:58:54+00:00",
-      "published_human": "2025-12-17T16:58",
       "source": "https://e-it.ro/"
     }
   ],
