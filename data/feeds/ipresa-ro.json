@@ -7,9 +7,25 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T19:17:23.644970+00:00",
+  "updated_at": "2026-12-22T01:39:21.371777+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Poți avea rezidență în Bulgaria și domiciliul în România în același timp?",
+      "link": "https://ipresa.ro/rezidenta-bulgaria-domiciliu-romania/",
+      "summary": "Domiciliul din Romania nu impiedica obtinerea documentului bulgar de rezidenta. Analizeaza situatia ta in functie de durata sederii si de impozitare. Articolul Poți avea rezidență în Bulgaria și domiciliul în România în același timp? apare prima dată în iPresa .",
+      "published": "2026-12-21T22:33:06+00:00",
+      "published_human": "2026-12-21T22:33",
+      "source": "https://iPresa.ro/"
+    },
+    {
+      "title": "Poți obține rezidența în Bulgaria fără să deții o locuință în această țară?",
+      "link": "https://ipresa.ro/rezidenta-bulgaria-locuinta-inchiriata/",
+      "summary": "Nu este obligatorie achizitia unui apartament pentru rezidenta. Poti folosi un contract de inchiriere sau o declaratie de la gazda. Articolul Poți obține rezidența în Bulgaria fără să deții o locuință în această țară? apare prima dată în iPresa .",
+      "published": "2026-12-21T22:32:57+00:00",
+      "published_human": "2026-12-21T22:32",
+      "source": "https://iPresa.ro/"
+    },
     {
       "title": "Confortul ca stil: piesele comode pe care le poartă bărbații",
       "link": "https://ipresa.ro/piese-comode-confortul-barbati/",
@@ -72,22 +88,6 @@
       "summary": "Prin serverul MCP Comunicate.eu, un asistent AI scrie ciorne de comunicate, verifica textul si pregateste publicarea, cu acordul firmei. Articolul Comunicatele de presă intră în conversația cu AI: Comunicate.eu lansează un server MCP pentru PR apare prima dată în iPresa .",
       "published": "2026-11-05T07:00:00+00:00",
       "published_human": "2026-11-05T07:00",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și I",
-      "link": "https://ipresa.ro/sudrezidential-lanseaza-black-november-2026-una-dintre-cele-mai-ample-campanii-de-reduceri-promotii-si-beneficii-imobiliare-din-bucuresti-si-i/",
-      "summary": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și Ilfov București, 2 noiembrie 2026 – SudRezidențial.ro, împreună cu Credit24h.ro, Avalon România și cu susținerea URBANIS, anunță lansarea Black November 2026, una dintre cele mai ample campanii de reduceri și beneficii dedicate achiziției de locuințe [&#8230;] Articolul SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și I apare prima dată în iPresa .",
-      "published": "2026-11-03T22:03:00+00:00",
-      "published_human": "2026-11-03T22:03",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Asociațiile fără buget de presă pot publica gratuit până la opt comunicate pe lună",
-      "link": "https://ipresa.ro/asociatiile-fara-buget-de-presa-pot-publica-gratuit-pana-la-opt-comunicate-pe-luna/",
-      "summary": "Programul Comunicate de interes public oferă organizațiilor până la opt publicări gratuite pe lună, cu aprobare făcută de un om. Articolul Asociațiile fără buget de presă pot publica gratuit până la opt comunicate pe lună apare prima dată în iPresa .",
-      "published": "2026-10-31T08:25:36+00:00",
-      "published_human": "2026-10-31T08:25",
       "source": "https://iPresa.ro/"
     }
   ],

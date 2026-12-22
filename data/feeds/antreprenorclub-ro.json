@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T19:17:23.644970+00:00",
+  "updated_at": "2026-12-22T01:39:21.371777+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "De la două aparate la o rețea de francize de cafenele: povestea LATTE.ro, spusă de cofondatorul Dima Melnic",
+      "link": "https://antreprenorclub.ro/dima-melnic-latte-ro-francize",
+      "summary": "Dima Melnic explica cum LATTE.ro a vandut peste 450 de francize in 18 luni. Afla detaliile despre costuri, redeventa si modelul de cafenea self-service.",
+      "published": "2026-12-21T14:27:15+00:00",
+      "published_human": "2026-12-21T14:27",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Consultanta în transparență salarială: 7 criterii de alegere",
       "link": "https://antreprenorclub.ro/transparenta-salariala-7-criterii-pentru-alegerea-consultantului",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-08-26T08:22:00+00:00",
       "published_human": "2026-08-26T08:22",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Materiale promoționale pentru companii mici: ce merită cu adevărat bugetul",
-      "link": "https://antreprenorclub.ro/materiale-promotionale-pentru-companii-mici-ce-merita-cu-adevarat-bugetul",
-      "summary": "",
-      "published": "2026-08-20T04:47:25+00:00",
-      "published_human": "2026-08-20T04:47",
       "source": "https://antreprenorclub.ro/"
     }
   ],

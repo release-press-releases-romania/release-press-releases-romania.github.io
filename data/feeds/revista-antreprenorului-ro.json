@@ -7,9 +7,17 @@
     "rss": "https://revista-antreprenorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T19:17:23.644970+00:00",
+  "updated_at": "2026-12-22T01:39:21.371777+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum obții rezidența în Bulgaria dacă ești cetățean român în 2027?",
+      "link": "https://revista-antreprenorului.ro/rezidenta-in-bulgaria-romani-2027",
+      "summary": "Afla pasii pentru rezidenta in bulgaria: documente, termene si verificari fiscale. Ghid practic pentru romani care se muta in 2027.",
+      "published": "2026-12-21T22:33:17+00:00",
+      "published_human": "2026-12-21T22:33",
+      "source": "https://revista-antreprenorului.ro/"
+    },
     {
       "title": "Afacere de iarnă: cât costă să deschizi un loc de joacă de interior în 2027",
       "link": "https://revista-antreprenorului.ro/cost-loc-de-joaca-interior",
@@ -96,14 +104,6 @@
       "summary": "Madalina Vlad, MBV Group, despre fiscalitate, cash-flow si valoarea companiei. Vino la MBV Summit 2026, 8 octombrie, Le Chateau Bucuresti.",
       "published": "2026-09-28T17:18:38+00:00",
       "published_human": "2026-09-28T17:18",
-      "source": "https://revista-antreprenorului.ro/"
-    },
-    {
-      "title": "Validarea cererii înainte să mărești stocul: ce poți învăța din anunțurile online",
-      "link": "https://revista-antreprenorului.ro/validarea-cererii-inainte-sa-maresti-stocul",
-      "summary": "Validarea cererii înainte de investiții mai mari: află ce semnale poți urmări din anunțuri online, întrebările clienților, preț și comenzi pilot.",
-      "published": "2026-09-12T10:22:43+00:00",
-      "published_human": "2026-09-12T10:22",
       "source": "https://revista-antreprenorului.ro/"
     }
   ],

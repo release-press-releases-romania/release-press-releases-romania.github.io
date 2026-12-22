@@ -7,9 +7,25 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T19:17:23.644970+00:00",
+  "updated_at": "2026-12-22T01:39:21.371777+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Trebuie să locuiești efectiv în Bulgaria pentru a obține și păstra rezidența?",
+      "link": "https://vhm.ro/rezidenta-in-bulgaria-conditii",
+      "summary": "Afla ce conditii trebuie sa indeplinesti pentru a obtine si pastra rezidenta in bulgaria, inclusiv regulile privind durata sederii si documentele necesare.",
+      "published": "2026-12-21T22:32:48+00:00",
+      "published_human": "2026-12-21T22:32",
+      "source": "https://vhm.ro/"
+    },
+    {
+      "title": "Cum alegi blugi și pantaloni mărimi mari cu croială clasică",
+      "link": "https://vhm.ro/cum-alegi-blugi-si-pantaloni-marimi-mari",
+      "summary": "Descoperă cum alegi blugi și pantaloni mărimi mari cu croială dreaptă (Regular Fit) și material elastic, pentru confort zilnic, pe Centini.ro.",
+      "published": "2026-12-21T15:50:22+00:00",
+      "published_human": "2026-12-21T15:50",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "Renovezi locuința? Iată 5 investiții de care te vei bucura ani la rând",
       "link": "https://vhm.ro/renovezi-locuinta-investitii",
@@ -88,22 +104,6 @@
       "summary": "",
       "published": "2026-11-20T15:41:13+00:00",
       "published_human": "2026-11-20T15:41",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Verificarea kilometrajului la o mașină rulată",
-      "link": "https://vhm.ro/verificarea-kilometrajului-masina-rulata",
-      "summary": "Verificarea kilometrajului unei mașini rulate: ce compari între anunț, istoricul de service, documente și starea observată la vizionare.",
-      "published": "2026-11-19T18:37:46+00:00",
-      "published_human": "2026-11-19T18:37",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "5 motive să alegi OMNIA ST cu boiler integrat când spațiul tehnic e mic",
-      "link": "https://vhm.ro/omnia-st-boiler-integrat-spatiu-mic",
-      "summary": "Afla cum omnia st integreaza boilerul in unitatea interioara, reducand spatiul necesar si simplificand instalarea in casele cu debara mica.",
-      "published": "2026-11-18T10:42:19+00:00",
-      "published_human": "2026-11-18T10:42",
       "source": "https://vhm.ro/"
     }
   ],

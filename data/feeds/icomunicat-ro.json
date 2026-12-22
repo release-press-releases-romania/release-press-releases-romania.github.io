@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-21T19:17:23.644970+00:00",
+  "updated_at": "2026-12-22T01:39:21.371777+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Poți beneficia de servicii medicale în Bulgaria dacă ai card de rezidență?",
+      "link": "https://icomunicat.ro/2026/12/22/card-de-rezidenta-servicii-medicale/",
+      "summary": "Cardul de rezidenta nu garantea singur accesul la sanatate. Trebuie verificat statutul de asigurat si formularul S1 pentru tratamentele acoperite. Articolul Poți beneficia de servicii medicale în Bulgaria dacă ai card de rezidență? apare prima dată în iComunicat .",
+      "published": "2026-12-21T22:33:00+00:00",
+      "published_human": "2026-12-21T22:33",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Studiu SiteConform: doar 3,4% dintre site-urile românești respectă regulile pentru cookie-uri, cu trei luni înainte de termenul Legii 219/2026",
       "link": "https://icomunicat.ro/2026/12/19/studiu-siteconform-dintre-site-cookie-uri/",
@@ -80,14 +88,6 @@
       "summary": "Descopera pasii pentru a identifica un imobil in evidenta cadastrala atunci cand nu ai actele proprietatii, folosind datele de amplasament. Articolul Cum afli numărul cadastral al unei case sau al unui teren dacă ai doar adresa apare prima dată în iComunicat .",
       "published": "2026-12-02T09:53:58+00:00",
       "published_human": "2026-12-02T09:53",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Servicii PrestaShop după lansare și prioritățile unui magazin în primele luni",
-      "link": "https://icomunicat.ro/2026/11/24/servicii-prestashop-prioritati-primele-luni/",
-      "summary": "Descopera cum sa ordonezi interventiiile dupa lansarea magazinului. Prioritizeaza functionalitatea, mentenanta si optimizarea SEO pentru o crestere stabila. Articolul Servicii PrestaShop după lansare și prioritățile unui magazin în primele luni apare prima dată în iComunicat .",
-      "published": "2026-11-24T08:28:45+00:00",
-      "published_human": "2026-11-24T08:28",
       "source": "https://iComunicat.ro/"
     }
   ],
