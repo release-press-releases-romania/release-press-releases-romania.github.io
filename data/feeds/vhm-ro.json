@@ -7,7 +7,7 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T17:59:18.272895+00:00",
+  "updated_at": "2026-12-23T23:17:06.623588+00:00",
   "status": "ok",
   "items": [
     {
@@ -48,6 +48,14 @@
       "summary": "Viceprimarul Cristian Radu candideaza din partea USR la Primaria Bunesti la alegerile locale din 2028.",
       "published": "2026-12-18T20:11:00+00:00",
       "published_human": "2026-12-18T20:11",
+      "source": "https://vhm.ro/"
+    },
+    {
+      "title": "Destinații în care merită să îți rezervi vacanța de vară încă din iarnă",
+      "link": "https://vhm.ro/vacanta-de-vara-rezervare-iarna",
+      "summary": "Afla cum sa alegi vacanta ideala pentru vara 2027. Compara oferte Early Booking in Turcia, Grecia, Bulgaria si Spania pentru a gasi cazarea potrivita.",
+      "published": "2026-12-14T15:41:14+00:00",
+      "published_human": "2026-12-14T15:41",
       "source": "https://vhm.ro/"
     },
     {
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-11-26T12:01:57+00:00",
       "published_human": "2026-11-26T12:01",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Mentenanță PrestaShop cu actualizări testate și un plan pentru incidente",
-      "link": "https://vhm.ro/mentenanta-prestashop-plan-incidente",
-      "summary": "Afla cum functioneaza mentenanta prestashop: teste de compatibilitate, plan de recuperare si prioritati pentru incidentele din magazinul online.",
-      "published": "2026-11-24T08:28:36+00:00",
-      "published_human": "2026-11-24T08:28",
       "source": "https://vhm.ro/"
     }
   ],
