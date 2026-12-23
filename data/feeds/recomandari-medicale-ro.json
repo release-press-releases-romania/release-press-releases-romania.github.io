@@ -7,9 +7,17 @@
     "rss": "https://recomandari-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T02:38:33.194404+00:00",
+  "updated_at": "2026-12-23T10:30:30.729847+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Klinik UI: programări online, plăți și fișe de pacient într-un singur sistem pentru clinici (P)",
+      "link": "https://recomandari-medicale.ro/klinik-ui-sistem-clinici/",
+      "summary": "Klinik UI aduna programarile online, platile si fisiele de pacient intr-un singur sistem. Pacientii se pot programa la orice ora, iar echipa clinicii gestioneaza totul dintr-un singur panou. Articolul Klinik UI: programări online, plăți și fișe de pacient într-un singur sistem pentru clinici (P) apare prima dată în Recomandari Medicale .",
+      "published": "2026-12-23T10:23:00+00:00",
+      "published_human": "2026-12-23T10:23",
+      "source": "https://recomandari-medicale.ro/"
+    },
     {
       "title": "Canapea sau colțar pentru livingul tău: criteriile de alegere recomandate de Sleep Expert",
       "link": "https://recomandari-medicale.ro/canapea-sau-coltar-sleep-expert/",
@@ -96,14 +104,6 @@
       "summary": "&#206;n blocul operator, alegerea produsului de dezinfecție pornește de la riscul real al fiecărei zone, de la substanța activă și&#8230; Articolul Dezinfecția în blocul operator: cum alegi produsele pentru suprafețe, pardoseli și echipamente apare prima dată în Recomandari Medicale .",
       "published": "2026-11-16T14:32:13+00:00",
       "published_human": "2026-11-16T14:32",
-      "source": "https://recomandari-medicale.ro/"
-    },
-    {
-      "title": "Măseaua de minte inclusă și laserul – ce trebuie verificat înainte de extracție",
-      "link": "https://recomandari-medicale.ro/maseaua-de-minte-inclusa-si-laserul-ce-trebuie-verificat-inainte-de-extractie/",
-      "summary": "În cabinet, surpriza nu este doar radiografia: ai aflat că măseaua de minte de jos este inclusă, că rădăcinile par&#8230; Articolul Măseaua de minte inclusă și laserul &#8211; ce trebuie verificat înainte de extracție apare prima dată în Recomandari Medicale .",
-      "published": "2026-10-29T14:55:42+00:00",
-      "published_human": "2026-10-29T14:55",
       "source": "https://recomandari-medicale.ro/"
     }
   ],

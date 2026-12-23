@@ -7,9 +7,17 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T02:38:33.194404+00:00",
+  "updated_at": "2026-12-23T10:30:30.729847+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Electrocasnice mici care îți fac viața mai ușoară",
+      "link": "https://casa-moderna.ro/electrocasnice-mici-care-iti-fac-viata-mai-usoara",
+      "summary": "Electrocasnice mici pentru bucătărie, curățenie și îngrijire: câștigi timp și confort. Livrare în toată țara și plată în rate la Casamo.",
+      "published": "2026-12-23T05:50:31+00:00",
+      "published_human": "2026-12-23T05:50",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Allen Coliban candidează din nou la Primăria Brașov: „Mă întorc pentru că am lăsat proiecte”",
       "link": "https://casa-moderna.ro/allen-coliban-candideaza-primaria-brasov",
@@ -96,14 +104,6 @@
       "summary": "Cum folosești o cuvertură și o pătură pe canapea: dimensiuni, moduri de așezare, culori, tipuri de pături și întreținere pentru un living primitor iarna.",
       "published": "2026-12-08T03:18:05+00:00",
       "published_human": "2026-12-08T03:18",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "Affirm insecticid (emamectin benzoat): ce omizi combate, cum se dozează și cât e timpul de pauză până la recoltă",
-      "link": "https://casa-moderna.ro/insecticid-affirm-pauza-pana-la-recolta",
-      "summary": "Afla cum calculezi doza corecta a insecticidului Affirm si cat dureaza pauza pana la recolta pentru a respecta limitele de reziduuri.",
-      "published": "2026-11-18T14:44:41+00:00",
-      "published_human": "2026-11-18T14:44",
       "source": "https://casa-moderna.ro/"
     }
   ],
