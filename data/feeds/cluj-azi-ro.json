@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@cluj",
     "rss": "https://social.5th.ro/@cluj.rss"
   },
-  "updated_at": "2026-12-23T10:30:30.729847+00:00",
+  "updated_at": "2026-12-23T17:59:18.272895+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "De ce contează unde se vopsește mașina după o reparație de caroserie",
+      "link": "https://cluj-azi.ro/vopsire-caroserie-reparatie",
+      "summary": "Afla de ce mediul de lucru influenteaza rezistenta vopselei si uniformitatea culorii pe caroserie dupa o reparatie de caroserie.",
+      "published": "2026-12-23T12:19:08+00:00",
+      "published_human": "2026-12-23T12:19",
+      "source": "https://cluj-azi.ro/"
+    },
     {
       "title": "Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie",
       "link": "https://cluj-azi.ro/ucea-lorinn-lazar-usr",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-05-22T05:46:12+00:00",
       "published_human": "2026-05-22T05:46",
-      "source": "https://cluj-azi.ro/"
-    },
-    {
-      "title": "Ploșnițe de pat în Cluj-Napoca: greșeala pe care o fac majoritatea",
-      "link": "https://cluj-azi.ro/plosnite-de-pat-in-cluj-napoca-greseala-pe-care-o-fac-majoritatea",
-      "summary": "",
-      "published": "2026-04-23T19:32:40+00:00",
-      "published_human": "2026-04-23T19:32",
       "source": "https://cluj-azi.ro/"
     }
   ],

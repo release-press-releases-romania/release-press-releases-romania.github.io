@@ -7,7 +7,7 @@
     "rss": "https://societatecivila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T10:30:30.729847+00:00",
+  "updated_at": "2026-12-23T17:59:18.272895+00:00",
   "status": "ok",
   "items": [
     {
@@ -16,6 +16,14 @@
       "summary": "Irineu Darau candideaza la presedintia CJ Brasov si cere un rol mai activ al administratiei judetene in dezvoltarea comunitatilor locale. Articolul Irineu Darău: „Țara se schimbă de jos în sus înainte să se schimbe de sus în jos” apare prima dată în Societate Civila .",
       "published": "2026-12-21T05:45:00+00:00",
       "published_human": "2026-12-21T05:45",
+      "source": "https://societatecivila.ro/"
+    },
+    {
+      "title": "Lucruri care erau considerate un lux în vacanță acum 30 de ani",
+      "link": "https://societatecivila.ro/lux-in-vacanta-acum-30/",
+      "summary": "Aerul conditionat, piscina si vacanta all inclusive erau raritati acum 30 de ani. Astazi, aceste dotari sunt standard, iar rezervarea online ofera libertate de alegere. Articolul Lucruri care erau considerate un lux în vacanță acum 30 de ani apare prima dată în Societate Civila .",
+      "published": "2026-12-20T15:41:14+00:00",
+      "published_human": "2026-12-20T15:41",
       "source": "https://societatecivila.ro/"
     },
     {
@@ -96,14 +104,6 @@
       "summary": "Programul derulat în județul Iași a adunat mii de participanți, zeci de voluntari și parteneri instituționali în jurul unui obiectiv comun: pregătirea oamenilor pentru a interveni în primele minute ale unei urgențe. În urma rezultatelor obținute, Serviciul Voluntar de Ambulanță continuă extinderea proiectului în mai multe județe din România. Articolul 2.972 de oameni au învățat primul ajutor în Iași apare prima dată în Societate Civila .",
       "published": "2026-10-31T12:15:48+00:00",
       "published_human": "2026-10-31T12:15",
-      "source": "https://societatecivila.ro/"
-    },
-    {
-      "title": "Autonomia se invata: educatie speciala pentru o viata independenta",
-      "link": "https://societatecivila.ro/autonomia-se-invata-educatie-speciala-pentru-o-viata-independenta/",
-      "summary": "Noul spatiu de autoservire al Asociatiei CONIL transforma teoria in abilitati practice pentru tinerii cu nevoi speciale. Articolul Autonomia se invata: educatie speciala pentru o viata independenta apare prima dată în Societate Civila .",
-      "published": "2026-10-29T10:26:05+00:00",
-      "published_human": "2026-10-29T10:26",
       "source": "https://societatecivila.ro/"
     }
   ],

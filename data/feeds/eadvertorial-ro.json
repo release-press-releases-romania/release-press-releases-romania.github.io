@@ -7,9 +7,17 @@
     "rss": "https://eadvertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T10:30:30.729847+00:00",
+  "updated_at": "2026-12-23T17:59:18.272895+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum alegi o platformă de advertoriale: ce verifici înainte să plătești",
+      "link": "https://eadvertorial.ro/ghiduri/platforme-advertoriale",
+      "summary": "Cum alegi o platformă de advertoriale: publicațiile văzute înainte de plată, prețul pe publicație, marcajul de publicitate, aprobarea editorială și ce se întâmplă la refuz.",
+      "published": "2026-12-23T13:13:00+00:00",
+      "published_human": "2026-12-23T13:13",
+      "source": "https://eadvertorial.ro/"
+    },
     {
       "title": "Exemple de articole SEO: cinci tipuri și planul fiecăruia",
       "link": "https://eadvertorial.ro/ghiduri/exemple-articole-seo",
@@ -94,14 +102,6 @@
       "title": "Funnel pentru campanii de advertoriale SEO",
       "link": "https://eadvertorial.ro/ghiduri/funnel-pentru-campanii-de-advertoriale",
       "summary": "Awareness, considerare și conversie într-o campanie de advertoriale: ce pagini susțin fiecare etapă și cum eviți așteptările nerealiste.",
-      "published": "2026-04-11T08:00:00+00:00",
-      "published_human": "2026-04-11T08:00",
-      "source": "https://eadvertorial.ro/"
-    },
-    {
-      "title": "Cum scrii un comunicat de presă eficient",
-      "link": "https://eadvertorial.ro/ghiduri/cum-sa-scrii-un-comunicat-de-presa-eficient",
-      "summary": "Cum scrii un comunicat de presă, pas cu pas: titlul, primul paragraf, corpul cu date, citatele, paragraful despre firmă și verificările de la final.",
       "published": "2026-04-11T08:00:00+00:00",
       "published_human": "2026-04-11T08:00",
       "source": "https://eadvertorial.ro/"

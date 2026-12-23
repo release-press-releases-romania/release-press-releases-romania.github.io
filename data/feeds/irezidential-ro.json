@@ -7,9 +7,17 @@
     "rss": "https://irezidential.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T10:30:30.729847+00:00",
+  "updated_at": "2026-12-23T17:59:18.272895+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Te muți într-un apartament mobilat? Cum evaluezi colțarul înainte de a-l folosi",
+      "link": "https://irezidential.ro/2026/12/23/coltar-apartament-mobilat-evaluare/",
+      "summary": "Verificarea coltarului dintr-un apartament mobilat necesita inspectia extensiei si a zonelor ascunse. Afla cum evaluezi piesa corect inainte de utilizare. Articolul Te muți într-un apartament mobilat? Cum evaluezi colțarul înainte de a-l folosi apare prima dată în Complex Rezidential .",
+      "published": "2026-12-23T15:50:34+00:00",
+      "published_human": "2026-12-23T15:50",
+      "source": "https://irezidential.ro/"
+    },
     {
       "title": "Lorinn Lazăr candidează la Primăria Ucea din partea USR",
       "link": "https://irezidential.ro/2026/12/20/lorinn-lazar-candidat-primaria-ucea/",
@@ -96,14 +104,6 @@
       "summary": "Vara trece întotdeauna mai repede decât ne-am dori. O vacanță la mare, un weekend petrecut la munte, un apus spectaculos&#8230; Articolul Amintirile verii merită păstrate pentru totdeauna apare prima dată în Complex Rezidential .",
       "published": "2026-08-04T20:19:59+00:00",
       "published_human": "2026-08-04T20:19",
-      "source": "https://irezidential.ro/"
-    },
-    {
-      "title": "Colecistita acută: semne de alarmă și când este necesară intervenția chirurgicală",
-      "link": "https://irezidential.ro/2026/06/23/colecistita-acuta-semne-de-alarma-si-cand-este-necesara-interventia-chirurgicala/",
-      "summary": "Articol informativ pentru pacienți din București: Colecistita acută: semne de alarmă și când este necesară intervenția chirurgicală. Articolul Colecistita acută: semne de alarmă și când este necesară intervenția chirurgicală apare prima dată în Complex Rezidential .",
-      "published": "2026-06-23T08:05:55+00:00",
-      "published_human": "2026-06-23T08:05",
       "source": "https://irezidential.ro/"
     }
   ],

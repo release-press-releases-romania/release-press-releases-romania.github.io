@@ -7,7 +7,7 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-23T10:30:30.729847+00:00",
+  "updated_at": "2026-12-23T17:59:18.272895+00:00",
   "status": "ok",
   "items": [
     {
@@ -40,6 +40,14 @@
       "summary": "Descopera 12 piese esentiale si sfaturi de asortare pentru o garderoba masculina functionala. Afla cum sa combini materialele pentru un aspect curat in orice sezon. Articolul Confortul ca stil: piesele comode pe care le poartă bărbații apare prima dată în iPresa .",
       "published": "2026-12-14T13:47:10+00:00",
       "published_human": "2026-12-14T13:47",
+      "source": "https://iPresa.ro/"
+    },
+    {
+      "title": "Cum îți împarți zilele de concediu în 2027 pentru a avea mai multe vacanțe",
+      "link": "https://ipresa.ro/zile-de-concediu-2027/",
+      "summary": "Afla cum sa combini zilele de concediu cu sarbatorile legale din 2027 pentru a obtine mai multe vacante scurte si o pauza lunga in vara. Articolul Cum îți împarți zilele de concediu în 2027 pentru a avea mai multe vacanțe apare prima dată în iPresa .",
+      "published": "2026-12-13T15:41:14+00:00",
+      "published_human": "2026-12-13T15:41",
       "source": "https://iPresa.ro/"
     },
     {
@@ -80,14 +88,6 @@
       "summary": "Descopera cum sa testezi catalogul, procesul de comanda si platile intr-un magazin online. Inva sa verifici functiile esentiale inainte de predare. Articolul Creare magazin online PrestaShop și verificările care fac diferența la predare apare prima dată în iPresa .",
       "published": "2026-11-24T08:28:50+00:00",
       "published_human": "2026-11-24T08:28",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Nenos Software, AWS Advanced Tier Services Partner: expertiză certificată pentru proiecte cloud enterprise",
-      "link": "https://ipresa.ro/nenos-software-partener-aws/",
-      "summary": "Nenos Software ofera servicii de consultanta, migrare si management cloud, sustinute de echipe certificate si experienta in proiecte enterprise. Articolul Nenos Software, AWS Advanced Tier Services Partner: expertiză certificată pentru proiecte cloud enterprise apare prima dată în iPresa .",
-      "published": "2026-11-11T15:49:29+00:00",
-      "published_human": "2026-11-11T15:49",
       "source": "https://iPresa.ro/"
     }
   ],
