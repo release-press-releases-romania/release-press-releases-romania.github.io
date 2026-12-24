@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@DoctoriteBlog",
     "rss": "https://social.5th.ro/@DoctoriteBlog.rss"
   },
-  "updated_at": "2026-12-24T03:30:03.017649+00:00",
+  "updated_at": "2026-12-24T11:44:47.560239+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Când ai 45+, corpul merită masaj la B.U. Blue Therapy",
+      "link": "https://doctorite.ro/masaj-relaxare-dupa-45-ani",
+      "summary": "Masaj și Relaxare în Cluj Napoca pentru persoanele de peste 45 de ani, la B.U. Blue Therapy: ascultare, atenție și îngrijire adaptate ritmului fiecaruia",
+      "published": "2026-12-24T01:40:34+00:00",
+      "published_human": "2026-12-24T01:40",
+      "source": "https://doctorite.ro/"
+    },
     {
       "title": "Crăciunul nu îți îmbolnăvește dinții. Îți amintește că ai uitat de ei tot anul.",
       "link": "https://doctorite.ro/dureri-dentare-craciun-preventie",
@@ -99,14 +107,6 @@
       "summary": "Ce este radioterapia, cum se fac ședințele, ce efecte apar în timpul și după tratament, cum îngrijești pielea și ce controale urmează după ultima ședință.",
       "published": "2026-12-12T08:05:00+00:00",
       "published_human": "2026-12-12T08:05",
-      "source": "https://doctorite.ro/"
-    },
-    {
-      "title": "Ce sunt peptidele de cercetare și de ce documentația contează mai mult decât eticheta",
-      "link": "https://doctorite.ro/peptidele-de-cercetare-documentatie",
-      "summary": "Afla cum functioneaza peptidele de cercetare si de ce verificarea certificatului de analiza este esentiala pentru siguranta datelor din laborator.",
-      "published": "2026-12-11T09:47:55+00:00",
-      "published_human": "2026-12-11T09:47",
       "source": "https://doctorite.ro/"
     }
   ],

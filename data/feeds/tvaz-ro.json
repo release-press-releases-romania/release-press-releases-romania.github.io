@@ -7,9 +7,17 @@
     "rss": "https://TVaz.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-24T03:30:03.017649+00:00",
+  "updated_at": "2026-12-24T11:44:47.560239+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum alegi diagonala televizorului după distanța de la canapea",
+      "link": "https://tvaz.ro/diagonala-televizorului-dupa-distanta",
+      "summary": "Cum alegi diagonala unui televizor după distanța de vizionare, rezoluție și camera în care stă, plus câteva verificări înainte să-l cumperi.",
+      "published": "2026-12-23T17:10:00+00:00",
+      "published_human": "2026-12-23T17:10",
+      "source": "https://TVaz.ro/"
+    },
     {
       "title": "Consiliul Județean Brașov: Irineu Darău își anunță candidatura și deschiderea spre forțele reformiste",
       "link": "https://tvaz.ro/darau-colaborare-forte-reformiste",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-25T06:50:40+00:00",
       "published_human": "2025-11-25T06:50",
-      "source": "https://TVaz.ro/"
-    },
-    {
-      "title": "Cum îți programezi pauze scurte în timpul sesiunilor la păcănele",
-      "link": "https://tvaz.ro/cum-iti-programezi-pauze-scurte-in-timpul-sesiunilor-la-pacanele",
-      "summary": "",
-      "published": "2025-11-15T10:03:28+00:00",
-      "published_human": "2025-11-15T10:03",
       "source": "https://TVaz.ro/"
     }
   ],

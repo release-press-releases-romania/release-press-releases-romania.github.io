@@ -7,9 +7,25 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-24T03:30:03.017649+00:00",
+  "updated_at": "2026-12-24T11:44:47.560239+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Încălzirea în pardoseală: cum funcționează și când merită",
+      "link": "https://casa-moderna.ro/incalzirea-in-pardoseala-cand-merita",
+      "summary": "Cum funcționează încălzirea în pardoseală cu apă sau electrică, ce pardoseli merg peste ea și în ce case merită față de calorifere.",
+      "published": "2026-12-24T07:15:00+00:00",
+      "published_human": "2026-12-24T07:15",
+      "source": "https://casa-moderna.ro/"
+    },
+    {
+      "title": "Reîmprospătarea dormitorului începe cu salteaua: ce verifici înainte de curățare",
+      "link": "https://casa-moderna.ro/verifici-salteaua-inainte-curatare",
+      "summary": "Afla ce verifici inainte de a curata salteaua: inspecteaza suprafata, citeste instructiunile si pregateste spatiul pentru uscare.",
+      "published": "2026-12-23T15:48:48+00:00",
+      "published_human": "2026-12-23T15:48",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Electrocasnice mici care îți fac viața mai ușoară",
       "link": "https://casa-moderna.ro/electrocasnice-mici-care-iti-fac-viata-mai-usoara",
@@ -88,22 +104,6 @@
       "summary": "Construiești o casă iarna? Află ce trebuie să verifice un diriginte de santier când temperaturile scad și ce lucrări necesită atenție suplimentară.",
       "published": "2026-12-09T16:05:52+00:00",
       "published_human": "2026-12-09T16:05",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "De ce folia din silicon este protecția ideală pentru iPhone-ul tău: aspect original, fără margini groase și compatibilitate totală cu husele",
-      "link": "https://casa-moderna.ro/de-ce-folia-din-silicon-este-protectia-ideala-pentru-iphone-ul-tau-aspect-original-fara-margini-groase-si-compatibilitate-totala-cu-husele",
-      "summary": "",
-      "published": "2026-12-09T14:32:59+00:00",
-      "published_human": "2026-12-09T14:32",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "Cuvertură și pătură pe canapea: livingul în sezonul rece",
-      "link": "https://casa-moderna.ro/cuverturi-si-paturi-pe-canapea-living-iarna",
-      "summary": "Cum folosești o cuvertură și o pătură pe canapea: dimensiuni, moduri de așezare, culori, tipuri de pături și întreținere pentru un living primitor iarna.",
-      "published": "2026-12-08T03:18:05+00:00",
-      "published_human": "2026-12-08T03:18",
       "source": "https://casa-moderna.ro/"
     }
   ],

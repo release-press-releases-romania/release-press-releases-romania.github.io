@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@afaceri24",
     "rss": "https://social.5th.ro/@afaceri24.rss"
   },
-  "updated_at": "2026-12-24T03:30:03.017649+00:00",
+  "updated_at": "2026-12-24T11:44:47.560239+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Analiza SWOT pentru o firmă mică: pași și exemplu",
+      "link": "https://afaceri24.ro/analiza-swot-pentru-o-firma-mica",
+      "summary": "Cum faci o analiză SWOT într-o firmă mică: ce înseamnă cele patru căsuțe, cinci pași, un exemplu pentru o cafenea de cartier și greșelile de evitat.",
+      "published": "2026-12-24T09:25:00+00:00",
+      "published_human": "2026-12-24T09:25",
+      "source": "https://afaceri24.ro/"
+    },
     {
       "title": "„Schimbarea nu vine într-o zi”: USR Brașov și-a marcat cei zece ani de la înființare",
       "link": "https://afaceri24.ro/usr-brasov-zece-ani-schimbarea",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-11-09T12:14:22+00:00",
       "published_human": "2026-11-09T12:14",
-      "source": "https://afaceri24.ro/"
-    },
-    {
-      "title": "Care este cea mai apreciată pizza din București, din punct de vedere al recenziilor?",
-      "link": "https://afaceri24.ro/apreciata-pizza-bucuresti",
-      "summary": "Ratingul nu spune totul. Afla ce elemente conteaza intr-adevar la o pizzeria din Bucuresti si cum zona ta influenteaza alegerea finala.",
-      "published": "2026-10-28T14:29:51+00:00",
-      "published_human": "2026-10-28T14:29",
       "source": "https://afaceri24.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-24T03:30:03.017649+00:00",
+  "updated_at": "2026-12-24T11:44:47.560239+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Vinzi mașina în grabă sau o folosești drept garanție? Ce calcule merită să faci înainte",
+      "link": "https://vhm.ro/vinzi-masina-sau-amanet",
+      "summary": "Afla cat te costa sa vinzi masina in graba sau sa o dai in amanet. Vezi cum se calculeaza cheltuielile de transport si riscurile unui imprumut rapid.",
+      "published": "2026-12-23T20:21:29+00:00",
+      "published_human": "2026-12-23T20:21",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "Low Cost Parking Otopeni: parcare la 2 minute de Aeroportul Henri Coandă, cu transfer gratuit non-stop",
       "link": "https://vhm.ro/low-cost-parking-otopeni",
@@ -96,14 +104,6 @@
       "summary": "Investe in alegeri care simplifica rutina: de la pomi fructiferi la produse de curatenie si piese auto.",
       "published": "2026-12-09T18:29:00+00:00",
       "published_human": "2026-12-09T18:29",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Cum devii bucatar: calificare, primii pasi si cum cresti in bucatarie",
-      "link": "https://vhm.ro/cum-devii-bucatar-calificare-primii-pasi-si-cum-cresti-in-bucatarie",
-      "summary": "",
-      "published": "2026-11-26T12:01:57+00:00",
-      "published_human": "2026-11-26T12:01",
       "source": "https://vhm.ro/"
     }
   ],
