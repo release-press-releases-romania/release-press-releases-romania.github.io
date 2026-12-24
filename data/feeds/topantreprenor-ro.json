@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@topantreprenor",
     "rss": "https://social.5th.ro/@topantreprenor.rss"
   },
-  "updated_at": "2026-12-24T18:59:23.758359+00:00",
+  "updated_at": "2026-12-24T23:37:33.008385+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "VandAuto.Ro, site nou de anunțuri auto gratuite, din Arad",
+      "link": "https://topantreprenor.ro/vandauto-ro-anunturi-auto-gratuite-fara-comision",
+      "summary": "VandAuto.ro este un site românesc de anunțuri auto. Persoanele fizice publică gratuit, fără limită de anunțuri și fără comision la vânzare.",
+      "published": "2026-12-24T19:48:27+00:00",
+      "published_human": "2026-12-24T19:48",
+      "source": "https://topantreprenor.ro/"
+    },
     {
       "title": "PrintOnDreams, atelier din județul Arad: produse personalizate la comandă, de la o singură bucată",
       "link": "https://topantreprenor.ro/atelier-din-judetul-arad-produse",
@@ -99,14 +107,6 @@
       "summary": "B-Cell începe în 2027 patru proiecte fotovoltaice finanțate prin AFIR, de 1,5 MWp cu stocare. Peste 700 de proiecte finalizate și 6 MWp instalați.",
       "published": "2026-12-15T09:01:55+00:00",
       "published_human": "2026-12-15T09:01",
-      "source": "https://topantreprenor.ro/"
-    },
-    {
-      "title": "Nuanțele de maro, vedetele iernii în garderoba de zi cu zi",
-      "link": "https://topantreprenor.ro/nuantele-de-maro-vedetele-iernii-in-garderoba-de-zi-cu-zi",
-      "summary": "",
-      "published": "2026-12-14T07:55:13+00:00",
-      "published_human": "2026-12-14T07:55",
       "source": "https://topantreprenor.ro/"
     }
   ],
