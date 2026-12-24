@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:00:21 +0000</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 13:00:21 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:22:52 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 22:22:52 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,59 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Comara Product SRL: servicii de construcții în București, Ilfov și Ialomița</title>
+      <link>https://arta-constructiilor.ro/comara-product-srl-constructii/</link>
+      <description><![CDATA[From Arta Constructiilor: Comara Product SRL oferă servicii de construcții în București, Ilfov și Ialomița pentru clienți care au nevoie de lucrări executate organizat, de la pregătirea terenului până la finisaje. Echipa realizează excavări, toaletare copaci, nivelare, garduri, pavaje, acoperișuri, izolații, rigips și structuri metalice, în funcție de proiect și de condițiile din teren. Pe lângă execuția lucrărilor, fir...]]></description>
+      <pubDate>Thu, 24 Dec 2026 16:27:33 +0000</pubDate>
+      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
+      <dc:creator>Arta Constructiilor</dc:creator>
+      <dc:date>2026-12-24T16:27:33+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://arta-constructiilor.ro/comara-product-srl-constructii/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
+      <content:encoded><![CDATA[From Arta Constructiilor: Comara Product SRL oferă servicii de construcții în București, Ilfov și Ialomița pentru clienți care au nevoie de lucrări executate organizat, de la pregătirea terenului până la finisaje. Echipa realizează excavări, toaletare copaci, nivelare, garduri, pavaje, acoperișuri, izolații, rigips și structuri metalice, în funcție de proiect și de condițiile din teren. Pe lângă execuția lucrărilor, fir...]]></content:encoded>
+      <comments>https://arta-constructiilor.ro/comara-product-srl-constructii/#comments</comments>
+    </item>
+    <item>
+      <title>Care sunt diferențele între antioxidanți naturali și sintetici în îngrijirea pielii și cum alegi varianta potrivită?</title>
+      <link>https://info-santate.ro/care-sunt-diferentele-intre-antioxidanti-naturali-si-sintetici-in-ingrijirea-pielii-si-cum-alegi-varianta-potrivita</link>
+      <description><![CDATA[From Info Santate: ]]></description>
+      <pubDate>Thu, 24 Dec 2026 15:47:21 +0000</pubDate>
+      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
+      <dc:creator>Info Santate</dc:creator>
+      <dc:date>2026-12-24T15:47:21+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
+      <guid isPermaLink="true">https://info-santate.ro/care-sunt-diferentele-intre-antioxidanti-naturali-si-sintetici-in-ingrijirea-pielii-si-cum-alegi-varianta-potrivita</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
+      <comments>https://info-santate.ro/care-sunt-diferentele-intre-antioxidanti-naturali-si-sintetici-in-ingrijirea-pielii-si-cum-alegi-varianta-potrivita#comments</comments>
+    </item>
+    <item>
+      <title>Ce este țesutul sinovial și cum se menține sănătos? Ghid practic</title>
+      <link>https://info-santate.ro/ce-este-tesutul-sinovial-si-cum-se-mentine-sanatos-ghid-practic</link>
+      <description><![CDATA[From Info Santate: ]]></description>
+      <pubDate>Thu, 24 Dec 2026 15:47:01 +0000</pubDate>
+      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
+      <dc:creator>Info Santate</dc:creator>
+      <dc:date>2026-12-24T15:47:01+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
+      <guid isPermaLink="true">https://info-santate.ro/ce-este-tesutul-sinovial-si-cum-se-mentine-sanatos-ghid-practic</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
+      <comments>https://info-santate.ro/ce-este-tesutul-sinovial-si-cum-se-mentine-sanatos-ghid-practic#comments</comments>
+    </item>
+    <item>
+      <title>Ce tip de supliment pentru memorie și concentrare e mai potrivit pentru studenți în perioada examenelor? Ghid practic pentru sesiune</title>
+      <link>https://info-santate.ro/ce-tip-de-supliment-pentru-memorie-si-concentrare-e-mai-potrivit-pentru-studenti-in-perioada-examenelor-ghid-practic-pentru-sesiune</link>
+      <description><![CDATA[From Info Santate: ]]></description>
+      <pubDate>Thu, 24 Dec 2026 15:46:40 +0000</pubDate>
+      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
+      <dc:creator>Info Santate</dc:creator>
+      <dc:date>2026-12-24T15:46:40+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
+      <guid isPermaLink="true">https://info-santate.ro/ce-tip-de-supliment-pentru-memorie-si-concentrare-e-mai-potrivit-pentru-studenti-in-perioada-examenelor-ghid-practic-pentru-sesiune</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
+      <comments>https://info-santate.ro/ce-tip-de-supliment-pentru-memorie-si-concentrare-e-mai-potrivit-pentru-studenti-in-perioada-examenelor-ghid-practic-pentru-sesiune#comments</comments>
+    </item>
     <item>
       <title>Cabinet veterinar Roșu: detartraj și igienă completă, de la dinți la blană, pentru câini și pisici</title>
       <link>https://iantreprenor.ro/cabinet-veterinar-rosu-detartraj-tuns/</link>
@@ -192,17 +245,16 @@
     </item>
     <item>
       <title>Florărie și decor tematic, în același loc, în Băneasa: buchete gata de ridicat sau pe comandă, evenimente făcute pe tema clientului</title>
-      <link>https://ifemeie.ro/florarie-si-decor-banesa/</link>
-      <description><![CDATA[From iFemeie: Articol publicitar Bel Concept, pe Bulevardul Ficusului 5-7, București, Băneasa, îmbină florăria de zi cu zi cu atelierul de decor pentru nunți și botezuri: intri pentru un buchet, pleci cu tot decorul evenimentului gândit ca un întreg. București — În nordul Capitalei, în Băneasa, pe Bulevardul Ficusului 5-7, București, Băneasa, funcționează un concept mai rar întâlnit în florăriile de cartier:...]]></description>
+      <link>https://ifemeie.ro/florarie-si-decor-banesa</link>
+      <description><![CDATA[From iFemeie: Bel Concept, florărie și atelier de decor în Băneasa, București: buchete gata de ridicat sau pe comandă și decor tematic pentru nunți și botezuri.]]></description>
       <pubDate>Wed, 23 Dec 2026 15:13:30 +0000</pubDate>
       <author>iFemeie (https://release-press-releases-romania.github.io/publisher/ifemeie-ro/)</author>
       <dc:creator>iFemeie</dc:creator>
       <dc:date>2026-12-23T15:13:30+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://ifemeie.ro/florarie-si-decor-banesa/</guid>
+      <guid isPermaLink="true">https://ifemeie.ro/florarie-si-decor-banesa</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
-      <content:encoded><![CDATA[From iFemeie: Articol publicitar Bel Concept, pe Bulevardul Ficusului 5-7, București, Băneasa, îmbină florăria de zi cu zi cu atelierul de decor pentru nunți și botezuri: intri pentru un buchet, pleci cu tot decorul evenimentului gândit ca un întreg. București — În nordul Capitalei, în Băneasa, pe Bulevardul Ficusului 5-7, București, Băneasa, funcționează un concept mai rar întâlnit în florăriile de cartier:...]]></content:encoded>
-      <comments>https://ifemeie.ro/florarie-si-decor-banesa/#comments</comments>
+      <comments>https://ifemeie.ro/florarie-si-decor-banesa#comments</comments>
     </item>
     <item>
       <title>Cutremur Vâlcea 23-12-2026 ora 12:30</title>
@@ -297,20 +349,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
       <content:encoded><![CDATA[From Arta Constructiilor: Alegerea unui pavaj pentru curtea grădiniței începe cu o imagine simplă: zeci de copii care ies în același timp la joacă, aleargă, se cațără și cad de mai multe ori pe zi. Suprafața de sub ei lucrează la fiecare pas. Pentru directori, administratori și primării, decizia ține în egală măsură de siguranță, de buget și de cât de ușor se întreține curtea de la un an școlar la altul. Începutul anulu...]]></content:encoded>
       <comments>https://arta-constructiilor.ro/pavaj-pentru-curtea-gradinitei/#comments</comments>
-    </item>
-    <item>
-      <title>Casă nouă: când este obligatoriu raportul nZEB și ce verifică auditorul</title>
-      <link>https://arta-constructiilor.ro/cand-este-obligatoriu-raportul-nzeb/</link>
-      <description><![CDATA[From Arta Constructiilor: București, decembrie 2026. Cine construiește o casă are nevoie de raportul de conformare nZEB înainte de autorizația de construire, nu la final. Raportul arată, încă din proiect, dacă locuința va avea un consum de energie aproape egal cu zero. CPE PROIECT, firmă de audit energetic din București, explică pe scurt ce prevede legea și ce se verifică. Când se cere raportul Legea nr. 372/2005 privin...]]></description>
-      <pubDate>Tue, 22 Dec 2026 18:15:57 +0000</pubDate>
-      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
-      <dc:creator>Arta Constructiilor</dc:creator>
-      <dc:date>2026-12-22T18:15:57+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
-      <guid isPermaLink="true">https://arta-constructiilor.ro/cand-este-obligatoriu-raportul-nzeb/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
-      <content:encoded><![CDATA[From Arta Constructiilor: București, decembrie 2026. Cine construiește o casă are nevoie de raportul de conformare nZEB înainte de autorizația de construire, nu la final. Raportul arată, încă din proiect, dacă locuința va avea un consum de energie aproape egal cu zero. CPE PROIECT, firmă de audit energetic din București, explică pe scurt ce prevede legea și ce se verifică. Când se cere raportul Legea nr. 372/2005 privin...]]></content:encoded>
-      <comments>https://arta-constructiilor.ro/cand-este-obligatoriu-raportul-nzeb/#comments</comments>
     </item>
     <item>
       <title>Cum alegi un software HR potrivit pentru compania ta: criterii clare, fără compromisuri</title>
@@ -909,17 +947,16 @@
     </item>
     <item>
       <title>Candidaturi pentru primăriile din județul Brașov: șapte nume anunțate de USR</title>
-      <link>https://ifemeie.ro/sapte-candidati-usr-primarii-brasov/</link>
-      <description><![CDATA[From iFemeie: Primele candidaturi ale USR pentru primăriile din județul Brașov au fost anunțate la evenimentul de vineri seară de la Hotel Aro. Șapte candidați, cu experiență civică, administrativă sau în consiliile locale, vor intra în cursa pentru alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel ...]]></description>
+      <link>https://ifemeie.ro/sapte-candidati-usr-primarii-brasov</link>
+      <description><![CDATA[From iFemeie: Sapte candidati USR pentru primariile din judetul Brasov, anuntati la evenimentul de zece ani al organizatiei de la Hotel Aro.]]></description>
       <pubDate>Sun, 20 Dec 2026 15:07:00 +0000</pubDate>
       <author>iFemeie (https://release-press-releases-romania.github.io/publisher/ifemeie-ro/)</author>
       <dc:creator>iFemeie</dc:creator>
       <dc:date>2026-12-20T15:07:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://ifemeie.ro/sapte-candidati-usr-primarii-brasov/</guid>
+      <guid isPermaLink="true">https://ifemeie.ro/sapte-candidati-usr-primarii-brasov</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
-      <content:encoded><![CDATA[From iFemeie: Primele candidaturi ale USR pentru primăriile din județul Brașov au fost anunțate la evenimentul de vineri seară de la Hotel Aro. Șapte candidați, cu experiență civică, administrativă sau în consiliile locale, vor intra în cursa pentru alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel ...]]></content:encoded>
-      <comments>https://ifemeie.ro/sapte-candidati-usr-primarii-brasov/#comments</comments>
+      <comments>https://ifemeie.ro/sapte-candidati-usr-primarii-brasov#comments</comments>
     </item>
     <item>
       <title>Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu</title>
@@ -961,20 +998,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/mama-antreprenor-ro/">Mama Antreprenor</source>
       <content:encoded><![CDATA[From Mama Antreprenor: Pentru Primăria Bunești, USR Brașov îl propune pe Cristian Radu, actual viceprimar. În discursul de la Hotel Aro, el a vorbit despre construirea unor majorități în jurul intereselor comunității și despre colaborare. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul pregăti...]]></content:encoded>
       <comments>https://mama-antreprenor.ro/bunesti-cristian-radu-usr/#comments</comments>
-    </item>
-    <item>
-      <title>Simona Ciuban, artizan de costume populare, candidează la Primăria Voila</title>
-      <link>https://info-santate.ro/simona-ciuban-candidat-primaria-voila/</link>
-      <description><![CDATA[From Info Santate: Simona Ciuban, artizan de costume populare și consilier local, este candidata USR pentru Primăria Voila la alegerile locale din 2028. A fost prezentată vineri seară, la evenimentul de zece ani al USR Brașov. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul pregătirilor pe...]]></description>
-      <pubDate>Sun, 20 Dec 2026 09:05:00 +0000</pubDate>
-      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
-      <dc:creator>Info Santate</dc:creator>
-      <dc:date>2026-12-20T09:05:00+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://info-santate.ro/simona-ciuban-candidat-primaria-voila/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
-      <content:encoded><![CDATA[From Info Santate: Simona Ciuban, artizan de costume populare și consilier local, este candidata USR pentru Primăria Voila la alegerile locale din 2028. A fost prezentată vineri seară, la evenimentul de zece ani al USR Brașov. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul pregătirilor pe...]]></content:encoded>
-      <comments>https://info-santate.ro/simona-ciuban-candidat-primaria-voila/#comments</comments>
     </item>
     <item>
       <title>Simona Ciuban, artizan de costume populare, candidează la Primăria Voila</title>
@@ -1212,45 +1235,16 @@
     </item>
     <item>
       <title>Hotelurile Adults Only și motivele pentru care au devenit atât de populare</title>
-      <link>https://ifemeie.ro/hoteluri-adults-only-populare/</link>
-      <description><![CDATA[From iFemeie: O dimineață petrecută la piscină, un mic dejun servit în liniște și o după-amiază în care singura preocupare este alegerea restaurantului pentru cină. Pentru numeroși turiști, așa arată vacanța ideală. Hotelurile Adults Only răspund acestei dorințe prin servicii și facilități concepute special pentru publicul adult. Conceptul a câștigat popularitate inclusiv în rândul turiștilor români, care gă...]]></description>
+      <link>https://ifemeie.ro/hoteluri-adults-only-populare</link>
+      <description><![CDATA[From iFemeie: Afla ce primesti intr-un hotel adults only: facilitati dedicate, liniste si experiente gastronomice.]]></description>
       <pubDate>Fri, 18 Dec 2026 15:41:14 +0000</pubDate>
       <author>iFemeie (https://release-press-releases-romania.github.io/publisher/ifemeie-ro/)</author>
       <dc:creator>iFemeie</dc:creator>
       <dc:date>2026-12-18T15:41:14+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://ifemeie.ro/hoteluri-adults-only-populare/</guid>
+      <guid isPermaLink="true">https://ifemeie.ro/hoteluri-adults-only-populare</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
-      <content:encoded><![CDATA[From iFemeie: O dimineață petrecută la piscină, un mic dejun servit în liniște și o după-amiază în care singura preocupare este alegerea restaurantului pentru cină. Pentru numeroși turiști, așa arată vacanța ideală. Hotelurile Adults Only răspund acestei dorințe prin servicii și facilități concepute special pentru publicul adult. Conceptul a câștigat popularitate inclusiv în rândul turiștilor români, care gă...]]></content:encoded>
-      <comments>https://ifemeie.ro/hoteluri-adults-only-populare/#comments</comments>
-    </item>
-    <item>
-      <title>De la stomatologia clasică la cea de înaltă precizie: rolul microscopului în tratamentul cazurilor complexe</title>
-      <link>https://info-santate.ro/de-la-stomatologia-clasica-la-cea-de-inalta-precizie-rolul-microscopului-in-tratamentul-cazurilor-complexe/</link>
-      <description><![CDATA[From Info Santate: În endodonție, protetică și chirurgie dentară, accesul la detalii foarte mici poate schimba felul în care medicul stabilește diagnosticul și planifică intervenția. Un canal calcificat, o perforație sau un instrument fracturat pot necesita vizibilitate amplificată și control atent al instrumentelor. Magnificația optică și iluminarea focalizată au contribuit la îmbunătățirea vizibilității în nume...]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:53:36 +0000</pubDate>
-      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
-      <dc:creator>Info Santate</dc:creator>
-      <dc:date>2026-12-18T10:53:36+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://info-santate.ro/de-la-stomatologia-clasica-la-cea-de-inalta-precizie-rolul-microscopului-in-tratamentul-cazurilor-complexe/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
-      <content:encoded><![CDATA[From Info Santate: În endodonție, protetică și chirurgie dentară, accesul la detalii foarte mici poate schimba felul în care medicul stabilește diagnosticul și planifică intervenția. Un canal calcificat, o perforație sau un instrument fracturat pot necesita vizibilitate amplificată și control atent al instrumentelor. Magnificația optică și iluminarea focalizată au contribuit la îmbunătățirea vizibilității în nume...]]></content:encoded>
-      <comments>https://info-santate.ro/de-la-stomatologia-clasica-la-cea-de-inalta-precizie-rolul-microscopului-in-tratamentul-cazurilor-complexe/#comments</comments>
-    </item>
-    <item>
-      <title>Erupțiile cutanate la copii: când sunt asociate cu o infecție virală, o alergie sau o afecțiune dermatologică?</title>
-      <link>https://info-santate.ro/eruptiile-cutanate-la-copii-cand-sunt-asociate-cu-o-infectie-virala-o-alergie-sau-o-afectiune-dermatologica/</link>
-      <description><![CDATA[From Info Santate: Erupțiile cutanate la copii: când sunt asociate cu o infecție virală, o alergie sau o afecțiune dermatologică? Erupțiile cutanate se numără printre motivele frecvente pentru care părinții solicită sfatul medicului. Pielea copiilor este sensibilă și poate reacționa la numeroși factori, de la infecții până la substanțe iritante. Identificarea cauzei doar după aspectul erupției este însă dificilă,...]]></description>
-      <pubDate>Fri, 18 Dec 2026 10:16:52 +0000</pubDate>
-      <author>Info Santate (https://release-press-releases-romania.github.io/publisher/info-santate-ro/)</author>
-      <dc:creator>Info Santate</dc:creator>
-      <dc:date>2026-12-18T10:16:52+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://info-santate.ro/eruptiile-cutanate-la-copii-cand-sunt-asociate-cu-o-infectie-virala-o-alergie-sau-o-afectiune-dermatologica/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/info-santate-ro/">Info Santate</source>
-      <content:encoded><![CDATA[From Info Santate: Erupțiile cutanate la copii: când sunt asociate cu o infecție virală, o alergie sau o afecțiune dermatologică? Erupțiile cutanate se numără printre motivele frecvente pentru care părinții solicită sfatul medicului. Pielea copiilor este sensibilă și poate reacționa la numeroși factori, de la infecții până la substanțe iritante. Identificarea cauzei doar după aspectul erupției este însă dificilă,...]]></content:encoded>
-      <comments>https://info-santate.ro/eruptiile-cutanate-la-copii-cand-sunt-asociate-cu-o-infectie-virala-o-alergie-sau-o-afectiune-dermatologica/#comments</comments>
+      <comments>https://ifemeie.ro/hoteluri-adults-only-populare#comments</comments>
     </item>
     <item>
       <title>Câți saci de peleți consumă un termoșemineu pe zi: calcul după putere și ore de funcționare</title>
