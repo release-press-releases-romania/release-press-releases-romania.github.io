@@ -7,9 +7,17 @@
     "rss": "https://e-it.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-25T06:33:05.956577+00:00",
+  "updated_at": "2026-12-25T14:56:07.352515+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Backup pentru telefon: ce salvezi și cum îl pornești",
+      "link": "https://e-it.ro/backup-pentru-telefon-ce-salvezi",
+      "summary": "Ce intră în backupul unui telefon Android, cum pornești backupul automat în contul Google și ce mai salvezi separat, ca să nu pierzi pozele.",
+      "published": "2026-12-25T09:20:00+00:00",
+      "published_human": "2026-12-25T09:20",
+      "source": "https://e-it.ro/"
+    },
     {
       "title": "De la strângerea de semnături la candidați pentru 2028: un deceniu de USR în județul Brașov",
       "link": "https://e-it.ro/un-deceniu-de-usr-in-judetul-brasov",
@@ -96,14 +104,6 @@
       "summary": "Ghid complet pentru 2026: cum scrii un advertorial util, credibil și ușor de citit, cu structură, exemple, template-uri și checklist.",
       "published": "2025-12-28T12:20:18+00:00",
       "published_human": "2025-12-28T12:20",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Strategie de advertoriale în 2026: cum alegi publicațiile, cum planifici și cum măsori rezultatele",
-      "link": "https://e-it.ro/strategie-de-advertoriale-in-2026",
-      "summary": "O strategie de advertoriale bună în 2026 înseamnă relevanță, conținut util și măsurare corectă. Vezi pași, checklist și KPI.",
-      "published": "2025-12-28T12:15:49+00:00",
-      "published_human": "2025-12-28T12:15",
       "source": "https://e-it.ro/"
     }
   ],

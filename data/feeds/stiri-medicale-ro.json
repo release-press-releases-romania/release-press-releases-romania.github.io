@@ -7,9 +7,17 @@
     "rss": "https://stiri-medicale.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-25T06:33:05.956577+00:00",
+  "updated_at": "2026-12-25T14:56:07.352515+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Retatrutide în 2026: rezultatele studiilor clinice și calendarul autorizării",
+      "link": "https://stiri-medicale.ro/retatrutide-rezultate-studiilor-clinice/",
+      "summary": "Rezultatele din studiile clinice de faza 3 indica un progres in dezvoltarea moleculei. Calendarul pentru 2027 prevede depunerea dosarului la FDA. Articolul Retatrutide în 2026: rezultatele studiilor clinice și calendarul autorizării apare prima dată în Stiri Medicale .",
+      "published": "2026-12-25T07:59:00+00:00",
+      "published_human": "2026-12-25T07:59",
+      "source": "https://stiri-medicale.ro/"
+    },
     {
       "title": "Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie",
       "link": "https://stiri-medicale.ro/ucea-lorinn-lazar-usr/",
@@ -96,14 +104,6 @@
       "summary": "Persoanele care au trecut de la tratamente injectabile pentru managementul greutății la pastila Wegovy&#174; au &#238;nregistrat o scădere medie de&#8230; Articolul Pastila Wegovy®: scădere medie de 4,1% în greutate după trei luni la persoanele care au trecut de la tratamente injectabile apare prima dată în Stiri Medicale .",
       "published": "2026-10-02T07:10:40+00:00",
       "published_human": "2026-10-02T07:10",
-      "source": "https://stiri-medicale.ro/"
-    },
-    {
-      "title": "Ce presupune procedura SMILE la Ama Optimex pentru corectarea viciilor de refracție și cum decurge perioada postoperatorie?",
-      "link": "https://stiri-medicale.ro/procedura-smile-ama-optimex/",
-      "summary": "Descopera detaliile despre procedura smile, de la tehnica minim invaziva fara flap cornean pana la monitorizarea postoperatorie. Informatii clare pentru o decizie informata. Articolul Ce presupune procedura SMILE la Ama Optimex pentru corectarea viciilor de refracție și cum decurge perioada postoperatorie? apare prima dată în Stiri Medicale .",
-      "published": "2026-10-01T04:48:27+00:00",
-      "published_human": "2026-10-01T04:48",
       "source": "https://stiri-medicale.ro/"
     }
   ],
