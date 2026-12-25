@@ -10,9 +10,25 @@
     "url": "https://social.5th.ro/@cutremur",
     "rss": "https://social.5th.ro/@cutremur.rss"
   },
-  "updated_at": "2026-12-25T14:56:07.352515+00:00",
+  "updated_at": "2026-12-25T20:41:53.518971+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 17:53",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1753",
+      "summary": "",
+      "published": "2026-12-25T15:53:12+00:00",
+      "published_human": "2026-12-25T15:53",
+      "source": "https://cutremurul.ro/"
+    },
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 14:12",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1412",
+      "summary": "",
+      "published": "2026-12-25T12:12:08+00:00",
+      "published_human": "2026-12-25T12:12",
+      "source": "https://cutremurul.ro/"
+    },
     {
       "title": "Cutremur Vâlcea 23-12-2026 ora 12:30",
       "link": "https://cutremurul.ro/cutremur-valcea-23-12-2026-ora-1230",
@@ -91,22 +107,6 @@
       "summary": "",
       "published": "2026-12-14T01:10:31+00:00",
       "published_human": "2026-12-14T01:10",
-      "source": "https://cutremurul.ro/"
-    },
-    {
-      "title": "Cutremur Buzău 11-12-2026 ora 15:24",
-      "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-1524",
-      "summary": "",
-      "published": "2026-12-11T13:24:12+00:00",
-      "published_human": "2026-12-11T13:24",
-      "source": "https://cutremurul.ro/"
-    },
-    {
-      "title": "Cutremur Buzău 11-12-2026 ora 09:43",
-      "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-0943",
-      "summary": "",
-      "published": "2026-12-11T07:43:28+00:00",
-      "published_human": "2026-12-11T07:43",
       "source": "https://cutremurul.ro/"
     }
   ],
