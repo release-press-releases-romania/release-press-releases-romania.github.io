@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:58:41 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 03:58:41 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:53:19 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 12:53:19 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,19 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Backup pentru telefon: ce salvezi și cum îl pornești</title>
+      <link>https://e-it.ro/backup-pentru-telefon-ce-salvezi</link>
+      <description><![CDATA[From E It: Ce intră în backupul unui telefon Android, cum pornești backupul automat în contul Google și ce mai salvezi separat, ca să nu pierzi pozele.]]></description>
+      <pubDate>Fri, 25 Dec 2026 09:20:00 +0000</pubDate>
+      <author>E It (https://release-press-releases-romania.github.io/publisher/e-it-ro/)</author>
+      <dc:creator>E It</dc:creator>
+      <dc:date>2026-12-25T09:20:00+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
+      <guid isPermaLink="true">https://e-it.ro/backup-pentru-telefon-ce-salvezi</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/e-it-ro/">E It</source>
+      <comments>https://e-it.ro/backup-pentru-telefon-ce-salvezi#comments</comments>
+    </item>
     <item>
       <title>Comara Product SRL: servicii de construcții în București, Ilfov și Ialomița</title>
       <link>https://arta-constructiilor.ro/comara-product-srl-constructii/</link>
@@ -702,6 +715,20 @@
       <comments>https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr/#comments</comments>
     </item>
     <item>
+      <title>Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați</title>
+      <link>https://constructii360.ro/alegeri-locale-judetul-brasov-candidati-usr/</link>
+      <description><![CDATA[From Constructii360: USR Brașov și-a anunțat primii nouă candidați pentru alegerile locale din 2028: Allen Coliban la Primăria municipiului Brașov, Irineu Darău la președinția Consiliului Județean și șapte candidați pentru primăriile din județ. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul...]]></description>
+      <pubDate>Mon, 21 Dec 2026 16:47:00 +0000</pubDate>
+      <author>Constructii360 (https://release-press-releases-romania.github.io/publisher/constructii360-ro/)</author>
+      <dc:creator>Constructii360</dc:creator>
+      <dc:date>2026-12-21T16:47:00+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://constructii360.ro/alegeri-locale-judetul-brasov-candidati-usr/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/constructii360-ro/">Constructii360</source>
+      <content:encoded><![CDATA[From Constructii360: USR Brașov și-a anunțat primii nouă candidați pentru alegerile locale din 2028: Allen Coliban la Primăria municipiului Brașov, Irineu Darău la președinția Consiliului Județean și șapte candidați pentru primăriile din județ. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul...]]></content:encoded>
+      <comments>https://constructii360.ro/alegeri-locale-judetul-brasov-candidati-usr/#comments</comments>
+    </item>
+    <item>
       <title>Aniversare cu miză electorală: USR Brașov își prezintă primii nouă candidați</title>
       <link>https://e-nume.ro/usr-brasov-primii-noua-candidati</link>
       <description><![CDATA[From E Nume: USR Brasov si-a prezentat primii noua candidati pentru administratiile locale si judetene la evenimentul de 10 ani de la Hotel Aro.]]></description>
@@ -795,31 +822,17 @@
       <comments>https://universultech.ro/modelfy-3d-modele-3d-in-browser#comments</comments>
     </item>
     <item>
-      <title>Unde ieșim în weekend? NOXT, aplicația românească în care găsești concerte și petreceri</title>
-      <link>https://e-it.ro/noxt-concerte-si-petreceri</link>
-      <description><![CDATA[From E It: Descoperă concerte și petreceri pe gustul tău, vezi ce se întâmplă în apropiere și trimite planul prietenilor, chiar dacă nu au aplicația.]]></description>
-      <pubDate>Mon, 21 Dec 2026 10:42:38 +0000</pubDate>
-      <author>E It (https://release-press-releases-romania.github.io/publisher/e-it-ro/)</author>
-      <dc:creator>E It</dc:creator>
-      <dc:date>2026-12-21T10:42:38+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
-      <guid isPermaLink="true">https://e-it.ro/noxt-concerte-si-petreceri</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/e-it-ro/">E It</source>
-      <comments>https://e-it.ro/noxt-concerte-si-petreceri#comments</comments>
-    </item>
-    <item>
       <title>USR Brașov începe pregătirile pentru alegerile locale: Coliban la municipiu, Darău la județ</title>
-      <link>https://medic360.ro/usr-brasov-pregatiri-alegeri-locale/</link>
-      <description><![CDATA[From Medic360: USR Brașov a dat startul pregătirilor pentru alegerile locale din 2028. Allen Coliban candidează pentru Primăria municipiului Brașov, Irineu Darău pentru președinția Consiliului Județean, iar primele candidaturi pentru primăriile din județ au fost deja anunțate. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel ...]]></description>
+      <link>https://medic360.ro/usr-brasov-pregatiri-alegeri-locale</link>
+      <description><![CDATA[From Medic360: USR Brasov incepe pregatirile pentru alegerile locale: Allen Coliban la Primaria Brasov, Irineu Darau la Consiliul Judetean.]]></description>
       <pubDate>Mon, 21 Dec 2026 09:15:00 +0000</pubDate>
       <author>Medic360 (https://release-press-releases-romania.github.io/publisher/medic360-ro/)</author>
       <dc:creator>Medic360</dc:creator>
       <dc:date>2026-12-21T09:15:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://medic360.ro/usr-brasov-pregatiri-alegeri-locale/</guid>
+      <guid isPermaLink="true">https://medic360.ro/usr-brasov-pregatiri-alegeri-locale</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/medic360-ro/">Medic360</source>
-      <content:encoded><![CDATA[From Medic360: USR Brașov a dat startul pregătirilor pentru alegerile locale din 2028. Allen Coliban candidează pentru Primăria municipiului Brașov, Irineu Darău pentru președinția Consiliului Județean, iar primele candidaturi pentru primăriile din județ au fost deja anunțate. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel ...]]></content:encoded>
-      <comments>https://medic360.ro/usr-brasov-pregatiri-alegeri-locale/#comments</comments>
+      <comments>https://medic360.ro/usr-brasov-pregatiri-alegeri-locale#comments</comments>
     </item>
     <item>
       <title>Câte litiere sunt necesare într-o casă cu mai multe pisici</title>
@@ -1038,17 +1051,16 @@
     </item>
     <item>
       <title>Retatrutide: ce este primul „agonist triplu” și în ce stadiu se află cercetarea</title>
-      <link>https://medic360.ro/retatrutide-agonist-triplu-cercetare/</link>
-      <description><![CDATA[From Medic360: Retatrutide (cod de cercetare LY3437943) este un peptid sintetic experimental care activează simultan trei receptori hormonali: GIP, GLP-1 și glucagon. Din acest motiv este numit „agonist triplu”. Molecula este dezvoltată de Eli Lilly și, la data scrierii acestui articol (noiembrie 2026), nu este autorizată ca medicament nici în Statele Unite, nici în Uniunea Europeană. Compania a anunțat că in...]]></description>
+      <link>https://medic360.ro/retatrutide-agonist-triplu-cercetare</link>
+      <description><![CDATA[From Medic360: Afla ce inseamna termenul de agonist triplu si in ce stadiu se afla cercetarea retatrutide, o molecula experimentala care activeaza trei receptori.]]></description>
       <pubDate>Sat, 19 Dec 2026 21:23:00 +0000</pubDate>
       <author>Medic360 (https://release-press-releases-romania.github.io/publisher/medic360-ro/)</author>
       <dc:creator>Medic360</dc:creator>
       <dc:date>2026-12-19T21:23:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://medic360.ro/retatrutide-agonist-triplu-cercetare/</guid>
+      <guid isPermaLink="true">https://medic360.ro/retatrutide-agonist-triplu-cercetare</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/medic360-ro/">Medic360</source>
-      <content:encoded><![CDATA[From Medic360: Retatrutide (cod de cercetare LY3437943) este un peptid sintetic experimental care activează simultan trei receptori hormonali: GIP, GLP-1 și glucagon. Din acest motiv este numit „agonist triplu”. Molecula este dezvoltată de Eli Lilly și, la data scrierii acestui articol (noiembrie 2026), nu este autorizată ca medicament nici în Statele Unite, nici în Uniunea Europeană. Compania a anunțat că in...]]></content:encoded>
-      <comments>https://medic360.ro/retatrutide-agonist-triplu-cercetare/#comments</comments>
+      <comments>https://medic360.ro/retatrutide-agonist-triplu-cercetare#comments</comments>
     </item>
     <item>
       <title>Bogdana Grapă candidează la Primăria Cristian: „Cristianul poate mai mult, mai repede și mai bine”</title>
@@ -1094,17 +1106,16 @@
     </item>
     <item>
       <title>Fostul primar Allen Coliban vrea înapoi la Primăria Brașov la alegerile locale din 2028</title>
-      <link>https://gradina24.ro/fostul-primar-allen-coliban-revine/</link>
-      <description><![CDATA[From Gradina24: Fostul primar al Brașovului, Allen Coliban, va candida din nou pentru conducerea orașului. Deputatul USR și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028, în fața a aproape 500 de participanți reuniți vineri seară la Hotel Aro. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la...]]></description>
+      <link>https://gradina24.ro/fostul-primar-allen-coliban-revine</link>
+      <description><![CDATA[From Gradina24: Fostul primar Allen Coliban candideaza din nou la Primaria Brasov. Anuntul a fost facut la evenimentul USR Brasov de la Hotel Aro.]]></description>
       <pubDate>Sat, 19 Dec 2026 17:53:00 +0000</pubDate>
       <author>Gradina24 (https://release-press-releases-romania.github.io/publisher/gradina24-ro/)</author>
       <dc:creator>Gradina24</dc:creator>
       <dc:date>2026-12-19T17:53:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://gradina24.ro/fostul-primar-allen-coliban-revine/</guid>
+      <guid isPermaLink="true">https://gradina24.ro/fostul-primar-allen-coliban-revine</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/gradina24-ro/">Gradina24</source>
-      <content:encoded><![CDATA[From Gradina24: Fostul primar al Brașovului, Allen Coliban, va candida din nou pentru conducerea orașului. Deputatul USR și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028, în fața a aproape 500 de participanți reuniți vineri seară la Hotel Aro. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la...]]></content:encoded>
-      <comments>https://gradina24.ro/fostul-primar-allen-coliban-revine/#comments</comments>
+      <comments>https://gradina24.ro/fostul-primar-allen-coliban-revine#comments</comments>
     </item>
     <item>
       <title>Unic în România: elevii din Adjud fac recensământul acustic</title>
@@ -1131,20 +1142,6 @@
       <guid isPermaLink="true">https://partizani.ro/sacele-daniela-olariu-usr</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/partizani-ro/">Partizani</source>
       <comments>https://partizani.ro/sacele-daniela-olariu-usr#comments</comments>
-    </item>
-    <item>
-      <title>Candidatura lui Allen Coliban la Brașov: PNRR, Sala Polivalentă și creșele, în discursul fostului primar</title>
-      <link>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/</link>
-      <description><![CDATA[From Pensiuni Delta: Pierderea unor finanțări europene de peste jumătate de miliard de lei pentru 14 proiecte PNRR, întârzierile de la Sala Polivalentă și problemele din creșe au fost printre temele discursului cu care Allen Coliban și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadru...]]></description>
-      <pubDate>Sat, 19 Dec 2026 12:52:00 +0000</pubDate>
-      <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
-      <dc:creator>Pensiuni Delta</dc:creator>
-      <dc:date>2026-12-19T12:52:00+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Pierderea unor finanțări europene de peste jumătate de miliard de lei pentru 14 proiecte PNRR, întârzierile de la Sala Polivalentă și problemele din creșe au fost printre temele discursului cu care Allen Coliban și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadru...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/#comments</comments>
     </item>
     <item>
       <title>Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă</title>
@@ -1283,17 +1280,30 @@
     </item>
     <item>
       <title>„Codul Anticancer” de Silviu Brînzoi: despre ce este cartea și cui se adresează</title>
-      <link>https://medic360.ro/codul-anticancer-silviu-brinzoi/</link>
-      <description><![CDATA[From Medic360: „Codul Anticancer” (ediția 2026) este o carte semnată de Silviu Brînzoi, prezentată ca material educațional despre prevenție, nutriție, stil de viață și terapii complementare în context oncologic. Autorul, care se prezintă drept specialist în oncoterapie complementară și tehnician nutriționist, precizează că nu și-a propus să facă promisiuni și nici să înlocuiască medicina convențională. O desc...]]></description>
+      <link>https://medic360.ro/codul-anticancer-silviu-brinzoi</link>
+      <description><![CDATA[From Medic360: Codul Anticancer de Silviu Brinzoi este o carte educationala despre preventie si nutritie. Afla cui se adreseaza si de ce nu inlocuieste tratamentul.]]></description>
       <pubDate>Thu, 17 Dec 2026 11:34:24 +0000</pubDate>
       <author>Medic360 (https://release-press-releases-romania.github.io/publisher/medic360-ro/)</author>
       <dc:creator>Medic360</dc:creator>
       <dc:date>2026-12-17T11:34:24+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://medic360.ro/codul-anticancer-silviu-brinzoi/</guid>
+      <guid isPermaLink="true">https://medic360.ro/codul-anticancer-silviu-brinzoi</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/medic360-ro/">Medic360</source>
-      <content:encoded><![CDATA[From Medic360: „Codul Anticancer” (ediția 2026) este o carte semnată de Silviu Brînzoi, prezentată ca material educațional despre prevenție, nutriție, stil de viață și terapii complementare în context oncologic. Autorul, care se prezintă drept specialist în oncoterapie complementară și tehnician nutriționist, precizează că nu și-a propus să facă promisiuni și nici să înlocuiască medicina convențională. O desc...]]></content:encoded>
-      <comments>https://medic360.ro/codul-anticancer-silviu-brinzoi/#comments</comments>
+      <comments>https://medic360.ro/codul-anticancer-silviu-brinzoi#comments</comments>
+    </item>
+    <item>
+      <title>Containere de vanzare pret: ce influențează investiția</title>
+      <link>https://constructii360.ro/containere-de-vanzare-pret-ce-influenteaza-investitia/</link>
+      <description><![CDATA[From Constructii360: Atunci când analizezi ofertele de containere de vanzare pret pentru organizarea unui birou, a unui spațiu comercial, a unui punct de lucru sau a unui depozit securizat, primul aspect pe care îl observi este diferența de tarif între două modele cu aceleași dimensiuni exterioare. Pentru a înțelege corect ce primești în schimbul bugetului investit atunci când compari containere de vanzare pret în ...]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:39:19 +0000</pubDate>
+      <author>Constructii360 (https://release-press-releases-romania.github.io/publisher/constructii360-ro/)</author>
+      <dc:creator>Constructii360</dc:creator>
+      <dc:date>2026-12-17T09:39:19+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://constructii360.ro/containere-de-vanzare-pret-ce-influenteaza-investitia/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/constructii360-ro/">Constructii360</source>
+      <content:encoded><![CDATA[From Constructii360: Atunci când analizezi ofertele de containere de vanzare pret pentru organizarea unui birou, a unui spațiu comercial, a unui punct de lucru sau a unui depozit securizat, primul aspect pe care îl observi este diferența de tarif între două modele cu aceleași dimensiuni exterioare. Pentru a înțelege corect ce primești în schimbul bugetului investit atunci când compari containere de vanzare pret în ...]]></content:encoded>
+      <comments>https://constructii360.ro/containere-de-vanzare-pret-ce-influenteaza-investitia/#comments</comments>
     </item>
     <item>
       <title>CRM pentru o firmă mică: când îți trebuie și cum alegi unul</title>
@@ -1631,6 +1641,20 @@
       <comments>https://pr.1az.ro/comunicat-finalizare-proiect-ce-scrii#comments</comments>
     </item>
     <item>
+      <title>Ferestre cu geamul lipit de cercevea: cum funcționează și ce verifici înainte să le alegi</title>
+      <link>https://constructii360.ro/ferestre-cu-geamul-lipit-de-cercevea-cum-functioneaza-si-ce-verifici-inainte-sa-le-alegi/</link>
+      <description><![CDATA[From Constructii360: La o fereastră clasică, geamul termoizolant stă în falțul cercevelei, pe cale de sticlă, și e ținut pe loc de baghete și garnituri. Rama duce greutatea, iar geamul doar umple golul. La o fereastră cu geam lipit, sticla e legată de cercevea pe tot perimetrul, cu un adeziv sau cu o bandă adezivă. Geamul devine parte din structură: rigidizează cerceveaua în loc să o încarce. În fațade, tehnica e f...]]></description>
+      <pubDate>Thu, 03 Dec 2026 12:05:57 +0000</pubDate>
+      <author>Constructii360 (https://release-press-releases-romania.github.io/publisher/constructii360-ro/)</author>
+      <dc:creator>Constructii360</dc:creator>
+      <dc:date>2026-12-03T12:05:57+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://constructii360.ro/ferestre-cu-geamul-lipit-de-cercevea-cum-functioneaza-si-ce-verifici-inainte-sa-le-alegi/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/constructii360-ro/">Constructii360</source>
+      <content:encoded><![CDATA[From Constructii360: La o fereastră clasică, geamul termoizolant stă în falțul cercevelei, pe cale de sticlă, și e ținut pe loc de baghete și garnituri. Rama duce greutatea, iar geamul doar umple golul. La o fereastră cu geam lipit, sticla e legată de cercevea pe tot perimetrul, cu un adeziv sau cu o bandă adezivă. Geamul devine parte din structură: rigidizează cerceveaua în loc să o încarce. În fațade, tehnica e f...]]></content:encoded>
+      <comments>https://constructii360.ro/ferestre-cu-geamul-lipit-de-cercevea-cum-functioneaza-si-ce-verifici-inainte-sa-le-alegi/#comments</comments>
+    </item>
+    <item>
       <title>Muzeul Regiunii Porților de Fier din Drobeta-Turnu Severin: ce vezi</title>
       <link>https://oltenia-news.ro/muzeul-regiunii-portilor-de-fier-drobeta-turnu-severin-ce-vezi</link>
       <description><![CDATA[From Oltenia News: Muzeul Regiunii Porților de Fier, pe strada Independenței 2 din Drobeta-Turnu Severin: acvariul cu pești din Dunăre, istorie, arheologie și castrul Drobeta.]]></description>
@@ -1824,17 +1848,16 @@
     </item>
     <item>
       <title>Garsonieră sau apartament cu două camere: costuri</title>
-      <link>https://gradina24.ro/garsoniera-sau-doua-camere/</link>
-      <description><![CDATA[From Gradina24: Alegerea „garsonieră sau apartament cu două camere” pare, la prima vedere, o comparație între suprafață și preț. În practică, decizia depinde de programul tău, modul în care folosești locuința, cheltuielile lunare și posibilitatea de a rămâne acolo mai mult timp. O diferență modestă între două prețuri poate însemna costuri diferite după ce adaugi încălzirea, transportul și întreținerea. Nu exis...]]></description>
+      <link>https://gradina24.ro/garsoniera-sau-doua-camere</link>
+      <description><![CDATA[From Gradina24: Garsonieră sau apartament cu două camere? Compară cheltuielile lunare, suprafața, naveta și costurile de început înainte să alegi.]]></description>
       <pubDate>Thu, 19 Nov 2026 21:31:45 +0000</pubDate>
       <author>Gradina24 (https://release-press-releases-romania.github.io/publisher/gradina24-ro/)</author>
       <dc:creator>Gradina24</dc:creator>
       <dc:date>2026-11-19T21:31:45+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://gradina24.ro/garsoniera-sau-doua-camere/</guid>
+      <guid isPermaLink="true">https://gradina24.ro/garsoniera-sau-doua-camere</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/gradina24-ro/">Gradina24</source>
-      <content:encoded><![CDATA[From Gradina24: Alegerea „garsonieră sau apartament cu două camere” pare, la prima vedere, o comparație între suprafață și preț. În practică, decizia depinde de programul tău, modul în care folosești locuința, cheltuielile lunare și posibilitatea de a rămâne acolo mai mult timp. O diferență modestă între două prețuri poate însemna costuri diferite după ce adaugi încălzirea, transportul și întreținerea. Nu exis...]]></content:encoded>
-      <comments>https://gradina24.ro/garsoniera-sau-doua-camere/#comments</comments>
+      <comments>https://gradina24.ro/garsoniera-sau-doua-camere#comments</comments>
     </item>
     <item>
       <title>Teren cu utilități: ce verifici înainte de cumpărare</title>
@@ -1864,17 +1887,16 @@
     </item>
     <item>
       <title>Chiuvetă de grădină: dimensiuni, racorduri și ce faci cu scurgerea</title>
-      <link>https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri/</link>
-      <description><![CDATA[From Gradina24: Chiuveta de grădină se cumpără aproape întotdeauna pe fugă, pentru că era nevoie de ea ieri: speli roșiile, clătești mistria, umpli stropitoarea. De aici vin și greșelile pe care le vezi cel mai des în curte: cuva e prea mică pentru o găleată, furtunul de alimentare nu se potrivește la filet, iar apa uzată ajunge la doi pași de fundație. Mai jos sunt cifrele și verificările care contează înaint...]]></description>
+      <link>https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri</link>
+      <description><![CDATA[From Gradina24: Afla cotele exacte ale chiuvetei de gradina, tipul racordului de 1/2 inch si cum gestionezi scurgerea in curte. Ghid practic pentru montaj corect.]]></description>
       <pubDate>Wed, 18 Nov 2026 15:02:21 +0000</pubDate>
       <author>Gradina24 (https://release-press-releases-romania.github.io/publisher/gradina24-ro/)</author>
       <dc:creator>Gradina24</dc:creator>
       <dc:date>2026-11-18T15:02:21+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri/</guid>
+      <guid isPermaLink="true">https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/gradina24-ro/">Gradina24</source>
-      <content:encoded><![CDATA[From Gradina24: Chiuveta de grădină se cumpără aproape întotdeauna pe fugă, pentru că era nevoie de ea ieri: speli roșiile, clătești mistria, umpli stropitoarea. De aici vin și greșelile pe care le vezi cel mai des în curte: cuva e prea mică pentru o găleată, furtunul de alimentare nu se potrivește la filet, iar apa uzată ajunge la doi pași de fundație. Mai jos sunt cifrele și verificările care contează înaint...]]></content:encoded>
-      <comments>https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri/#comments</comments>
+      <comments>https://gradina24.ro/chiuveta-de-gradina-dimensiuni-racorduri#comments</comments>
     </item>
     <item>
       <title>Swaplet.com lansează o platformă bazată pe consimțământ pentru cererile clienților pe care furnizorii nu le pot onora</title>
@@ -1960,20 +1982,6 @@
       <comments>https://eratehnologica.ro/telefon-second-hand-sau-reconditionat/#comments</comments>
     </item>
     <item>
-      <title>Ofertă de cazare: ce informații trebuie să conțină ca să inspire încredere</title>
-      <link>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/</link>
-      <description><![CDATA[From Pensiuni Delta: Un turist care caută cazare nu vrea să descopere informațiile esențiale după cinci mesaje și două telefoane. Vrea să știe repede unde este proprietatea, câte persoane pot fi cazate, ce facilități există, cât costă, cum ajunge acolo și ce condiții trebuie respectate. De aceea, o ofertă de cazare bine scrisă nu înseamnă doar promovare. Este și un instrument de filtrare. O descriere clară reduce î...]]></description>
-      <pubDate>Tue, 29 Sep 2026 04:44:18 +0000</pubDate>
-      <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
-      <dc:creator>Pensiuni Delta</dc:creator>
-      <dc:date>2026-09-29T04:44:18+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Un turist care caută cazare nu vrea să descopere informațiile esențiale după cinci mesaje și două telefoane. Vrea să știe repede unde este proprietatea, câte persoane pot fi cazate, ce facilități există, cât costă, cum ajunge acolo și ce condiții trebuie respectate. De aceea, o ofertă de cazare bine scrisă nu înseamnă doar promovare. Este și un instrument de filtrare. O descriere clară reduce î...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/#comments</comments>
-    </item>
-    <item>
       <title>Plata în rate la încălțăminte: când are sens și ce verifici înainte să alegi opțiunea</title>
       <link>https://recent-news.ro/plata-in-rate-la-incaltaminte/</link>
       <description><![CDATA[From Recent News: Plata în rate poate face mai ușor de cumpărat o pereche de încălțăminte mai scumpă, mai ales atunci când vrei să îți păstrezi bugetul lunar sub control. Dar faptul că suma este împărțită în mai multe plăți nu înseamnă automat că oferta este avantajoasă. Înainte să alegi această opțiune, merită să verifici costul total, numărul de rate, eventualele dobânzi sau comisioane și condițiile de plată. ...]]></description>
@@ -2042,20 +2050,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/5th-ro/">5th</source>
       <content:encoded><![CDATA[From 5th: { &quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;FAQPage&quot;, &quot;mainEntity&quot;: [{ &quot;@type&quot;: &quot;Question&quot;, &quot;name&quot;: &quot;De ce este vitală experiența chirurgului în intervențiile chirurgicale complexe?&quot;, &quot;acceptedAnswer&quot;: { &quot;@type&quot;: &quot;Answer&quot;, &quot;text&quot;: &quot;Experiența chirurgului reduce considerabil rata complicațiilor, scurtează timpul de recuperare și crește șansele de succes ale operației. Un medic experimentat ges...]]></content:encoded>
       <comments>https://5th.ro/de-ce-experienta-chirurgului-conteaza-in-interventiile-complexe/#comments</comments>
-    </item>
-    <item>
-      <title>Chirurgia de urgență în București: afecțiuni care nu suportă amânare</title>
-      <link>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/</link>
-      <description><![CDATA[From Pensiuni Delta: Chirurgia de urgență în București: afecțiuni care nu suportă amânare La Spitalul Medicover Pipera (București, sector 2), medicul chirurg evaluează și tratează chirurgical afecțiuni frecvente precum herniile, apendicita, colecistita, patologiile tiroidiene și tumori digestive, de la consult și investigații până la intervenție și recuperare. Mai jos găsiți pe scurt ce tipuri de probleme pot fi ab...]]></description>
-      <pubDate>Tue, 23 Jun 2026 11:05:55 +0000</pubDate>
-      <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
-      <dc:creator>Pensiuni Delta</dc:creator>
-      <dc:date>2026-06-23T11:05:55+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Chirurgia de urgență în București: afecțiuni care nu suportă amânare La Spitalul Medicover Pipera (București, sector 2), medicul chirurg evaluează și tratează chirurgical afecțiuni frecvente precum herniile, apendicita, colecistita, patologiile tiroidiene și tumori digestive, de la consult și investigații până la intervenție și recuperare. Mai jos găsiți pe scurt ce tipuri de probleme pot fi ab...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/#comments</comments>
     </item>
   </channel>
 </rss>
