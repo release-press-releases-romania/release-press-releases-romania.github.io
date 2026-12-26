@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@efaq",
     "rss": "https://social.5th.ro/@efaq.rss"
   },
-  "updated_at": "2026-12-26T01:24:21.432507+00:00",
+  "updated_at": "2026-12-26T08:49:43.704741+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Doar Pentru Tine: cărți personalizate pentru copii",
+      "link": "https://e-faq.ro/carti-personalizate-doar-pentru-tine/",
+      "summary": "Doar Pentru Tine propune o experiență de lectură în limba română, în care numele și fotografia copilului devin parte dintr-o poveste ilustrată. Articolul Doar Pentru Tine: cărți personalizate pentru copii apare prima dată în FAQ - Intrebari Frecvente .",
+      "published": "2026-12-26T07:50:07+00:00",
+      "published_human": "2026-12-26T07:50",
+      "source": "https://e-faq.ro/"
+    },
     {
       "title": "Cât te costă să lași mașina la amanet pentru 30 de zile?",
       "link": "https://e-faq.ro/amanet-auto-30-de-zile/",
@@ -76,17 +84,17 @@
       "published": "2026-12-11T12:21:00+00:00",
       "published_human": "2026-12-11T12:21",
       "source": "https://e-faq.ro/"
-    },
-    {
-      "title": "Licență Windows 11 Pro: ghid de alegere în 2026",
-      "link": "https://e-faq.ro/licenta-windows-11-pro-ghid/",
-      "summary": "OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice. Articolul Licență Windows 11 Pro: ghid de alegere în 2026 apare prima dată în FAQ - Intrebari Frecvente .",
-      "published": "2026-12-11T05:57:50+00:00",
-      "published_human": "2026-12-11T05:57",
-      "source": "https://e-faq.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@efaq/117851515118699499",
+      "summary": "🚀 &lt;p&gt;Doar Pentru Tine propune o experiență de lectură în limba română, în care numele și fotografia copilului devin parte dintr-o poveste ilustrată.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/carti-personalizate-d oar-pentru-tine/",
+      "published": "2026-12-26T07:50:09+00:00",
+      "published_human": "2026-12-26T07:50",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@efaq/117848809764429952",
@@ -173,14 +181,6 @@
       "summary": "🚀 &lt;p&gt;OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/licenta-windows-11-pr o-ghid/",
       "published": "2026-12-11T05:57:54+00:00",
       "published_human": "2026-12-11T05:57",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@efaq/117763341987335213",
-      "summary": "🚀 &lt;p&gt;O telecomandă defectă nu înseamnă că trebuie să înlocuiești televizorul sau sistemul audio. Descoperă avantajele telecomenzilor compatibile și înlocuitoare, soluții economice și practice pentru prelungirea duratei de utilizare a aparatelor electronice.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/telecomenzi-compatibi le-solutii-pentru-aparatele-electronice/",
-      "published": "2026-12-10T18:06:34+00:00",
-      "published_human": "2026-12-10T18:06",
       "source": "Mastodon"
     }
   ]
