@@ -7,8 +7,105 @@
     "rss": "https://anuntimm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T20:13:03.366880+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-26T23:48:37.788827+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Irineu Darău candidează la președinția Consiliului Județean Brașov",
+      "link": "https://anuntimm.ro/irineu-darau-candideaza-cj-brasov",
+      "summary": "Irineu Darau, presedintele USR Brasov, candideaza la presedintia Consiliului Judetean Brasov la alegerile locale din 2028.",
+      "published": "2026-12-22T06:19:00+00:00",
+      "published_human": "2026-12-22T06:19",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Containere de vanzare: ghid pentru un spațiu comercial",
+      "link": "https://anuntimm.ro/containere-de-vanzare-ghid-achizitie-spatiu-comercial",
+      "summary": "Analizează cele mai importante criterii tehnice înainte de a alege containere de vanzare: grosimea tablei, izolația PUR, instalația electrică și livrarea.",
+      "published": "2026-12-09T08:19:26+00:00",
+      "published_human": "2026-12-09T08:19",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Profil gratuit pentru meseriași și freelanceri | Portavoce",
+      "link": "https://anuntimm.ro/profil-gratuit-meseriasi-freelanceri",
+      "summary": "Află cum îți creezi un profil gratuit pe Portavoce, cum descrii serviciile și zona în care lucrezi și ce exemple poți arăta clienților.",
+      "published": "2026-12-02T14:12:34+00:00",
+      "published_human": "2026-12-02T14:12",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Autoutilitară cu benă second-hand: ce verifici pentru firmă",
+      "link": "https://anuntimm.ro/autoutilitara-cu-bena-second-hand",
+      "summary": "Bena, sarcina utilă și istoricul tehnic contează mai mult decât prețul inițial al unei autoutilitare folosite.",
+      "published": "2026-11-20T09:36:40+00:00",
+      "published_human": "2026-11-20T09:36",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Ce pot face companiile mici cu un buget de sub 500 de lei pentru cadouri de afaceri",
+      "link": "https://anuntimm.ro/ce-pot-face-companiile-mici-cu-un-buget-de-sub-500-de-lei-pentru-cadouri-de-afaceri",
+      "summary": "",
+      "published": "2026-08-27T05:30:30+00:00",
+      "published_human": "2026-08-27T05:30",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Lansarea proiectului „O nouă șansă independenței”",
+      "link": "https://anuntimm.ro/lansarea-proiectului-o-noua-sansa-independentei",
+      "summary": "",
+      "published": "2026-08-04T13:44:40+00:00",
+      "published_human": "2026-08-04T13:44",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Cancerul rectal: rolul chirurgiei în tratamentul modern",
+      "link": "https://anuntimm.ro/cancerul-rectal-rolul-chirurgiei-in-tratamentul-modern",
+      "summary": "",
+      "published": "2026-07-31T08:32:01+00:00",
+      "published_human": "2026-07-31T08:32",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Home staging: strategia care crește atractivitatea apartamentelor rezidențiale",
+      "link": "https://anuntimm.ro/home-staging-strategia-care-creste-atractivitatea-apartamentelor-rezidentiale",
+      "summary": "",
+      "published": "2026-06-24T13:13:02+00:00",
+      "published_human": "2026-06-24T13:13",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "ARC MEDIASOFT SRL: anunț public privind decizia etapei de încadrare",
+      "link": "https://anuntimm.ro/arc-mediasoft-srl-anunt-public-privind-decizia-etapei-de-incadrare",
+      "summary": "Anunț public de mediu: ARBDD Tulcea a luat decizia etapei de încadrare pentru proiectul ARC MEDIASOFT SRL din Gorgova, comuna Maliuc. Observații în 10 zile.",
+      "published": "2026-05-14T09:00:00+00:00",
+      "published_human": "2026-05-14T09:00",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Hernia netratată: riscuri și motive pentru consult chirurgical",
+      "link": "https://anuntimm.ro/hernia-netratata-riscuri-si-motive-pentru-consult-chirurgical",
+      "summary": "",
+      "published": "2026-05-10T06:30:00+00:00",
+      "published_human": "2026-05-10T06:30",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Cum alegi apartamentul potrivit în București: zonele care îți oferă confort și valoare pe termen lung",
+      "link": "https://anuntimm.ro/cum-alegi-apartamentul-potrivit-in-bucuresti-zonele-care-iti-ofera-confort-si-valoare-pe-termen-lung",
+      "summary": "",
+      "published": "2026-05-02T18:18:00+00:00",
+      "published_human": "2026-05-02T18:18",
+      "source": "https://anuntimm.ro/"
+    },
+    {
+      "title": "Cotele Dunării la Calafat în 2026: nivelul apei azi, grafic și variații rapide",
+      "link": "https://anuntimm.ro/cotele-dunarii-la-calafat-in-2026-nivelul-apei-azi-grafic-si-variatii-rapide",
+      "summary": "",
+      "published": "2026-02-13T08:38:11+00:00",
+      "published_human": "2026-02-13T08:38",
+      "source": "https://anuntimm.ro/"
+    }
+  ],
   "social": []
 }

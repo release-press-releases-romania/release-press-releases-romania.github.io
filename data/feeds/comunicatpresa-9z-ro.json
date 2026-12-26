@@ -7,8 +7,105 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T20:13:03.366880+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-26T23:48:37.788827+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "De la 1 ianuarie 2027, peste 70% dintre site-urile din România sunt expuse unor riscuri de securitate",
+      "link": "https://comunicatpresa.9z.ro/de-la-1-ianuarie-2027-peste-70-dintre-site-urile-din-romania-sunt-expuse-unor-riscuri-de-securitate",
+      "summary": "",
+      "published": "2026-12-21T15:01:28+00:00",
+      "published_human": "2026-12-21T15:01",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Obiectivele USR Brașov pentru 2028: Primăria Brașov, Consiliul Județean și mai multe primării",
+      "link": "https://comunicatpresa.9z.ro/obiectivele-usr-brasov-alegeri-locale",
+      "summary": "USR Brasov tinteste Primaria Brasov, presedintia Consiliului Judetean si mai multe primarii. Primii noua candidati au fost anuntati.",
+      "published": "2026-12-19T09:26:00+00:00",
+      "published_human": "2026-12-19T09:26",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "IN MEMORIAM EROII REVOLUȚIEI din 1989: BICICLIM!",
+      "link": "https://comunicatpresa.9z.ro/in-memoriam-eroii-revolutiei-din-1989-biciclim",
+      "summary": "La împlinirea a 37 de ani de la Revoluția Română din Decembrie 1989, comunitatea bicicliștilor din București aduce un nou omagiu celor care și-au sacrificat",
+      "published": "2026-12-15T11:47:56+00:00",
+      "published_human": "2026-12-15T11:47",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Cum transformă IMARC Group cercetarea de piață în decizii strategice de afaceri",
+      "link": "https://comunicatpresa.9z.ro/imarc-group-decizii-strategice",
+      "summary": "Modul în care IMARC Group formulează întrebarea potrivită, construiește baza de dovezi, transformă concluziile în opțiuni clare și oferă sprijin clienților după finalizarea proiectului.",
+      "published": "2026-12-15T09:15:00+00:00",
+      "published_human": "2026-12-15T09:15",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Excursie la cabană în vacanța de iarnă: lista completă",
+      "link": "https://comunicatpresa.9z.ro/excursie-la-cabana-in-vacanta-de-iarna-lista-completa",
+      "summary": "",
+      "published": "2026-12-14T07:49:53+00:00",
+      "published_human": "2026-12-14T07:49",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "SuperZmeie.ro: zmeie și educație în aer liber în România",
+      "link": "https://comunicatpresa.9z.ro/superzmeie-ro-platforma-zmeie-educatie-aer-liber",
+      "summary": "Bacău, 14 decembrie 2026 – Platforma online SuperZmeie.ro , un proiect românesc dedicat zmeielor de agrement, zborului acrobatic și educației practice în aer",
+      "published": "2026-12-14T06:57:11+00:00",
+      "published_human": "2026-12-14T06:57",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Ce fac copiii cu banii primiți de sărbători? O aplicație românească îi învață să-i împartă în patru pușculițe",
+      "link": "https://comunicatpresa.9z.ro/educatie-financiara-copii-aplicatie-romaneasca",
+      "summary": "Leul Isteț, aplicație românească pentru copii de 5–12 ani: banii primiți de sărbători devin o lecție, cu 4 pușculițe și sfaturi pentru părinți.",
+      "published": "2026-12-12T07:15:38+00:00",
+      "published_human": "2026-12-12T07:15",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Cadouri practice pentru bărbați care apreciază calitatea",
+      "link": "https://comunicatpresa.9z.ro/cadouri-practice-pentru-barbati-care-apreciaza-calitatea",
+      "summary": "",
+      "published": "2026-12-11T10:21:42+00:00",
+      "published_human": "2026-12-11T10:21",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Cabină Foto de Închiriat în București: Ce să Știi Înainte",
+      "link": "https://comunicatpresa.9z.ro/cabina-foto-inchiriat-bucuresti",
+      "summary": "Ai un eveniment important în București și vrei să le oferi invitaților ceva mai mult decât o seară frumoasă — cabina foto este solutia!",
+      "published": "2026-12-11T08:58:57+00:00",
+      "published_human": "2026-12-11T08:58",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Vip Net Cosnulting - gazduire web",
+      "link": "https://comunicatpresa.9z.ro/vip-net-consulting-gazduire-web-parteneriate",
+      "summary": "VIP NET CONSULTING isi extinde serviciile de gazduire web si ofera agentiilor de web design parteneriate White Label, Reseller si comisioane recurente.",
+      "published": "2026-12-10T16:33:13+00:00",
+      "published_human": "2026-12-10T16:33",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Cum recunoști un suport complementar responsabil: criteriile propuse de Silviu Brînzoi",
+      "link": "https://comunicatpresa.9z.ro/cum-verifici-terapeut-complementar-silviu-brinzoi",
+      "summary": "Ce criterii propune Silviu Brînzoi pentru a verifica un terapeut complementar: autorizații, colaborare cu oncologul, evaluare după 30 de zile.",
+      "published": "2026-12-09T17:18:57+00:00",
+      "published_human": "2026-12-09T17:18",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
+      "link": "https://comunicatpresa.9z.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
+      "summary": "Asociația Kutumia a încheiat, în data de 24 noiembrie, seria de cursuri gratuite organizate în cadrul proiectului „Formare practică în fotografia comercială de",
+      "published": "2026-12-09T08:38:22+00:00",
+      "published_human": "2026-12-09T08:38",
+      "source": "https://comunicatpresa.9z.ro/"
+    }
+  ],
   "social": []
 }

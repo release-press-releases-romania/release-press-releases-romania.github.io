@@ -7,8 +7,105 @@
     "rss": "https://resurse-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T20:13:03.366880+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-26T23:48:37.788827+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Bogdana Grapă candidează la Primăria Cristian: „Cristianul poate mai mult, mai repede și mai bine”",
+      "link": "https://resurse-afaceri.ro/bogdana-grapa-candidat-primaria-cristian",
+      "summary": "Bogdana Grapa, cadru didactic si fost inspector scolar general adjunct, candideaza din partea USR la Primaria Cristian.",
+      "published": "2026-12-19T20:48:00+00:00",
+      "published_human": "2026-12-19T20:48",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Model de contract de închiriere a unui apartament între persoane fizice",
+      "link": "https://resurse-afaceri.ro/model-de-contract-de-inchiriere-a-unui-apartament-intre-persoane",
+      "summary": "",
+      "published": "2026-12-18T05:40:00+00:00",
+      "published_human": "2026-12-18T05:40",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Platforma fintriks.com – o combinație între instrumente profesionale și o interfață ușor de utilizat",
+      "link": "https://resurse-afaceri.ro/platforma-fintriks-tranzactionare-online",
+      "summary": "Afla cum functioneaza platforma fintriks.com, cu acces la peste 250 de instrumente CFD, interfata intuitiva si securitate avansata pentru tranzactii.",
+      "published": "2026-12-10T18:35:32+00:00",
+      "published_human": "2026-12-10T18:35",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Garanția lucrării: ce păstrezi după o reparație",
+      "link": "https://resurse-afaceri.ro/garantia-lucrarii-reparatie",
+      "summary": "Garanția lucrării după o reparație la domiciliu: ce verifici în ofertă, procesul de predare, documente și condițiile de remediere a problemelor.",
+      "published": "2026-11-19T18:38:06+00:00",
+      "published_human": "2026-11-19T18:38",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Operație varice în București: când este recomandată și ce trebuie să știi",
+      "link": "https://resurse-afaceri.ro/operatie-varice-in-bucuresti-cand-este-recomandata-si-ce-trebuie-sa-stii",
+      "summary": "Articol informativ pentru pacienți din București: Operație varice în București: când este recomandată și ce trebuie să știi.",
+      "published": "2026-06-23T08:05:55+00:00",
+      "published_human": "2026-06-23T08:05",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Cum folosești o tabletă pentru multitasking real?",
+      "link": "https://resurse-afaceri.ro/cum-folosesti-o-tableta-pentru-multitasking-real",
+      "summary": "",
+      "published": "2026-05-28T07:45:00+00:00",
+      "published_human": "2026-05-28T07:45",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Matricea Succesului – imobiliare, credite și asigurări",
+      "link": "https://resurse-afaceri.ro/matricea-succesului-imobiliare-credite-si-asigurari",
+      "summary": "",
+      "published": "2026-05-03T06:28:30+00:00",
+      "published_human": "2026-05-03T06:28",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Ce avantaje oferă electrocasnicele inteligente",
+      "link": "https://resurse-afaceri.ro/ce-avantaje-ofera-electrocasnicele-inteligente",
+      "summary": "",
+      "published": "2026-03-23T15:02:00+00:00",
+      "published_human": "2026-03-23T15:02",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Cum îmbunătățesc televizoarele moderne experiența de gaming",
+      "link": "https://resurse-afaceri.ro/cum-imbunatatesc-televizoarele-moderne-experienta-de-gaming",
+      "summary": "",
+      "published": "2026-03-19T07:04:00+00:00",
+      "published_human": "2026-03-19T07:04",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Cele mai folosite hashtaguri din Mastodon România",
+      "link": "https://resurse-afaceri.ro/cele-mai-folosite-hashtaguri-din-mastodon-romania",
+      "summary": "",
+      "published": "2025-12-17T16:58:54+00:00",
+      "published_human": "2025-12-17T16:58",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "2025: checklist rapid pentru un comunicat de presă complet și clar",
+      "link": "https://resurse-afaceri.ro/2025-checklist-rapid-pentru-un-comunicat-de-presa-complet-si-clar",
+      "summary": "",
+      "published": "2025-12-01T12:07:49+00:00",
+      "published_human": "2025-12-01T12:07",
+      "source": "https://resurse-afaceri.ro/"
+    },
+    {
+      "title": "Joc responsabil la păcănele: cum îți setezi limite și le respecți",
+      "link": "https://resurse-afaceri.ro/joc-responsabil-la-pacanele-cum-iti-setezi-limite-si-le-respecti",
+      "summary": "",
+      "published": "2025-11-15T10:03:28+00:00",
+      "published_human": "2025-11-15T10:03",
+      "source": "https://resurse-afaceri.ro/"
+    }
+  ],
   "social": []
 }

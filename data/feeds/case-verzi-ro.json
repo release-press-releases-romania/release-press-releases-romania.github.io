@@ -7,8 +7,105 @@
     "rss": "https://case-verzi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T20:13:03.366880+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-26T23:48:37.788827+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Cine sunt candidații USR pentru primăriile din județul Brașov",
+      "link": "https://case-verzi.ro/candidatii-usr-primarii-judetul-brasov",
+      "summary": "Candidatii USR pentru primariile din judetul Brasov: Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea.",
+      "published": "2026-12-20T17:40:00+00:00",
+      "published_human": "2026-12-20T17:40",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Ce spațiu, ce racorduri și ce curent cere montajul unei centrale pe peleți",
+      "link": "https://case-verzi.ro/spatiu-racord-curent-centrale-peleti",
+      "summary": "Afla ce racord si cat spatiu ai nevoie pentru montajul corect al unui cazan pe peleti. Msoara cotele si verifica alimentarea electrica inainte de comanda.",
+      "published": "2026-12-18T08:33:41+00:00",
+      "published_human": "2026-12-18T08:33",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Inteligența artificială pe telefon: la ce te ajută și cum o folosești",
+      "link": "https://case-verzi.ro/inteligenta-artificiala-pe-telefon-la-ce-te-ajuta-si-cum-o-folosesti",
+      "summary": "",
+      "published": "2026-12-14T07:39:48+00:00",
+      "published_human": "2026-12-14T07:39",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Casă pasivă cu buget mic: misiunea Semper Supra",
+      "link": "https://case-verzi.ro/casa-pasiva-buget-mic-semper-supra",
+      "summary": "Semper Supra te ajută să construiești o casă confortabilă, sănătoasă și eficientă energetic cu buget mic. 8 calculatoare gratuite: casă pasivă și nZEB.",
+      "published": "2026-12-09T10:16:00+00:00",
+      "published_human": "2026-12-09T10:16",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Cadouri de Crăciun la reducere de Black Friday: idei pentru toată familia de pe Infinity",
+      "link": "https://case-verzi.ro/cadouri-craciun-black-friday-infinity",
+      "summary": "Alege cadouri de Craciun pentru toata familia la Black Friday pe Infinity. Reduceri de pana la 70% intre 13 si 30 noiembrie 2026.",
+      "published": "2026-11-10T10:57:57+00:00",
+      "published_human": "2026-11-10T10:57",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Ce înseamnă o baie premium și cum o amenajezi: exemple și soluții de la DoarBai.ro",
+      "link": "https://case-verzi.ro/amenajare-baie-premium-pas-cu-pas",
+      "summary": "Afla cum se defineste o baie premium prin materiale durabile si design coerent. Descopera pasii de amenajare si exemple concrete de la DoarBai.ro.",
+      "published": "2026-11-08T18:38:50+00:00",
+      "published_human": "2026-11-08T18:38",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "6 lucruri pe care să le pregătești din luna octombrie dacă vinzi produse handmade de Crăciun",
+      "link": "https://case-verzi.ro/pregatire-handmade-de-craciun",
+      "summary": "Afla cum sa pregatesti produsele handmade de craciun din octombrie: alege colectia, calculeaza materialele si organizeaza ambalajul pentru un sezon fluid.",
+      "published": "2026-11-02T09:02:23+00:00",
+      "published_human": "2026-11-02T09:02",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Panouri fotovoltaice Canadian Solar: tot ce trebuie să știi înainte de a lua o decizie",
+      "link": "https://case-verzi.ro/panouri-fotovoltaice-canadian-solar-tot-ce-trebuie-sa-stii-inainte-de-a-lua-o-decizie",
+      "summary": "",
+      "published": "2026-10-23T09:02:07+00:00",
+      "published_human": "2026-10-23T09:02",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Cum combini lenjeria de pat cu restul decorului din dormitor?",
+      "link": "https://case-verzi.ro/cum-combini-lenjeria-de-pat-cu-restul-decorului-din-dormitor",
+      "summary": "",
+      "published": "2026-10-17T14:03:05+00:00",
+      "published_human": "2026-10-17T14:03",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Certificatul energetic la vânzarea unei locuințe: ce arată clasa și cum o citești",
+      "link": "https://case-verzi.ro/certificatul-energetic-la-vanzarea-unei-locuinte-ce-arata-clasa-si-cum-o-citesti",
+      "summary": "",
+      "published": "2026-10-05T08:59:59+00:00",
+      "published_human": "2026-10-05T08:59",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "De ce centrele comerciale sunt vulnerabile la acest tip de risc",
+      "link": "https://case-verzi.ro/de-ce-centrele-comerciale-sunt-vulnerabile-la-acest-tip-de-risc",
+      "summary": "",
+      "published": "2026-09-28T15:55:00+00:00",
+      "published_human": "2026-09-28T15:55",
+      "source": "https://case-verzi.ro/"
+    },
+    {
+      "title": "Casă eficientă energetic: ce verifici înainte de cumpărare",
+      "link": "https://case-verzi.ro/casa-eficienta-energetic-verificari-cumparare",
+      "summary": "Casă eficientă energetic: ce verifici la izolație, încălzire, tâmplărie, consumuri și certificat energetic înainte să cumperi o locuință.",
+      "published": "2026-09-14T22:35:04+00:00",
+      "published_human": "2026-09-14T22:35",
+      "source": "https://case-verzi.ro/"
+    }
+  ],
   "social": []
 }

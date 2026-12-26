@@ -7,8 +7,105 @@
     "rss": "https://revista-antreprenorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T20:13:03.366880+00:00",
-  "status": "empty",
-  "items": [],
+  "updated_at": "2026-12-26T23:48:37.788827+00:00",
+  "status": "ok",
+  "items": [
+    {
+      "title": "Petrecerile de firmă de final de an: 7 lucruri pe care restaurantele și firmele de catering le pregătesc din timp",
+      "link": "https://revista-antreprenorului.ro/petreceri-de-firma-final-de-an",
+      "summary": "Afla cum se pregatesc petreceri de firma de final de an: meniuri fixe, comenzi din timp si logistica pentru o seara reusita.",
+      "published": "2026-12-22T08:53:43+00:00",
+      "published_human": "2026-12-22T08:53",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Cum obții rezidența în Bulgaria dacă ești cetățean român în 2027?",
+      "link": "https://revista-antreprenorului.ro/rezidenta-in-bulgaria-romani-2027",
+      "summary": "Afla pasii pentru rezidenta in bulgaria: documente, termene si verificari fiscale. Ghid practic pentru romani care se muta in 2027.",
+      "published": "2026-12-21T22:33:17+00:00",
+      "published_human": "2026-12-21T22:33",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Filofteia Matei candidează la Primăria Hărman din partea USR",
+      "link": "https://revista-antreprenorului.ro/filofteia-matei-candidat-primaria-harman",
+      "summary": "Filofteia Matei, consilier local din 2020, candideaza din partea USR la Primaria Harman la alegerile locale din 2028.",
+      "published": "2026-12-21T19:48:00+00:00",
+      "published_human": "2026-12-21T19:48",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Afacere de iarnă: cât costă să deschizi un loc de joacă de interior în 2027",
+      "link": "https://revista-antreprenorului.ro/cost-loc-de-joaca-interior",
+      "summary": "Locurile de joacă de interior rămân un business cu cerere constantă în sezonul rece, însă bugetul de pornire depinde în mare parte de tipul și calitatea echipamentelor alese pentru spațiu.",
+      "published": "2026-12-14T14:48:00+00:00",
+      "published_human": "2026-12-14T14:48",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Ce documente emite corect un PFA cu venituri din mai multe surse",
+      "link": "https://revista-antreprenorului.ro/documente-pfa-venituri",
+      "summary": "Afla cum emiti corect facturi si bonuri pentru veniturile din mai multe surse. Evita erorile de documentare si dublarea incasarilor in PFA.",
+      "published": "2026-11-20T10:57:26+00:00",
+      "published_human": "2026-11-20T10:57",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Firmele își planifică publicitatea din ChatGPT, prin Comunicate.eu",
+      "link": "https://revista-antreprenorului.ro/publicitate-presa-online-chatgpt-server-mcp",
+      "summary": "O firma isi poate planifica advertorialele si comunicatele din ChatGPT sau Claude, cu preturi din catalog, prin serverul MCP Comunicate.eu.",
+      "published": "2026-11-06T07:00:00+00:00",
+      "published_human": "2026-11-06T07:00",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Solar Watts: 17 ani de lumina romaneasca, construita cu rabdare, calitate si curaj",
+      "link": "https://revista-antreprenorului.ro/solar-watts",
+      "summary": "solar watts",
+      "published": "2026-11-04T17:59:29+00:00",
+      "published_human": "2026-11-04T17:59",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "CAIR propune Guvernului un Pact pentru Producția din România: „Producem, procesăm, reinvestim în România”",
+      "link": "https://revista-antreprenorului.ro/cair-propune-guvernului-un-pact-pentru-productia-din-romania-producem-procesam-reinvestim-in-romania",
+      "summary": "",
+      "published": "2026-10-27T08:04:57+00:00",
+      "published_human": "2026-10-27T08:04",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "“Radioul se face cu oameni, nu cu frecvente”",
+      "link": "https://revista-antreprenorului.ro/radioul-se-face-cu-oameni-nu-cu-frecvente",
+      "summary": "",
+      "published": "2026-10-16T06:40:44+00:00",
+      "published_human": "2026-10-16T06:40",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Anul acesta, re7consulting împlinește 11 ani.",
+      "link": "https://revista-antreprenorului.ro/re7consulting-11-ani-marketing",
+      "summary": "Re7consulting sarbatoreste 11 ani de activitate. Afla cum combinam tehnologia cu relatia umana pentru a construi strategii de marketing eficiente.",
+      "published": "2026-10-14T08:37:32+00:00",
+      "published_human": "2026-10-14T08:37",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Administrarea unei cladiri nu inseamna doar intretinere. Inseamna sa construiesti incredere, zi de zi",
+      "link": "https://revista-antreprenorului.ro/administrarea-unei-cladiri-nu-inseamna-doar-intretinere-inseamna-sa-construiesti-incredere-zi-de-zi",
+      "summary": "",
+      "published": "2026-10-06T05:53:27+00:00",
+      "published_human": "2026-10-06T05:53",
+      "source": "https://revista-antreprenorului.ro/"
+    },
+    {
+      "title": "Agenție de marketing: advertorialele clienților, sub numele tău",
+      "link": "https://revista-antreprenorului.ro/agentie-de-marketing-advertoriale",
+      "summary": "Cum lucreaza o agentie de marketing cu advertoriale white-label: articole preluate din email, raport PDF pe 1 ale lunii si preturi publice, fara TVA.",
+      "published": "2026-10-05T21:59:01+00:00",
+      "published_human": "2026-10-05T21:59",
+      "source": "https://revista-antreprenorului.ro/"
+    }
+  ],
   "social": []
 }
