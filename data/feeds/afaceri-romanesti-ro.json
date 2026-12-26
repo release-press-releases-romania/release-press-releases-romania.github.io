@@ -7,9 +7,17 @@
     "rss": "https://afaceri-romanesti.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T08:49:43.704741+00:00",
+  "updated_at": "2026-12-26T15:46:52.580608+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Servicii funerare în Oradea: pași de urmat după un deces",
+      "link": "https://afaceri-romanesti.ro/servicii-funerare-in-oradea",
+      "summary": "Servicii funerare în Oradea: ce este de făcut după un deces acasă, la spital sau în străinătate și cum obțineți Ajutorul de înmormântare.",
+      "published": "2026-12-26T12:33:39+00:00",
+      "published_human": "2026-12-26T12:33",
+      "source": "https://afaceri-romanesti.ro/"
+    },
     {
       "title": "Viceprimarul Cristian Radu candidează la Primăria Bunești",
       "link": "https://afaceri-romanesti.ro/cristian-radu-candidat-primaria-bunesti",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-06-17T09:04:56+00:00",
       "published_human": "2026-06-17T09:04",
-      "source": "https://afaceri-romanesti.ro/"
-    },
-    {
-      "title": "Fenomenul „Cash is King”: Cine sunt cumpărătorii care achiziționează apartamente în București fără credit bancar?",
-      "link": "https://afaceri-romanesti.ro/fenomenul-cash-is-king-cine-sunt-cumparatorii-care-achizitioneaza-apartamente-in-bucuresti-fara-credit-bancar",
-      "summary": "",
-      "published": "2026-06-12T11:13:00+00:00",
-      "published_human": "2026-06-12T11:13",
       "source": "https://afaceri-romanesti.ro/"
     }
   ],

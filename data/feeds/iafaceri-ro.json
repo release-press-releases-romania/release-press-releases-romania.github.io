@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-26T08:49:43.704741+00:00",
+  "updated_at": "2026-12-26T15:46:52.580608+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum alegi un contabil pentru firmă: ce întrebi și ce verifici",
+      "link": "https://iafaceri.ro/cum-alegi-un-contabil-pentru-firma",
+      "summary": "Ce întrebi un contabil înainte să-i încredințezi firma, ce trebuie să scrie în contract și cum lucrați lunar, ca să nu pierzi termene.",
+      "published": "2026-12-26T08:35:00+00:00",
+      "published_human": "2026-12-26T08:35",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Analiza SWOT pentru o afacere mică: cum o faci concret",
       "link": "https://iafaceri.ro/analiza-swot-pentru-o-afacere-mica",
@@ -96,14 +104,6 @@
       "summary": "Cand strategia de resurse umane nu se potriveste cu cea de afaceri, costurile ascunse pot afecta performanta organizatiei.",
       "published": "2026-12-12T17:36:12+00:00",
       "published_human": "2026-12-12T17:36",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Anunț de Parteneriat Strategic Zepen Archery",
-      "link": "https://iafaceri.ro/parteneriat-strategic-zepen-archery",
-      "summary": "Zepen Archery cauta un partener strategic pentru a extinde activitatea in tirul cu arc. Afla cum poti contribui la dezvoltarea companiei.",
-      "published": "2026-12-11T13:08:11+00:00",
-      "published_human": "2026-12-11T13:08",
       "source": "https://iAfaceri.ro/"
     }
   ],
