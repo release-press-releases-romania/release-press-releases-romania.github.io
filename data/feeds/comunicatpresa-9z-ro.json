@@ -7,7 +7,7 @@
     "rss": "https://comunicatpresa.9z.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-27T06:05:30.398772+00:00",
+  "updated_at": "2026-12-27T13:41:56.215431+00:00",
   "status": "ok",
   "items": [
     {
@@ -32,14 +32,6 @@
       "summary": "La împlinirea a 37 de ani de la Revoluția Română din Decembrie 1989, comunitatea bicicliștilor din București aduce un nou omagiu celor care și-au sacrificat",
       "published": "2026-12-15T11:47:56+00:00",
       "published_human": "2026-12-15T11:47",
-      "source": "https://comunicatpresa.9z.ro/"
-    },
-    {
-      "title": "Cum transformă IMARC Group cercetarea de piață în decizii strategice de afaceri",
-      "link": "https://comunicatpresa.9z.ro/imarc-group-decizii-strategice",
-      "summary": "Modul în care IMARC Group formulează întrebarea potrivită, construiește baza de dovezi, transformă concluziile în opțiuni clare și oferă sprijin clienților după finalizarea proiectului.",
-      "published": "2026-12-15T09:15:00+00:00",
-      "published_human": "2026-12-15T09:15",
       "source": "https://comunicatpresa.9z.ro/"
     },
     {
@@ -104,6 +96,14 @@
       "summary": "Asociația Kutumia a încheiat, în data de 24 noiembrie, seria de cursuri gratuite organizate în cadrul proiectului „Formare practică în fotografia comercială de",
       "published": "2026-12-09T08:38:22+00:00",
       "published_human": "2026-12-09T08:38",
+      "source": "https://comunicatpresa.9z.ro/"
+    },
+    {
+      "title": "Bingo Muzical - Te distrezi și faci bine",
+      "link": "https://comunicatpresa.9z.ro/muzica-distractie-implicare-in-educatie",
+      "summary": "O alternativă relaxată de ieșire cu prietenii sau colegii. O experiență distractivă cu impact în comunitate",
+      "published": "2026-12-03T06:38:24+00:00",
+      "published_human": "2026-12-03T06:38",
       "source": "https://comunicatpresa.9z.ro/"
     }
   ],

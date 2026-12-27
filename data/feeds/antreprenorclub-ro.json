@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-27T06:05:30.398772+00:00",
+  "updated_at": "2026-12-27T13:41:56.215431+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum înregistrezi o marcă la OSIM: pași, taxe și termene",
+      "link": "https://antreprenorclub.ro/cum-inregistrezi-o-marca-la-osim-pasi-taxe-si-termene",
+      "summary": "",
+      "published": "2026-12-27T08:16:00+00:00",
+      "published_human": "2026-12-27T08:16",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "AstroZone, site-ul de astrologie care spune ce scrie AI-ul",
       "link": "https://antreprenorclub.ro/astrozone-site-ul-astrologie",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-10-27T10:06:40+00:00",
       "published_human": "2026-10-27T10:06",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Încrederea începe înainte de intervenție",
-      "link": "https://antreprenorclub.ro/increderea-incepe-inainte-de-interventie",
-      "summary": "",
-      "published": "2026-10-26T09:37:33+00:00",
-      "published_human": "2026-10-26T09:37",
       "source": "https://antreprenorclub.ro/"
     }
   ],

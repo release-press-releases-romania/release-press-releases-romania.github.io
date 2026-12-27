@@ -7,9 +7,17 @@
     "rss": "https://iPresa.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-27T06:05:30.398772+00:00",
+  "updated_at": "2026-12-27T13:41:56.215431+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Promovare service auto: cum îți umpli atelierul",
+      "link": "https://ipresa.ro/promovare-service-auto/",
+      "summary": "Descopera cum un service auto isi umple programarile prin continut editorial constant si profil corect in Google. Increderea se castiga inainte de primul apel. Articolul Promovare service auto: cum îți umpli atelierul apare prima dată în iPresa .",
+      "published": "2026-12-27T09:58:43+00:00",
+      "published_human": "2026-12-27T09:58",
+      "source": "https://iPresa.ro/"
+    },
     {
       "title": "Poți avea rezidență în Bulgaria și domiciliul în România în același timp?",
       "link": "https://ipresa.ro/rezidenta-bulgaria-domiciliu-romania/",
@@ -80,14 +88,6 @@
       "summary": "Agenția digitală YVE MEDIA publică pe yve-media.ro o secțiune de ghiduri practice, gratuite, care răspund întrebărilor frecvente ale firmelor înainte de un proiect digital: costuri, durate, platforme și criterii de alegere. Articolul YVE MEDIA pune la dispoziția antreprenorilor din România o colecție de ghiduri gratuite despre site-uri, magazine online, SEO și automatizări AI apare prima dată în iPresa .",
       "published": "2026-11-24T19:38:50+00:00",
       "published_human": "2026-11-24T19:38",
-      "source": "https://iPresa.ro/"
-    },
-    {
-      "title": "Creare magazin online PrestaShop și verificările care fac diferența la predare",
-      "link": "https://ipresa.ro/verificari-magazin-online-prestashop/",
-      "summary": "Descopera cum sa testezi catalogul, procesul de comanda si platile intr-un magazin online. Inva sa verifici functiile esentiale inainte de predare. Articolul Creare magazin online PrestaShop și verificările care fac diferența la predare apare prima dată în iPresa .",
-      "published": "2026-11-24T08:28:50+00:00",
-      "published_human": "2026-11-24T08:28",
       "source": "https://iPresa.ro/"
     }
   ],
