@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@cluj",
     "rss": "https://social.5th.ro/@cluj.rss"
   },
-  "updated_at": "2026-12-27T18:58:23.644758+00:00",
+  "updated_at": "2026-12-27T22:59:34.632747+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Instalații electrice și sanitare în Cluj | Grija Casei",
+      "link": "https://cluj-azi.ro/instalatii-electrice-si-sanitare-cluj-grija-casei",
+      "summary": "Grija Casei oferă instalații electrice și sanitare în Cluj-Napoca, servicii de încălzire, reparații la domiciliu și mentenanță pentru locuințe.",
+      "published": "2026-12-27T22:09:56+00:00",
+      "published_human": "2026-12-27T22:09",
+      "source": "https://cluj-azi.ro/"
+    },
     {
       "title": "De ce contează unde se vopsește mașina după o reparație de caroserie",
       "link": "https://cluj-azi.ro/vopsire-caroserie-reparatie",
@@ -99,14 +107,6 @@
       "summary": "Compara mocasini si pantofi cu siret pentru a gasi varianta potrivita programului tau. Vezi cum ii asortezi cu denim, stofa sau tricotaje.",
       "published": "2026-09-25T15:36:50+00:00",
       "published_human": "2026-09-25T15:36",
-      "source": "https://cluj-azi.ro/"
-    },
-    {
-      "title": "Ce verifici când cumperi un produs second-hand în Cluj-Napoca: ghid local CSV.RO",
-      "link": "https://cluj-azi.ro/ce-verifici-produs-second-hand-cluj-napoca",
-      "summary": "Verifică zona, starea, modelul, testarea, prețul și predarea înainte să cumperi un produs second-hand în Cluj-Napoca.",
-      "published": "2026-08-17T07:01:05+00:00",
-      "published_human": "2026-08-17T07:01",
       "source": "https://cluj-azi.ro/"
     }
   ],

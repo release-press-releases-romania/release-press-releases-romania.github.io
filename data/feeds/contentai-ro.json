@@ -7,9 +7,17 @@
     "rss": "https://contentai.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-27T18:58:23.644758+00:00",
+  "updated_at": "2026-12-27T22:59:34.632747+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce se întâmplă dacă mecanicul descoperă alte pagube după ce a demontat mașina?",
+      "link": "https://contentai.ro/daca-mecanicul-descopera-alte-pagube",
+      "summary": "Afla pasii de urmat daca mecanicul gaseste avarii noi dupa demontare. Inveleste cum sa ceri constatarea suplimentara si sa protejezi dosarul de daun.",
+      "published": "2026-12-27T20:21:23+00:00",
+      "published_human": "2026-12-27T20:21",
+      "source": "https://contentai.ro/"
+    },
     {
       "title": "De la strângerea de semnături la candidați pentru 2028: un deceniu de USR în județul Brașov",
       "link": "https://contentai.ro/un-deceniu-de-usr-in-judetul-brasov",
@@ -94,14 +102,6 @@
       "title": "Ce limbă se vorbește în China",
       "link": "https://contentai.ro/ce-limba-se-vorbeste-in-china",
       "summary": "În China, limba oficială este chineza mandarină. Se mai vorbesc cantoneza, tibetana, uigura și mongola. Vezi unde se vorbește fiecare limbă.",
-      "published": "2026-11-26T12:23:42+00:00",
-      "published_human": "2026-11-26T12:23",
-      "source": "https://contentai.ro/"
-    },
-    {
-      "title": "Ce limbă se vorbește în Monaco",
-      "link": "https://contentai.ro/ce-limba-se-vorbeste-in-monaco",
-      "summary": "În Monaco, limba oficială este franceza. Se mai vorbesc monegasca, italiana și engleza. Vezi unde se vorbește fiecare limbă.",
       "published": "2026-11-26T12:23:42+00:00",
       "published_human": "2026-11-26T12:23",
       "source": "https://contentai.ro/"
