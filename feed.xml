@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:44:11 +0000</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 21:44:11 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:59:43 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 03:59:43 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -41,6 +41,19 @@
       <source url="https://release-press-releases-romania.github.io/publisher/e-faq-ro/">E Faq</source>
       <content:encoded><![CDATA[From E Faq: Un soft pentru clinică medicală se alege pornind de la drumul pacientului, nu de la lista de funcții. Programul potrivit leagă programarea, fișa medicală, facturarea și rapoartele, limitează accesul la date în funcție de rol și îți permite să îți iei datele cu tine dacă schimbi furnizorul. Oferta este mare, iar prezentările comerciale seamănă între ele. Diferențele apar abia după câteva săptămâ...]]></content:encoded>
       <comments>https://e-faq.ro/cum-alegi-soft-clinica-medicala/#comments</comments>
+    </item>
+    <item>
+      <title>Ce textile de pat îți trebuie într-un apartament de închiriat</title>
+      <link>https://iafaceri.ro/lenjerie-de-pat-apartament-de-inchiriat</link>
+      <description><![CDATA[From iAfaceri: Câte seturi de lenjerie cumperi pentru un apartament de închiriat, ce material alegi și cum treci textilele în inventarul semnat cu chiriașul. Ghid practic.]]></description>
+      <pubDate>Sun, 27 Dec 2026 20:53:15 +0000</pubDate>
+      <author>iAfaceri (https://release-press-releases-romania.github.io/publisher/iafaceri-ro/)</author>
+      <dc:creator>iAfaceri</dc:creator>
+      <dc:date>2026-12-27T20:53:15+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
+      <guid isPermaLink="true">https://iafaceri.ro/lenjerie-de-pat-apartament-de-inchiriat</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/iafaceri-ro/">iAfaceri</source>
+      <comments>https://iafaceri.ro/lenjerie-de-pat-apartament-de-inchiriat#comments</comments>
     </item>
     <item>
       <title>Ce se întâmplă dacă mecanicul descoperă alte pagube după ce a demontat mașina?</title>
@@ -653,19 +666,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/panourifotovoltaice360-ro/">Panourifotovoltaice360</source>
       <content:encoded><![CDATA[From Panourifotovoltaice360: Irineu Darău, președintele organizației județene USR Brașov, și-a anunțat candidatura pentru funcția de președinte al Consiliului Județean Brașov la alegerile locale din 2028. Anunțul a fost făcut vineri seară, la evenimentul prin care USR Brașov a marcat zece ani de la înființare. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment...]]></content:encoded>
       <comments>https://panourifotovoltaice360.ro/irineu-darau-candideaza-cj-brasov/#comments</comments>
-    </item>
-    <item>
-      <title>Plata facturilor în mediul rural: provocări și soluții pentru comercianți</title>
-      <link>https://iafaceri.ro/plata-facturilor-rural-comercianti</link>
-      <description><![CDATA[From iAfaceri: Afla cum poti oferi plata facturilor in magazinul rural, ce servicii activezi prin terminal si cum organizezi fluxul la casa pentru a reduce erorile.]]></description>
-      <pubDate>Tue, 22 Dec 2026 04:50:09 +0000</pubDate>
-      <author>iAfaceri (https://release-press-releases-romania.github.io/publisher/iafaceri-ro/)</author>
-      <dc:creator>iAfaceri</dc:creator>
-      <dc:date>2026-12-22T04:50:09+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
-      <guid isPermaLink="true">https://iafaceri.ro/plata-facturilor-rural-comercianti</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/iafaceri-ro/">iAfaceri</source>
-      <comments>https://iafaceri.ro/plata-facturilor-rural-comercianti#comments</comments>
     </item>
     <item>
       <title>Cum obții rezidența în Bulgaria dacă ești pensionar în România?</title>
