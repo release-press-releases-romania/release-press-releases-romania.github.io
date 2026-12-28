@@ -7,9 +7,17 @@
     "rss": "https://iAfaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-27T22:59:34.632747+00:00",
+  "updated_at": "2026-12-28T02:58:37.520601+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ce textile de pat îți trebuie într-un apartament de închiriat",
+      "link": "https://iafaceri.ro/lenjerie-de-pat-apartament-de-inchiriat",
+      "summary": "Câte seturi de lenjerie cumperi pentru un apartament de închiriat, ce material alegi și cum treci textilele în inventarul semnat cu chiriașul. Ghid practic.",
+      "published": "2026-12-27T20:53:15+00:00",
+      "published_human": "2026-12-27T20:53",
+      "source": "https://iAfaceri.ro/"
+    },
     {
       "title": "Cum alegi un contabil pentru firmă: ce întrebi și ce verifici",
       "link": "https://iafaceri.ro/cum-alegi-un-contabil-pentru-firma",
@@ -96,14 +104,6 @@
       "summary": "Diana Alexandra Brînză, fondatoarea ADN Media din Botoșani, dezvoltă o agenție de marketing digital cu proiecte naționale și peste 30M de vizualizări. Copiază",
       "published": "2026-12-12T18:55:41+00:00",
       "published_human": "2026-12-12T18:55",
-      "source": "https://iAfaceri.ro/"
-    },
-    {
-      "title": "Strategia de HR și de business cel mai des în dezacord",
-      "link": "https://iafaceri.ro/strategia-resurse-umane-strategia-afaceri-dezacord",
-      "summary": "Cand strategia de resurse umane nu se potriveste cu cea de afaceri, costurile ascunse pot afecta performanta organizatiei.",
-      "published": "2026-12-12T17:36:12+00:00",
-      "published_human": "2026-12-12T17:36",
       "source": "https://iAfaceri.ro/"
     }
   ],
