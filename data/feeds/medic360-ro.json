@@ -7,9 +7,17 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T11:57:07.216032+00:00",
+  "updated_at": "2026-12-28T22:46:23.873411+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "PUNTO DENTAL CLINIC – Implantologie avansată Straumann",
+      "link": "https://medic360.ro/punto-dental-clinic-implantologie-bucuresti",
+      "summary": "PUNTO DENTAL CLINIC București: implant dentar, implantologie ghidată, Straumann și stomatologie digitală în Piața Dorobanți, Sector 1.",
+      "published": "2026-12-27T14:58:15+00:00",
+      "published_human": "2026-12-27T14:58",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "USR Brașov începe pregătirile pentru alegerile locale: Coliban la municipiu, Darău la județ",
       "link": "https://medic360.ro/usr-brasov-pregatiri-alegeri-locale",
@@ -96,14 +104,6 @@
       "summary": "Afla cum functioneaza modul automat al CPAP ResMed AirSense 10 AutoSet, ce date inregistreaza si ce contine pachetul cu umidificator.",
       "published": "2026-11-18T14:42:26+00:00",
       "published_human": "2026-11-18T14:42",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Diareea în timpul tratamentului oncologic: ce poți face acasă și când suni medicul",
-      "link": "https://medic360.ro/diaree-timpul-tratamentului",
-      "summary": "Afla ce masi, cum te hidratezi si cand suni medicul pentru a gestiona diareea in timpul tratamentului oncologic. Ghid practic pentru pacienti.",
-      "published": "2026-10-27T09:11:38+00:00",
-      "published_human": "2026-10-27T09:11",
       "source": "https://medic360.ro/"
     }
   ],

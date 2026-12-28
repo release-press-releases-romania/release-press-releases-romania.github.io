@@ -7,9 +7,17 @@
     "rss": "https://revista-antreprenorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T11:57:07.216032+00:00",
+  "updated_at": "2026-12-28T22:46:23.873411+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Leadwise: Clientul te caută online. Ce găsește?",
+      "link": "https://revista-antreprenorului.ro/agentie-de-marketing-digital-baia-mare-leadwise",
+      "summary": "Ce găsește un client când îți caută firma online? Află în 5 pași, cu ghidul Leadwise, agenție de marketing digital din Baia Mare.",
+      "published": "2026-12-28T11:33:44+00:00",
+      "published_human": "2026-12-28T11:33",
+      "source": "https://revista-antreprenorului.ro/"
+    },
     {
       "title": "Livrare și retur pe Shopify. Studiu VEGA Network",
       "link": "https://revista-antreprenorului.ro/livrare-si-retur-shopify-studiu-vega-network",
@@ -96,14 +104,6 @@
       "summary": "Re7consulting sarbatoreste 11 ani de activitate. Afla cum combinam tehnologia cu relatia umana pentru a construi strategii de marketing eficiente.",
       "published": "2026-10-14T08:37:32+00:00",
       "published_human": "2026-10-14T08:37",
-      "source": "https://revista-antreprenorului.ro/"
-    },
-    {
-      "title": "Administrarea unei cladiri nu inseamna doar intretinere. Inseamna sa construiesti incredere, zi de zi",
-      "link": "https://revista-antreprenorului.ro/administrarea-unei-cladiri-nu-inseamna-doar-intretinere-inseamna-sa-construiesti-incredere-zi-de-zi",
-      "summary": "",
-      "published": "2026-10-06T05:53:27+00:00",
-      "published_human": "2026-10-06T05:53",
       "source": "https://revista-antreprenorului.ro/"
     }
   ],

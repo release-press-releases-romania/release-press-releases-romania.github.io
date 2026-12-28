@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@clasici",
     "rss": "https://social.5th.ro/@clasici.rss"
   },
-  "updated_at": "2026-12-28T11:57:07.216032+00:00",
+  "updated_at": "2026-12-28T22:46:23.873411+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Portret de Călătorie – povești și ghiduri de călătorie",
+      "link": "https://clasici.ro/portret-de-calatorie-blog-de-turism",
+      "summary": "Descoperă Portret de Călătorie, un blog personal cu destinații din România și Europa, experiențe autentice, povești și ghiduri practice de călătorie.",
+      "published": "2026-12-28T11:35:46+00:00",
+      "published_human": "2026-12-28T11:35",
+      "source": "https://clasici.ro/"
+    },
     {
       "title": "„Schimbarea nu vine într-o zi”: USR Brașov și-a marcat cei zece ani de la înființare",
       "link": "https://clasici.ro/usr-brasov-zece-ani-schimbarea",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-07-31T08:32:01+00:00",
       "published_human": "2026-07-31T08:32",
-      "source": "https://clasici.ro/"
-    },
-    {
-      "title": "Ce deserturi tradiționale merită încercate în Roma",
-      "link": "https://clasici.ro/ce-deserturi-traditionale-merita-incercate-in-roma",
-      "summary": "",
-      "published": "2026-06-12T10:45:00+00:00",
-      "published_human": "2026-06-12T10:45",
       "source": "https://clasici.ro/"
     }
   ],
