@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@efaq",
     "rss": "https://social.5th.ro/@efaq.rss"
   },
-  "updated_at": "2026-12-28T02:58:37.520601+00:00",
+  "updated_at": "2026-12-28T11:57:07.216032+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Scorul FICO și cum ajută sau încurcă când dorești un credit",
+      "link": "https://e-faq.ro/scorul-fico-credit/",
+      "summary": "Scorul FICO este un indicator statistic, nu o garantie de credit. Afla cum functioneaza, ce factori il influenteaza si cum poti verifica datele tale. Articolul Scorul FICO și cum ajută sau încurcă când dorești un credit apare prima dată în FAQ - Intrebari Frecvente .",
+      "published": "2026-12-28T10:58:33+00:00",
+      "published_human": "2026-12-28T10:58",
+      "source": "https://e-faq.ro/"
+    },
     {
       "title": "Cum alegi un soft pentru clinică medicală? Ghid practic pentru manageri",
       "link": "https://e-faq.ro/cum-alegi-soft-clinica-medicala/",
@@ -76,17 +84,17 @@
       "published": "2026-12-17T15:41:14+00:00",
       "published_human": "2026-12-17T15:41",
       "source": "https://e-faq.ro/"
-    },
-    {
-      "title": "Cum îți măsori viteza de citire și memoria înainte de un antrenament",
-      "link": "https://e-faq.ro/citire-optimizata-evaluare-speeread/",
-      "summary": "Află cum îți măsori real viteza de citire și memoria prin citire optimizată, de ce contează regularitatea și cum poți testa gratuit pe speeread.ro/test. Articolul Cum îți măsori viteza de citire și memoria înainte de un antrenament apare prima dată în FAQ - Intrebari Frecvente .",
-      "published": "2026-12-15T05:53:33+00:00",
-      "published_human": "2026-12-15T05:53",
-      "source": "https://e-faq.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@efaq/117863580675811304",
+      "summary": "🚀 &lt;p&gt;Scorul FICO este un indicator statistic, nu o garantie de credit. Afla cum functioneaza, ce factori il influenteaza si cum poti verifica datele tale.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/scorul-fico-credit/",
+      "published": "2026-12-28T10:58:35+00:00",
+      "published_human": "2026-12-28T10:58",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@efaq/117860415150978772",
@@ -173,14 +181,6 @@
       "summary": "🚀 # prețRCA # RCA 🔗 Mai mult: https:// e-faq.ro/cat-costa-rca-2026/",
       "published": "2026-12-11T14:03:00+00:00",
       "published_human": "2026-12-11T14:03",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@efaq/117767660357200456",
-      "summary": "🚀 # prețRCA # RCA 🔗 Mai mult: https:// e-faq.ro/cat-costa-rca-2026/",
-      "published": "2026-12-11T12:24:47+00:00",
-      "published_human": "2026-12-11T12:24",
       "source": "Mastodon"
     }
   ]

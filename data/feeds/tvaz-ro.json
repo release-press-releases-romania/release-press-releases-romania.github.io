@@ -7,9 +7,17 @@
     "rss": "https://TVaz.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T02:58:37.520601+00:00",
+  "updated_at": "2026-12-28T11:57:07.216032+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Antenă de interior sau de exterior: ce alegi pentru televiziunea gratuită",
+      "link": "https://tvaz.ro/antena-de-interior-sau-de-exterior",
+      "summary": "Diferențele dintre antena TV de interior și cea de exterior, cum alegi după distanța față de emițător și unde o așezi ca să prinzi un semnal stabil.",
+      "published": "2026-12-27T17:10:00+00:00",
+      "published_human": "2026-12-27T17:10",
+      "source": "https://TVaz.ro/"
+    },
     {
       "title": "Cum alegi diagonala televizorului după distanța de la canapea",
       "link": "https://tvaz.ro/diagonala-televizorului-dupa-distanta",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-01T12:07:49+00:00",
       "published_human": "2025-12-01T12:07",
-      "source": "https://TVaz.ro/"
-    },
-    {
-      "title": "CONIL Fest 2025: ediția a XXVII-a a Festivalului Integrări",
-      "link": "https://tvaz.ro/conil-fest-2025-editia-a-xxvii-a-a-festivalului-integrari",
-      "summary": "",
-      "published": "2025-11-25T06:50:40+00:00",
-      "published_human": "2025-11-25T06:50",
       "source": "https://TVaz.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://revista-antreprenorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T02:58:37.520601+00:00",
+  "updated_at": "2026-12-28T11:57:07.216032+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Livrare și retur pe Shopify. Studiu VEGA Network",
+      "link": "https://revista-antreprenorului.ro/livrare-si-retur-shopify-studiu-vega-network",
+      "summary": "Livrare și retur pe Shopify în România. VEGA Network a analizat 100 de magazine online și prezintă rezultatele cercetării, datele și recomandările.",
+      "published": "2026-12-28T05:53:07+00:00",
+      "published_human": "2026-12-28T05:53",
+      "source": "https://revista-antreprenorului.ro/"
+    },
     {
       "title": "Petrecerile de firmă de final de an: 7 lucruri pe care restaurantele și firmele de catering le pregătesc din timp",
       "link": "https://revista-antreprenorului.ro/petreceri-de-firma-final-de-an",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-10-06T05:53:27+00:00",
       "published_human": "2026-10-06T05:53",
-      "source": "https://revista-antreprenorului.ro/"
-    },
-    {
-      "title": "Agenție de marketing: advertorialele clienților, sub numele tău",
-      "link": "https://revista-antreprenorului.ro/agentie-de-marketing-advertoriale",
-      "summary": "Cum lucreaza o agentie de marketing cu advertoriale white-label: articole preluate din email, raport PDF pe 1 ale lunii si preturi publice, fara TVA.",
-      "published": "2026-10-05T21:59:01+00:00",
-      "published_human": "2026-10-05T21:59",
       "source": "https://revista-antreprenorului.ro/"
     }
   ],

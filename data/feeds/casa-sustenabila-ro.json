@@ -7,9 +7,17 @@
     "rss": "https://casa-sustenabila.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T02:58:37.520601+00:00",
+  "updated_at": "2026-12-28T11:57:07.216032+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Golești o casă? Ce donezi, ce reciclezi și ce ajunge, de fapt, la gunoi",
+      "link": "https://casa-sustenabila.ro/golesti-casa-ce-donezi",
+      "summary": "Cum sortezi lucrurile când golești o casă: ce donezi, ce reciclezi, unde duci hainele și frigiderul vechi și ce rămâne de evacuat.",
+      "published": "2026-12-28T10:35:10+00:00",
+      "published_human": "2026-12-28T10:35",
+      "source": "https://casa-sustenabila.ro/"
+    },
     {
       "title": "Obiectivele USR Brașov pentru 2028: Primăria Brașov, Consiliul Județean și mai multe primării",
       "link": "https://casa-sustenabila.ro/obiectivele-usr-brasov-alegeri-locale",
@@ -96,14 +104,6 @@
       "summary": "Descopera cum sa eliberezi peretii si sa castigi vizual metri patrati intr-un living mic, folosind mobilier suspendat si solutii de depozitare pe verticala.",
       "published": "2026-09-22T14:23:17+00:00",
       "published_human": "2026-09-22T14:23",
-      "source": "https://casa-sustenabila.ro/"
-    },
-    {
-      "title": "FONDUL SOCIAL EUROPEAN+ (FSE+)Programul Incluziune și Demnitate Socială (PIDS) 2021-2027",
-      "link": "https://casa-sustenabila.ro/fondul-social-european-fseprogramul-incluziune-si-demnitate-sociala-pids-2021-2027",
-      "summary": "",
-      "published": "2026-09-15T15:46:00+00:00",
-      "published_human": "2026-09-15T15:46",
       "source": "https://casa-sustenabila.ro/"
     }
   ],

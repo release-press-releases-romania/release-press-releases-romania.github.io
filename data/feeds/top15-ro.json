@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@top",
     "rss": "https://social.5th.ro/@top.rss"
   },
-  "updated_at": "2026-12-28T02:58:37.520601+00:00",
+  "updated_at": "2026-12-28T11:57:07.216032+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "5 trasee spectaculoase prin România cu plecare din Otopeni",
+      "link": "https://top15.ro/trasee-spectaculoase-prin-romania-din-otopeni",
+      "summary": "Cinci trasee spectaculoase prin România, cu plecare de la Otopeni. Află ce poți vedea în una, două sau trei zile și cum alegi opririle după ora zborului.",
+      "published": "2026-12-28T10:10:17+00:00",
+      "published_human": "2026-12-28T10:10",
+      "source": "https://top15.ro/"
+    },
     {
       "title": "Argint 925, rodiu sau aur: cum alegi bijuteria potrivită",
       "link": "https://top15.ro/argint-925-rodiu-sau-aur-cum-alegi-bijuteria",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-12-14T07:55:52+00:00",
       "published_human": "2026-12-14T07:55",
-      "source": "https://top15.ro/"
-    },
-    {
-      "title": "Piesele negre care merg cu orice ținută de iarnă",
-      "link": "https://top15.ro/piesele-negre-care-merg-cu-orice-tinuta-de-iarna",
-      "summary": "",
-      "published": "2026-12-11T10:56:56+00:00",
-      "published_human": "2026-12-11T10:56",
       "source": "https://top15.ro/"
     }
   ],
