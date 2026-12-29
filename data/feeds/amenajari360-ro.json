@@ -7,9 +7,17 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-28T22:46:23.873411+00:00",
+  "updated_at": "2026-12-29T04:45:15.804744+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Faianța în baie: până la ce înălțime o pui pe pereți",
+      "link": "https://amenajari360.ro/faianta-in-baie-pana-la-ce-inaltime",
+      "summary": "Faianță pe tot peretele sau doar până la jumătate? Unde e nevoie de ea în baie, unde ajunge vopseaua lavabilă și ce câștigi în fiecare caz.",
+      "published": "2026-12-28T08:25:00+00:00",
+      "published_human": "2026-12-28T08:25",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Dormitorul mic: cum așezi patul și dulapul ca să rămână loc de trecere",
       "link": "https://amenajari360.ro/dormitorul-mic-cum-asezi-patul-si-dulapul",
@@ -96,14 +104,6 @@
       "summary": "Vezi cum alegi un degresant pentru bucătărie și cum compari prețul pe bucată și totalul cu livrare, cu un exemplu pentru Chanteclair cu lămâie.",
       "published": "2026-12-11T08:18:41+00:00",
       "published_human": "2026-12-11T08:18",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "5 idei de calendar Advent pe care le pregătești acasă",
-      "link": "https://amenajari360.ro/idei-calendar-advent-acasa",
-      "summary": "Descopera 5 metode simple de a construi un calendar advent acasa, folosind materiale reciclate sau textile.",
-      "published": "2026-12-10T13:04:58+00:00",
-      "published_human": "2026-12-10T13:04",
       "source": "https://amenajari360.ro/"
     }
   ],
