@@ -7,9 +7,17 @@
     "rss": "https://sfatul-doctorului.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T04:45:15.804744+00:00",
+  "updated_at": "2026-12-29T13:45:21.476209+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Când se adaugă dry needling într-un program de kinetoterapie și pentru cine",
+      "link": "https://sfatul-doctorului.ro/dry-needling-in-kinetoterapie/",
+      "summary": "Dry needling se adauga la kinetoterapie cand o contractura musculara limiteaza miscarea. Afla cand este indicat si cum se integreaza in planul de recuperare. Articolul Când se adaugă dry needling într-un program de kinetoterapie și pentru cine apare prima dată în Sfatul Doctorului .",
+      "published": "2026-12-29T12:43:53+00:00",
+      "published_human": "2026-12-29T12:43",
+      "source": "https://sfatul-doctorului.ro/"
+    },
     {
       "title": "NAD+ și mitocondriile: cum produce celula energie și ce rol are această coenzimă",
       "link": "https://sfatul-doctorului.ro/nad-mitocondrii-energie-celulara/",
@@ -72,14 +80,6 @@
       "summary": "Colectia de sezon include granola, terci si nuci cu arome festive. Seturile cadou si calendarele de Advent ofera variante pentru diverse gusturi si bugete. Articolul Crăciunul Mixit: seturi cadou și bunătăți cu scorțișoară, ciocolată și turtă dulce apare prima dată în Sfatul Doctorului .",
       "published": "2026-12-07T14:14:39+00:00",
       "published_human": "2026-12-07T14:14",
-      "source": "https://sfatul-doctorului.ro/"
-    },
-    {
-      "title": "Hipofiza, nervul auditiv, vasele cerebrale: ce poate vedea un RMN și ce nu – ghid Medikali",
-      "link": "https://sfatul-doctorului.ro/rmn-nervul-auditiv-hipofiza-vase-cerebrale/",
-      "summary": "Un RMN cerebral standard nu ofera imagini precise pentru structuri mici. Protocoalele dedicate pentru hipofiza, nervul auditiv si vase cerebrale completeaza evaluarea clinica. Articolul Hipofiza, nervul auditiv, vasele cerebrale: ce poate vedea un RMN și ce nu – ghid Medikali apare prima dată în Sfatul Doctorului .",
-      "published": "2026-12-02T10:02:08+00:00",
-      "published_human": "2026-12-02T10:02",
       "source": "https://sfatul-doctorului.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T04:45:15.804744+00:00",
+  "updated_at": "2026-12-29T13:45:21.476209+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Container birou: soluția agilă pentru companii moderne",
+      "link": "https://antreprenorclub.ro/container-birou-solutia-agila-pentru-companii-moderne",
+      "summary": "Descoperă de ce un container birou modern este alegerea ideală pentru extinderea rapidă a firmei: buget fix, izolație PUR de 60 mm și montaj în câteva ore.",
+      "published": "2026-12-29T08:32:00+00:00",
+      "published_human": "2026-12-29T08:32",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Arcanaura: matricea destinului, de la Varna în cinci limbi",
       "link": "https://antreprenorclub.ro/arcanaura-matricea-destinului-varna-cinci-limbi",
@@ -96,14 +104,6 @@
       "summary": "Consolă de jocuri second-hand: verifică modelul, stocarea, comenzile, conturile, accesoriile și funcționarea înainte de cumpărare.",
       "published": "2026-11-19T21:32:07+00:00",
       "published_human": "2026-11-19T21:32",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Nenos Software: expertiză AWS și servicii cloud pentru aplicațiile și procesele companiilor",
-      "link": "https://antreprenorclub.ro/nenos-software-servicii-cloud-aws",
-      "summary": "Compania asista in migrarea si administrarea mediilor AWS, combinand infrastructura cu dezvoltarea software si competentele in date.",
-      "published": "2026-10-29T11:00:03+00:00",
-      "published_human": "2026-10-29T11:00",
       "source": "https://antreprenorclub.ro/"
     }
   ],

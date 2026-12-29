@@ -7,9 +7,17 @@
     "rss": "https://stiri-razboi.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T04:45:15.804744+00:00",
+  "updated_at": "2026-12-29T13:45:21.476209+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Forța Aliată de Reacție (ARF): ce a înlocuit Forța de Răspuns a NATO",
+      "link": "https://stiri-razboi.ro/forta-aliata-de-reactie-arf-ce-a-inlocuit-forta-de-raspuns-nato",
+      "summary": "",
+      "published": "2026-12-29T08:36:00+00:00",
+      "published_human": "2026-12-29T08:36",
+      "source": "https://stiri-razboi.ro/"
+    },
     {
       "title": "Scutul antirachetă NATO și baza de la Deveselu: ce sunt și cum funcționează",
       "link": "https://stiri-razboi.ro/scutul-antiracheta-nato-si-baza-de-la-deveselu",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-11-13T19:31:26+00:00",
       "published_human": "2025-11-13T19:31",
-      "source": "https://stiri-razboi.ro/"
-    },
-    {
-      "title": "Excursii Sarichioi în Delta Dunării – sate lipovenești și lacuri",
-      "link": "https://stiri-razboi.ro/excursii-sarichioi-in-delta-dunarii-sate-lipovenesti-si-lacuri",
-      "summary": "",
-      "published": "2025-09-03T23:58:06+00:00",
-      "published_human": "2025-09-03T23:58",
       "source": "https://stiri-razboi.ro/"
     }
   ],
