@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@top",
     "rss": "https://social.5th.ro/@top.rss"
   },
-  "updated_at": "2026-12-29T13:45:21.476209+00:00",
+  "updated_at": "2026-12-29T21:23:14.919805+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cazare Călimănești – Ce vizitezi într-un weekend",
+      "link": "https://top15.ro/cazare-calimanesti-obiective-turistice-weekend",
+      "summary": "Cazare Călimănești pentru un weekend de relaxare. Descoperă obiectivele turistice, piscinele termale și o pensiune cu ciubăr pentru familie și prieteni.",
+      "published": "2026-12-29T15:11:00+00:00",
+      "published_human": "2026-12-29T15:11",
+      "source": "https://top15.ro/"
+    },
     {
       "title": "Cabana KayLuna și un weekend în Apuseni cu prietenii",
       "link": "https://top15.ro/weekend-in-apuseni",
@@ -99,14 +107,6 @@
       "summary": "15 colinde de Crăciun pe care le știu copiii și bunicii: ce spune fiecare, care au autor cunoscut și pe care le alegi pentru colindat sau pentru o serbare.",
       "published": "2026-12-16T08:35:00+00:00",
       "published_human": "2026-12-16T08:35",
-      "source": "https://top15.ro/"
-    },
-    {
-      "title": "Pensiunea Norica",
-      "link": "https://top15.ro/cazare-in-marginimea-sibiului",
-      "summary": "Dragi oaspeti, Pensiunea, Destinata Exclusiv Adultilor, este situata in comuna Gura Raului, comuna care face parte din salba celor mai vechi, frumoase si",
-      "published": "2026-12-14T19:26:51+00:00",
-      "published_human": "2026-12-14T19:26",
       "source": "https://top15.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://irezidential.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T13:45:21.476209+00:00",
+  "updated_at": "2026-12-29T21:23:14.919805+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pierzi avansul dacă banca îți aprobă un credit prea mic?",
+      "link": "https://irezidential.ro/2026/12/29/avans-antecontract-credit-ipotecar-insuficient",
+      "summary": "Pierzi avansul dacă banca îți aprobă un credit ipotecar prea mic? Vezi cum se citește clauza de finanțare din antecontract și ce documente să păstrezi.",
+      "published": "2026-12-29T10:14:29+00:00",
+      "published_human": "2026-12-29T10:14",
+      "source": "https://irezidential.ro/"
+    },
     {
       "title": "Containere de locuit moderne: avantaje și izolație PUR",
       "link": "https://irezidential.ro/2026/12/24/containere-de-locuit-moderne-avantaje-si-izolatie-pur",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-09-01T07:32:48+00:00",
       "published_human": "2026-09-01T07:32",
-      "source": "https://irezidential.ro/"
-    },
-    {
-      "title": "Curățare saltea Oradea după mutare: ce verifici înainte să dormi",
-      "link": "https://irezidential.ro/2026/08/17/curatare-saltea-oradea-dupa-mutare-ce-verifici-inainte-sa-dormi",
-      "summary": "",
-      "published": "2026-08-17T03:27:43+00:00",
-      "published_human": "2026-08-17T03:27",
       "source": "https://irezidential.ro/"
     }
   ],

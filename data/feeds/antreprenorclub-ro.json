@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T13:45:21.476209+00:00",
+  "updated_at": "2026-12-29T21:23:14.919805+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Direcția de creștere în 2027: de la plan la decizii.",
+      "link": "https://antreprenorclub.ro/directia-de-crestere-2027",
+      "summary": "Punctul B: sprint strategic de două săptămâni pentru o direcție clară de creștere în 2027 și decizii care concentrează resursele companiei.",
+      "published": "2026-12-29T13:29:30+00:00",
+      "published_human": "2026-12-29T13:29",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Container birou: soluția agilă pentru companii moderne",
       "link": "https://antreprenorclub.ro/container-birou-solutia-agila-pentru-companii-moderne",
@@ -96,14 +104,6 @@
       "summary": "Cauți creare website București? Un site nou e o investiție pe ani de zile. Iată ce să verifici la o firmă de web design ca să nu plătești de două ori pentru",
       "published": "2026-12-04T09:15:13+00:00",
       "published_human": "2026-12-04T09:15",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Consolă de jocuri second-hand: teste înainte să plătești",
-      "link": "https://antreprenorclub.ro/consola-de-jocuri-second-hand-teste",
-      "summary": "Consolă de jocuri second-hand: verifică modelul, stocarea, comenzile, conturile, accesoriile și funcționarea înainte de cumpărare.",
-      "published": "2026-11-19T21:32:07+00:00",
-      "published_human": "2026-11-19T21:32",
       "source": "https://antreprenorclub.ro/"
     }
   ],

@@ -7,9 +7,25 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-29T13:45:21.476209+00:00",
+  "updated_at": "2026-12-29T21:23:14.919805+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Ecranări cu plumb în radiologie. Ce include devizul?",
+      "link": "https://medic360.ro/ecranari-cu-plumb-cabinet-radiologie-deviz",
+      "summary": "Comparați ofertele pentru ecranări cu plumb în radiologie. Aflați ce dimensiuni să trimiteți și ce costuri să verificați pentru pereți, uși și geamuri.",
+      "published": "2026-12-29T11:27:24+00:00",
+      "published_human": "2026-12-29T11:27",
+      "source": "https://medic360.ro/"
+    },
+    {
+      "title": "Medic online: răspuns de la un specialist în 24 de ore",
+      "link": "https://medic360.ro/medic-online-raspuns-de-la-specialist",
+      "summary": "Cum vorbești cu un medic online verificat pe Mediqo: întrebări scrise cu răspuns în 24 de ore, consultații video și dosar medical gratuit pentru familie.",
+      "published": "2026-12-29T10:30:03+00:00",
+      "published_human": "2026-12-29T10:30",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "PUNTO DENTAL CLINIC – Implantologie avansată Straumann",
       "link": "https://medic360.ro/punto-dental-clinic-implantologie-bucuresti",
@@ -88,22 +104,6 @@
       "summary": "Afla cum se monitorizeaza ficat gras prin ecografie si analize de sange. Medicii Medikali explica etapele diagnosticului si masurile de preventie.",
       "published": "2026-12-02T10:52:00+00:00",
       "published_human": "2026-12-02T10:52",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Copiii petrec tot mai mult timp în fața ecranelor, iar vederea lor are nevoie de mai multă atenție",
-      "link": "https://medic360.ro/vederea-copilului-are-nevoie-de-atentie",
-      "summary": "Semnele timpurii ale miopiei la copii pot fi usor de ratat. Afla cum ecranele influenteaza vederea si de ce un control oftalmologic are nevoie de atentie.",
-      "published": "2026-11-28T22:09:13+00:00",
-      "published_human": "2026-11-28T22:09",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "ResMed AirSense 10 AutoSet: ce face modul automat de presiune și ce primești în pachet",
-      "link": "https://medic360.ro/resmed-airsense-10-modul-automat",
-      "summary": "Afla cum functioneaza modul automat al CPAP ResMed AirSense 10 AutoSet, ce date inregistreaza si ce contine pachetul cu umidificator.",
-      "published": "2026-11-18T14:42:26+00:00",
-      "published_human": "2026-11-18T14:42",
       "source": "https://medic360.ro/"
     }
   ],
