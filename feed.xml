@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:17:39 +0000</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 14:17:39 +0000</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:58:18 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 22:58:18 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Ai obținut fonduri europene. Felicitări! Acum începe partea dificilă.</title>
+      <link>https://iantreprenor.ro/fonduri-europene-implementare-proiect/</link>
+      <description><![CDATA[From iAntreprenor: „Utilajul e gata. Îl putem livra luni. Aveți curent trifazic?” Pentru antreprenorul care a așteptat luni întregi aprobarea finanțării, telefonul furnizorului ar trebui să fie o veste bună. Numai că, în atelier, electricianul încă așteaptă confirmarea sporului de putere. Iar furnizorul cere ultima tranșă din preț la livrare. În acest exemplu, firma poate avea banii pentru contribuția proprie, un...]]></description>
+      <pubDate>Tue, 29 Dec 2026 15:10:42 +0000</pubDate>
+      <author>iAntreprenor (https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/)</author>
+      <dc:creator>iAntreprenor</dc:creator>
+      <dc:date>2026-12-29T15:10:42+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
+      <guid isPermaLink="true">https://iantreprenor.ro/fonduri-europene-implementare-proiect/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/">iAntreprenor</source>
+      <content:encoded><![CDATA[From iAntreprenor: „Utilajul e gata. Îl putem livra luni. Aveți curent trifazic?” Pentru antreprenorul care a așteptat luni întregi aprobarea finanțării, telefonul furnizorului ar trebui să fie o veste bună. Numai că, în atelier, electricianul încă așteaptă confirmarea sporului de putere. Iar furnizorul cere ultima tranșă din preț la livrare. În acest exemplu, firma poate avea banii pentru contribuția proprie, un...]]></content:encoded>
+      <comments>https://iantreprenor.ro/fonduri-europene-implementare-proiect/#comments</comments>
+    </item>
     <item>
       <title>Plouă și e frig? Cum folosești hainele termice ca strat sub echipamentul de ploaie</title>
       <link>https://mama-antreprenor.ro/haine-termice-sub-echipamentul-de-ploaie/</link>
@@ -106,6 +120,19 @@
       <guid isPermaLink="true">https://medic360.ro/medic-online-raspuns-de-la-specialist</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/medic360-ro/">Medic360</source>
       <comments>https://medic360.ro/medic-online-raspuns-de-la-specialist#comments</comments>
+    </item>
+    <item>
+      <title>Pierzi avansul dacă banca îți aprobă un credit prea mic?</title>
+      <link>https://irezidential.ro/2026/12/29/avans-antecontract-credit-ipotecar-insuficient</link>
+      <description><![CDATA[From Irezidential: Pierzi avansul dacă banca îți aprobă un credit ipotecar prea mic? Vezi cum se citește clauza de finanțare din antecontract și ce documente să păstrezi.]]></description>
+      <pubDate>Tue, 29 Dec 2026 10:14:29 +0000</pubDate>
+      <author>Irezidential (https://release-press-releases-romania.github.io/publisher/irezidential-ro/)</author>
+      <dc:creator>Irezidential</dc:creator>
+      <dc:date>2026-12-29T10:14:29+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
+      <guid isPermaLink="true">https://irezidential.ro/2026/12/29/avans-antecontract-credit-ipotecar-insuficient</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/irezidential-ro/">Irezidential</source>
+      <comments>https://irezidential.ro/2026/12/29/avans-antecontract-credit-ipotecar-insuficient#comments</comments>
     </item>
     <item>
       <title>Robert Băjenaru Agency: Marketing full-funnel pentru IMM</title>
@@ -734,20 +761,6 @@
     </item>
     <item>
       <title>Premieră în România: cyber_Folks aduce criptografia post-cuantică la îndemâna antreprenorilor</title>
-      <link>https://iantreprenor.ro/premiera-in-romania-cyber_folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor/</link>
-      <description><![CDATA[From iAntreprenor: cyber_Folks, liderul pieței locale de web hosting după cifra de afaceri din 2025, este primul furnizor de găzduire web din România care lansează o gamă comercială de servicii de hosting cu criptografie post-cuantică (PQC). Compania face astfel accesibilă antreprenorilor români următoarea generație de securitate digitală, înainte ca tranziția către noile standarde criptografice să devină o neces...]]></description>
-      <pubDate>Tue, 22 Dec 2026 13:10:08 +0000</pubDate>
-      <author>iAntreprenor (https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/)</author>
-      <dc:creator>iAntreprenor</dc:creator>
-      <dc:date>2026-12-22T13:10:08+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
-      <guid isPermaLink="true">https://iantreprenor.ro/premiera-in-romania-cyber_folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/iantreprenor-ro/">iAntreprenor</source>
-      <content:encoded><![CDATA[From iAntreprenor: cyber_Folks, liderul pieței locale de web hosting după cifra de afaceri din 2025, este primul furnizor de găzduire web din România care lansează o gamă comercială de servicii de hosting cu criptografie post-cuantică (PQC). Compania face astfel accesibilă antreprenorilor români următoarea generație de securitate digitală, înainte ca tranziția către noile standarde criptografice să devină o neces...]]></content:encoded>
-      <comments>https://iantreprenor.ro/premiera-in-romania-cyber_folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor/#comments</comments>
-    </item>
-    <item>
-      <title>Premieră în România: cyber_Folks aduce criptografia post-cuantică la îndemâna antreprenorilor</title>
       <link>https://universultech.ro/premiera-in-romania-cyber-folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor</link>
       <description><![CDATA[From Universultech: ]]></description>
       <pubDate>Tue, 22 Dec 2026 13:09:24 +0000</pubDate>
@@ -1188,19 +1201,6 @@
       <source url="https://release-press-releases-romania.github.io/publisher/5th-ro/">5th</source>
       <content:encoded><![CDATA[From 5th: Deputatul USR Allen Coliban vrea să revină în administrația locală. Fost primar al municipiului Brașov în perioada 2020–2024, el și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028 și a explicat de ce alege drumul invers față de mulți primari. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment...]]></content:encoded>
       <comments>https://5th.ro/deputatul-allen-coliban-candidatura-brasov/#comments</comments>
-    </item>
-    <item>
-      <title>Lorinn Lazăr candidează la Primăria Ucea din partea USR</title>
-      <link>https://irezidential.ro/2026/12/20/lorinn-lazar-candidat-primaria-ucea</link>
-      <description><![CDATA[From Irezidential: Lorinn Lazar, locuitor al comunei Ucea de 16 ani, candideaza din partea USR la Primaria Ucea la alegerile locale din 2028.]]></description>
-      <pubDate>Sun, 20 Dec 2026 05:39:00 +0000</pubDate>
-      <author>Irezidential (https://release-press-releases-romania.github.io/publisher/irezidential-ro/)</author>
-      <dc:creator>Irezidential</dc:creator>
-      <dc:date>2026-12-20T05:39:00+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Business</category>
-      <guid isPermaLink="true">https://irezidential.ro/2026/12/20/lorinn-lazar-candidat-primaria-ucea</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/irezidential-ro/">Irezidential</source>
-      <comments>https://irezidential.ro/2026/12/20/lorinn-lazar-candidat-primaria-ucea#comments</comments>
     </item>
     <item>
       <title>Bogdana Grapă candidează la Primăria Cristian: „Cristianul poate mai mult, mai repede și mai bine”</title>
