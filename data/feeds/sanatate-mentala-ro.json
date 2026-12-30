@@ -7,9 +7,17 @@
     "rss": "https://sanatate-mentala.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T09:36:54.893446+00:00",
+  "updated_at": "2026-12-30T17:49:21.620789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Tarif pe ședință la psiholog: cum îl calculezi în 6 pași",
+      "link": "https://sanatate-mentala.ro/tarif-pe-sedinta-la-psiholog-cum-il-calculezi-in-6-pasi/",
+      "summary": "Șase pași prin care un psiholog cu cabinet individual ajunge de la venitul dorit pe lună la tariful minim pe ședință, cu un exemplu calculat pentru 2027. Articolul Tarif pe ședință la psiholog: cum îl calculezi în 6 pași apare prima dată în Sanatate Mentala .",
+      "published": "2026-12-30T12:41:34+00:00",
+      "published_human": "2026-12-30T12:41",
+      "source": "https://sanatate-mentala.ro/"
+    },
     {
       "title": "Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării",
       "link": "https://sanatate-mentala.ro/candidati-usr-harman-bunesti-sacele-cristian/",
@@ -96,14 +104,6 @@
       "summary": "Articol informativ pentru pacienți din București: Complicațiile varicelor netratate: tromboză, ulcere venoase și durere cronică. Articolul Complicațiile varicelor netratate: tromboză, ulcere venoase și durere cronică apare prima dată în Sanatate Mentala .",
       "published": "2026-06-23T08:05:55+00:00",
       "published_human": "2026-06-23T08:05",
-      "source": "https://sanatate-mentala.ro/"
-    },
-    {
-      "title": "Clinica Prevencia explică: când ai nevoie de psihiatrie și psihologie prin CAS",
-      "link": "https://sanatate-mentala.ro/clinica-prevencia-explica-cand-ai-nevoie-de-psihiatrie-si-psihologie-prin-cas/",
-      "summary": "Sănătatea mintală este la fel de importantă ca sănătatea fizică, dar mulți pacienți amână să... Articolul Clinica Prevencia explică: când ai nevoie de psihiatrie și psihologie prin CAS apare prima dată în Sanatate Mentala .",
-      "published": "2026-06-17T07:39:19+00:00",
-      "published_human": "2026-06-17T07:39",
       "source": "https://sanatate-mentala.ro/"
     }
   ],

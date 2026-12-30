@@ -7,9 +7,17 @@
     "rss": "https://antreprenorclub.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T09:36:54.893446+00:00",
+  "updated_at": "2026-12-30T17:49:21.620789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum înființezi o firmă în altă țară din UE: forme juridice și ghișeul unic",
+      "link": "https://antreprenorclub.ro/cum-infiintezi-o-firma-in-alta-tara-din-ue",
+      "summary": "",
+      "published": "2026-12-30T08:51:00+00:00",
+      "published_human": "2026-12-30T08:51",
+      "source": "https://antreprenorclub.ro/"
+    },
     {
       "title": "Direcția de creștere în 2027: de la plan la decizii.",
       "link": "https://antreprenorclub.ro/directia-de-crestere-2027",
@@ -96,14 +104,6 @@
       "summary": "Afla cum sa scrii un mesaj clar pe banner. Gasesti exemple de texte pentru service auto, florarie, fast food si constructii, gata de adaptat.",
       "published": "2026-12-08T14:43:08+00:00",
       "published_human": "2026-12-08T14:43",
-      "source": "https://antreprenorclub.ro/"
-    },
-    {
-      "title": "Creare website București: 7 lucruri de verificat",
-      "link": "https://antreprenorclub.ro/creare-website-bucuresti-7-lucruri-de-verificat",
-      "summary": "Cauți creare website București? Un site nou e o investiție pe ani de zile. Iată ce să verifici la o firmă de web design ca să nu plătești de două ori pentru",
-      "published": "2026-12-04T09:15:13+00:00",
-      "published_human": "2026-12-04T09:15",
       "source": "https://antreprenorclub.ro/"
     }
   ],

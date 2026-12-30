@@ -7,9 +7,25 @@
     "rss": "https://medic360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T09:36:54.893446+00:00",
+  "updated_at": "2026-12-30T17:49:21.620789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Transplant de păr: rezerva care se folosește o singură dată",
+      "link": "https://medic360.ro/transplant-de-par-zona-donatoare",
+      "summary": "Transplant de păr: foliculii extrași nu cresc la loc. Află de ce contează zona donatoare și ce întrebări să pui înainte de operație.",
+      "published": "2026-12-30T16:54:25+00:00",
+      "published_human": "2026-12-30T16:54",
+      "source": "https://medic360.ro/"
+    },
+    {
+      "title": "Cand este necesar un logoped pentru copii sau adulti: repere concrete pe varste si situatii",
+      "link": "https://medic360.ro/logopedie-copii-adulti-repere-varste",
+      "summary": "Afla cand ai nevoie de logopedie pentru copii si adulti, cu repere clare pe varste si simptome concrete pentru o decizie informata.",
+      "published": "2026-12-29T13:00:00+00:00",
+      "published_human": "2026-12-29T13:00",
+      "source": "https://medic360.ro/"
+    },
     {
       "title": "Ecranări cu plumb în radiologie. Ce include devizul?",
       "link": "https://medic360.ro/ecranari-cu-plumb-cabinet-radiologie-deviz",
@@ -88,22 +104,6 @@
       "summary": "Afla ce se intampla la un prim consult la gastroenterolog, cum te pregatesti si ce semne arata ca medicul te evalueaza corect pentru a stabili un plan.",
       "published": "2026-12-10T13:30:42+00:00",
       "published_human": "2026-12-10T13:30",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Alcoolul de sărbători: cât rămâne în sânge a doua zi",
-      "link": "https://medic360.ro/alcoolul-de-sarbatori-cat-ramane-in-sange",
-      "summary": "După o noapte de Revelion, alcoolul mai poate rămâne în sânge până la prânz. Vezi un calcul concret, ce face ficatul și ce nu grăbește eliminarea alcoolului.",
-      "published": "2026-12-08T13:42:11+00:00",
-      "published_human": "2026-12-08T13:42",
-      "source": "https://medic360.ro/"
-    },
-    {
-      "title": "Ficatul gras, tot mai frecvent la 30-40 de ani: cum se monitorizează, explicat de medicii Medikali",
-      "link": "https://medic360.ro/monitorizare-ficat-gras-medicii",
-      "summary": "Afla cum se monitorizeaza ficat gras prin ecografie si analize de sange. Medicii Medikali explica etapele diagnosticului si masurile de preventie.",
-      "published": "2026-12-02T10:52:00+00:00",
-      "published_human": "2026-12-02T10:52",
       "source": "https://medic360.ro/"
     }
   ],

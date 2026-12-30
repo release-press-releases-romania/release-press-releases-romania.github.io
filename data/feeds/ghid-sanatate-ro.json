@@ -7,9 +7,17 @@
     "rss": "https://ghid-sanatate.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T09:36:54.893446+00:00",
+  "updated_at": "2026-12-30T17:49:21.620789+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "GYMME® – o nouă generație de gustări proteice sărate",
+      "link": "https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate/",
+      "summary": "Descoperă GYMME®, brandul românesc care transformă ingrediente reale în gustări proteice sărate și crocante, prin tehnologia modernă de liofilizare. Articolul GYMME® – o nouă generație de gustări proteice sărate apare prima dată în Ghid Sanatate .",
+      "published": "2026-12-30T16:54:41+00:00",
+      "published_human": "2026-12-30T16:54",
+      "source": "https://ghid-sanatate.ro/"
+    },
     {
       "title": "Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați",
       "link": "https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr/",
@@ -95,14 +103,6 @@
       "link": "https://ghid-sanatate.ro/de-ce-se-trezesc-varstnicii-noaptea/",
       "summary": "Trezirile nocturne la varstnici au mai multe cauze, de la obiceiuri simple la probleme de sanatate. Iata cum poti observa tiparul si ce sa faci. Articolul De ce se trezesc vârstnicii de mai multe ori pe noapte și cum îi poți ajuta să doarmă mai bine? apare prima dată în Ghid Sanatate .",
       "published": "2026-11-23T15:53:09+00:00",
-      "published_human": "2026-11-23T15:53",
-      "source": "https://ghid-sanatate.ro/"
-    },
-    {
-      "title": "Fără tratamente termice agresive: de ce metoda de pasteurizare Artesana nu schimbă calitatea laptelui",
-      "link": "https://ghid-sanatate.ro/pasteurizare-blanda-lapte-artesana/",
-      "summary": "Procesul bland de pasteurizare mentine proprietatile laptelui aproape neschimbate, oferind un produs sigur si cu gust autentic. Articolul Fără tratamente termice agresive: de ce metoda de pasteurizare Artesana nu schimbă calitatea laptelui apare prima dată în Ghid Sanatate .",
-      "published": "2026-11-23T15:53:05+00:00",
       "published_human": "2026-11-23T15:53",
       "source": "https://ghid-sanatate.ro/"
     }
