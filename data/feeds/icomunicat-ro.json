@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T17:49:21.620789+00:00",
+  "updated_at": "2026-12-30T23:49:12.183503+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Refaci site-ul firmei? 7 lucruri de verificat înainte",
+      "link": "https://icomunicat.ro/2026/12/30/verificari-site-ul-refacere/",
+      "summary": "Ce verifici înainte să refaci site-ul firmei: paginile care aduc clienți, adresele vechi, viteza pe telefon, accesul la conturi și costurile de după lansare. Articolul Refaci site-ul firmei? 7 lucruri de verificat înainte apare prima dată în iComunicat .",
+      "published": "2026-12-30T19:57:38+00:00",
+      "published_human": "2026-12-30T19:57",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Dezinsecție ploșnițe de pat Craiova: semnele de după sărbători și cum decurge tratamentul",
       "link": "https://icomunicat.ro/2026/12/28/dezinsectie-plosnite-de-pat-craiova/",
@@ -80,14 +88,6 @@
       "summary": "Daniela Olariu, membra USR din 2018, candideaza la Primaria Sacele la alegerile locale din 2028. Articolul Daniela Olariu, candidata USR pentru Primăria Săcele apare prima dată în iComunicat .",
       "published": "2026-12-20T20:22:00+00:00",
       "published_human": "2026-12-20T20:22",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Studiu SiteConform: doar 3,4% dintre site-urile românești respectă regulile pentru cookie-uri, cu trei luni înainte de termenul Legii 219/2026",
-      "link": "https://icomunicat.ro/2026/12/19/studiu-siteconform-dintre-site-cookie-uri/",
-      "summary": "Doar 3,4% dintre site-urile romanesti sunt conforme cu Legea 219/2026, arata un studiu. Termenul limita este 22 martie 2027. Articolul Studiu SiteConform: doar 3,4% dintre site-urile românești respectă regulile pentru cookie-uri, cu trei luni înainte de termenul Legii 219/2026 apare prima dată în iComunicat .",
-      "published": "2026-12-19T07:57:05+00:00",
-      "published_human": "2026-12-19T07:57",
       "source": "https://iComunicat.ro/"
     }
   ],
