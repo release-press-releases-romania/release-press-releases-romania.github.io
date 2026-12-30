@@ -7,9 +7,17 @@
     "rss": "https://inovare-afaceri.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T02:02:27.016646+00:00",
+  "updated_at": "2026-12-30T09:36:54.893446+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Socialix: Soluții digitale moderne pentru afaceri în creșter",
+      "link": "https://inovare-afaceri.ro/socialix-solutii-digitale-pentru-afaceri",
+      "summary": "Într-o perioadă în care prezența online a devenit esențială pentru dezvoltarea oricărei afaceri, Socialix își propune să ofere antreprenorilor soluții digitale",
+      "published": "2026-12-29T18:05:26+00:00",
+      "published_human": "2026-12-29T18:05",
+      "source": "https://inovare-afaceri.ro/"
+    },
     {
       "title": "Aniversare cu miză electorală: USR Brașov își prezintă primii nouă candidați",
       "link": "https://inovare-afaceri.ro/usr-brasov-primii-noua-candidati",
@@ -96,14 +104,6 @@
       "summary": "Cauți o dubă pentru activitatea firmei? Compară sarcina utilă, spațiul de marfă, accesul, starea tehnică și costurile înainte de achiziție.",
       "published": "2026-11-19T14:34:44+00:00",
       "published_human": "2026-11-19T14:34",
-      "source": "https://inovare-afaceri.ro/"
-    },
-    {
-      "title": "La ce tipuri de lucrări poți folosi picoane hidraulice pe șantier?",
-      "link": "https://inovare-afaceri.ro/picoane-hidraulice-santier",
-      "summary": "Afla la ce tipuri de lucrari folosesti picoane hidraulice pe santier, de la demolarea betonului armat pana la spargerea asfaltului si a straturilor.",
-      "published": "2026-11-17T10:01:18+00:00",
-      "published_human": "2026-11-17T10:01",
       "source": "https://inovare-afaceri.ro/"
     }
   ],
