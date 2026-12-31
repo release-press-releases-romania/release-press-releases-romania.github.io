@@ -7,9 +7,17 @@
     "rss": "https://dentist360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T23:49:12.183503+00:00",
+  "updated_at": "2026-12-31T06:55:52.460683+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "La ce vârstă mergem cu copilul la ortodont? Semne de urmărit",
+      "link": "https://dentist360.ro/copilul-la-ortodont-varsta",
+      "summary": "Afla la ce varsta trebuie sa mearga copilul la ortodont si ce semne de observat acasa. Ghid pentru parinti cu sfaturi practice de la specialisti.",
+      "published": "2026-12-30T09:45:11+00:00",
+      "published_human": "2026-12-30T09:45",
+      "source": "https://dentist360.ro/"
+    },
     {
       "title": "Daniela Olariu, candidata USR pentru Primăria Săcele",
       "link": "https://dentist360.ro/daniela-olariu-candidat-primaria-sacele",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-07-20T18:23:03+00:00",
       "published_human": "2026-07-20T18:23",
-      "source": "https://dentist360.ro/"
-    },
-    {
-      "title": "Gingiile care sângerează nu sunt normale. Și totuși, jumătate din adulți le ignoră",
-      "link": "https://dentist360.ro/gingiile-care-sangereaza-nu-sunt-normale-si-totusi-jumatate-din-adulti-le-ignora",
-      "summary": "",
-      "published": "2026-06-22T07:48:35+00:00",
-      "published_human": "2026-06-22T07:48",
       "source": "https://dentist360.ro/"
     }
   ],

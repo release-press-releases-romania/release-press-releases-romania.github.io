@@ -7,9 +7,17 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-30T23:49:12.183503+00:00",
+  "updated_at": "2026-12-31T06:55:52.460683+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Casa viitorului există deja: locuințe inteligente și energie inteligentă în Timișoara",
+      "link": "https://casa-moderna.ro/locuinte-inteligente-timisoara",
+      "summary": "Afla cum functioneaza locuinte inteligente cu energie fotovoltaica si backup in Timisoara. Sistemul gestioneaza consumul si confortul centralizat.",
+      "published": "2026-12-30T11:44:59+00:00",
+      "published_human": "2026-12-30T11:44",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Casa părintească din Sibiu, înainte de renovare: ce scoți, ce păstrezi și în ce ordine",
       "link": "https://casa-moderna.ro/casa-veche-inainte-renovare",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-12-14T07:38:18+00:00",
       "published_human": "2026-12-14T07:38",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "Câtă tablă îți trebuie pentru acoperiș? Cum calculezi singur necesarul, în 5 pași",
-      "link": "https://casa-moderna.ro/cata-tabla-iti-trebuie-pentru-acoperis-cum-calculezi-singur-necesarul-in-5-pasi",
-      "summary": "Câtă tablă pentru acoperiș îți trebuie? Ce măsori și cum afli singur, cu un calculator online gratuit, câte foi, ce accesorii și ce buget.",
-      "published": "2026-12-13T07:28:36+00:00",
-      "published_human": "2026-12-13T07:28",
       "source": "https://casa-moderna.ro/"
     }
   ],
