@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@ziar360",
     "rss": "https://social.5th.ro/@ziar360.rss"
   },
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pensia anticipată: condiții, penalizare și acte necesare",
+      "link": "https://ziar360.ro/pensia-anticipata-conditii-penalizare-acte",
+      "summary": "Cu cel mult 5 ani înainte de vârsta standard, cu stagiul complet: diminuare de 0,20–0,40% pe lună de anticipare, ce perioade nu se iau în calcul și ce acte depui.",
+      "published": "2026-12-31T08:20:00+00:00",
+      "published_human": "2026-12-31T08:20",
+      "source": "https://ziar360.ro/"
+    },
     {
       "title": "Vârsta de pensionare pe ani de naștere: tabelul din Legea 360/2023",
       "link": "https://ziar360.ro/varsta-de-pensionare-pe-ani-de-nastere",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-11-11T11:22:00+00:00",
       "published_human": "2026-11-11T11:22",
-      "source": "https://ziar360.ro/"
-    },
-    {
-      "title": "Comunicate.eu deschide serverul MCP pentru ChatGPT și Claude",
-      "link": "https://ziar360.ro/comunicate-eu-server-mcp-chatgpt-claude",
-      "summary": "Asistentii AI pot cauta in peste 3.800 de publicatii si pot face un plan de advertoriale pe buget, prin serverul MCP Comunicate.eu.",
-      "published": "2026-11-04T07:00:00+00:00",
-      "published_human": "2026-11-04T07:00",
       "source": "https://ziar360.ro/"
     }
   ],

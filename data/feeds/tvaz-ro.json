@@ -7,9 +7,17 @@
     "rss": "https://TVaz.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum te uiți la televizor online, legal: ce variante ai",
+      "link": "https://tvaz.ro/cum-te-uiti-la-televizor-online-legal",
+      "summary": "Cum vezi legal posturi TV online: platformele posturilor, aplicațiile operatorilor, serviciile cu abonament și semnele unui site piratat.",
+      "published": "2026-12-30T17:10:00+00:00",
+      "published_human": "2026-12-30T17:10",
+      "source": "https://TVaz.ro/"
+    },
     {
       "title": "Antenă de interior sau de exterior: ce alegi pentru televiziunea gratuită",
       "link": "https://tvaz.ro/antena-de-interior-sau-de-exterior",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2025-12-17T16:58:54+00:00",
       "published_human": "2025-12-17T16:58",
-      "source": "https://TVaz.ro/"
-    },
-    {
-      "title": "Keyword research pentru articole SEO în 2025: cum găsești subiecte profitabile",
-      "link": "https://tvaz.ro/keyword-research-pentru-articole-seo-in-2025-cum-gasesti-subiecte-profitabile",
-      "summary": "",
-      "published": "2025-12-01T12:07:49+00:00",
-      "published_human": "2025-12-01T12:07",
       "source": "https://TVaz.ro/"
     }
   ],

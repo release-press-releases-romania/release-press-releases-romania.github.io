@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@BIZWoman",
     "rss": "https://social.5th.ro/@BIZWoman.rss"
   },
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Vacanță în familie la Rimini, dincolo de plajă",
+      "link": "https://bizwoman.ro/vacanta-in-familie-la-rimini-dincolo-de-plaja",
+      "summary": "Planifici o vacanță în familie la Rimini? Descoperă cum să alegi cazarea în Viserbella, unde să te plimbi cu copiii și ce să guști în Romagna.",
+      "published": "2026-12-30T19:57:43+00:00",
+      "published_human": "2026-12-30T19:57",
+      "source": "https://bizwoman.ro/"
+    },
     {
       "title": "De ce timpul trece mai repede atunci când suntem în vacanță?",
       "link": "https://bizwoman.ro/de-ce-timpul-trece-repede",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-08-10T14:17:57+00:00",
       "published_human": "2026-08-10T14:17",
-      "source": "https://bizwoman.ro/"
-    },
-    {
-      "title": "Lansarea proiectului „O nouă șansă independenței”",
-      "link": "https://bizwoman.ro/lansarea-proiectului-o-noua-sansa-independentei",
-      "summary": "",
-      "published": "2026-08-04T13:44:40+00:00",
-      "published_human": "2026-08-04T13:44",
       "source": "https://bizwoman.ro/"
     }
   ],

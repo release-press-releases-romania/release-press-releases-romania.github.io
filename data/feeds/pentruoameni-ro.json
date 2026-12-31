@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@pentruoameni",
     "rss": "https://social.5th.ro/@pentruoameni.rss"
   },
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Pregatirea pentru scris, abilitatile de care are nevoie copilul",
+      "link": "https://pentruoameni.ro/pregatirea-pentru-scris-abilitatile-de-care-are-nevoie-copilul/",
+      "summary": "Multi parinti intra putin in panica atunci cand cel mic se apropie de varsta scolii si inca nu stie sa tina corect creionul in mana. Ne uitam la caietele altor copii, ne gandim la clasa pregatitoare si ne intrebam daca nu cumva am pierdut startul. Adevarul este ca scrisul nu incepe cu fise de bastonase, [&#8230;] Articolul Pregatirea pentru scris, abilitatile de care are nevoie copilul apare prima dată în Pentru Oameni .",
+      "published": "2026-12-31T08:41:10+00:00",
+      "published_human": "2026-12-31T08:41",
+      "source": "https://pentruoameni.ro/"
+    },
     {
       "title": "Vacanță cu mașina sau cu avionul? Avantaje, dezavantaje și costuri",
       "link": "https://pentruoameni.ro/vacanta-cu-masina-avion-costuri/",
@@ -100,17 +108,17 @@
       "published": "2026-10-16T11:15:48+00:00",
       "published_human": "2026-10-16T11:15",
       "source": "https://pentruoameni.ro/"
-    },
-    {
-      "title": "Omaly, un nou brand românesc și o nouă perspectivă asupra comerțului online",
-      "link": "https://pentruoameni.ro/omaly-un-nou-brand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/",
-      "summary": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența [&#8230;] Articolul Omaly, un nou brand românesc și o nouă perspectivă asupra comerțului online apare prima dată în Pentru Oameni .",
-      "published": "2026-09-30T18:09:22+00:00",
-      "published_human": "2026-09-30T18:09",
-      "source": "https://pentruoameni.ro/"
     }
   ],
   "social": [
+    {
+      "title": "Update",
+      "link": "https://social.5th.ro/@pentruoameni/117880027428569861",
+      "summary": "Multi parinti intra putin in panica atunci cand cel mic se apropie de varsta scolii si inca nu stie sa tina corect creionul in mana. Ne uitam la caietele altor copii, ne gandim la clasa pregatitoare si ne intrebam daca nu cumva am pierdut startul. Adevarul este ca scrisul nu incepe cu fise de bastonase,… .... https:// pentruoameni.ro/pregatirea-pen tru-scris-abilitatile-de-care-are-nevoie-copilul/",
+      "published": "2026-12-31T08:41:13+00:00",
+      "published_human": "2026-12-31T08:41",
+      "source": "Mastodon"
+    },
     {
       "title": "Update",
       "link": "https://social.5th.ro/@pentruoameni/117836381410030745",
@@ -197,14 +205,6 @@
       "summary": "Numele Pirelli apare pe mașini sport, SUV-uri premium, modele de serie și monoposturi de Formula 1. Pentru un șofer care caută un set nou, imaginea mărcii poate crea rapid impresia că vorbim automat despre o anvelopă orientată spre performanță. Realitatea este ceva mai nuanțată. Pirelli produce familii de anvelope cu obiective diferite, de la P… .... https:// pentruoameni.ro/anvelope-pirel li-ce-le-face-speciale-si-de-ce-sunt-atat-de-populare/",
       "published": "2026-10-16T11:15:51+00:00",
       "published_human": "2026-10-16T11:15",
-      "source": "Mastodon"
-    },
-    {
-      "title": "Update",
-      "link": "https://social.5th.ro/@pentruoameni/117361329167349017",
-      "summary": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența… .... https:// pentruoameni.ro/omaly-un-nou-b rand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/",
-      "published": "2026-09-30T18:09:25+00:00",
-      "published_human": "2026-09-30T18:09",
       "source": "Mastodon"
     }
   ]

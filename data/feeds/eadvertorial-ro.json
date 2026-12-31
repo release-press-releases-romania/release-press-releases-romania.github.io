@@ -7,9 +7,17 @@
     "rss": "https://eadvertorial.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Cum alegi publicațiile pentru un advertorial, pornind de la catalog",
+      "link": "https://eadvertorial.ro/ghiduri/cum-alegi-publicatiile-pentru-un-advertorial",
+      "summary": "",
+      "published": "2026-12-31T07:40:00+00:00",
+      "published_human": "2026-12-31T07:40",
+      "source": "https://eadvertorial.ro/"
+    },
     {
       "title": "Cum alegi o platformă de advertoriale: ce verifici înainte să plătești",
       "link": "https://eadvertorial.ro/ghiduri/platforme-advertoriale",
@@ -94,14 +102,6 @@
       "title": "Ghid ancore naturale pentru advertoriale și linkuri",
       "link": "https://eadvertorial.ro/ghiduri/ghid-ancore-naturale",
       "summary": "Tipuri de ancore, distribuție în campanii, riscuri de supra-optimizare și exemple de formulări naturale. Legături către campanii, ROI și SEO off-page.",
-      "published": "2026-04-11T08:00:00+00:00",
-      "published_human": "2026-04-11T08:00",
-      "source": "https://eadvertorial.ro/"
-    },
-    {
-      "title": "Funnel pentru campanii de advertoriale SEO",
-      "link": "https://eadvertorial.ro/ghiduri/funnel-pentru-campanii-de-advertoriale",
-      "summary": "Awareness, considerare și conversie într-o campanie de advertoriale: ce pagini susțin fiecare etapă și cum eviți așteptările nerealiste.",
       "published": "2026-04-11T08:00:00+00:00",
       "published_human": "2026-04-11T08:00",
       "source": "https://eadvertorial.ro/"

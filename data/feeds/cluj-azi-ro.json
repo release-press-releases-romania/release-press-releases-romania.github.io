@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@cluj",
     "rss": "https://social.5th.ro/@cluj.rss"
   },
-  "updated_at": "2026-12-31T06:55:52.460683+00:00",
+  "updated_at": "2026-12-31T15:29:57.667083+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Casă sau teren în nordul Clujului: ce verifici înainte",
+      "link": "https://cluj-azi.ro/casa-sau-teren-nordul-clujului",
+      "summary": "Cumperi o casă sau un teren în nordul Clujului? Vezi ce verifici în cartea funciară, la urbanism, la acces și la utilități înainte să plătești avansul.",
+      "published": "2026-12-31T07:36:42+00:00",
+      "published_human": "2026-12-31T07:36",
+      "source": "https://cluj-azi.ro/"
+    },
     {
       "title": "Instalații electrice și sanitare în Cluj | Grija Casei",
       "link": "https://cluj-azi.ro/instalatii-electrice-si-sanitare-cluj-grija-casei",
@@ -99,14 +107,6 @@
       "summary": "",
       "published": "2026-10-27T20:35:18+00:00",
       "published_human": "2026-10-27T20:35",
-      "source": "https://cluj-azi.ro/"
-    },
-    {
-      "title": "Mocasini sau pantofi cu șiret: ce se potrivește stilului tău de toamnă",
-      "link": "https://cluj-azi.ro/mocasini-pantofi-cu-siret-toamna",
-      "summary": "Compara mocasini si pantofi cu siret pentru a gasi varianta potrivita programului tau. Vezi cum ii asortezi cu denim, stofa sau tricotaje.",
-      "published": "2026-09-25T15:36:50+00:00",
-      "published_human": "2026-09-25T15:36",
       "source": "https://cluj-azi.ro/"
     }
   ],
