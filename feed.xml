@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:42:34 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 13:42:34 +0000</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:59:33 +0000</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 22:59:33 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,19 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2026 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Cutremur Vrancea 31-12-2026 ora 16:59</title>
+      <link>https://cutremurul.ro/cutremur-vrancea-31-12-2026-ora-1659</link>
+      <description><![CDATA[From Cutremurul: ]]></description>
+      <pubDate>Thu, 31 Dec 2026 14:59:43 +0000</pubDate>
+      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
+      <dc:creator>Cutremurul</dc:creator>
+      <dc:date>2026-12-31T14:59:43+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
+      <guid isPermaLink="true">https://cutremurul.ro/cutremur-vrancea-31-12-2026-ora-1659</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
+      <comments>https://cutremurul.ro/cutremur-vrancea-31-12-2026-ora-1659#comments</comments>
+    </item>
     <item>
       <title>Cutremur Brăila 31-12-2026 ora 12:30</title>
       <link>https://cutremurul.ro/cutremur-braila-31-12-2026-ora-1230</link>
@@ -704,19 +717,6 @@
       <guid isPermaLink="true">https://doctorite.ro/tirzepatide-si-retatrutide</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/doctorite-ro/">Doctorite</source>
       <comments>https://doctorite.ro/tirzepatide-si-retatrutide#comments</comments>
-    </item>
-    <item>
-      <title>Cutremur Vrancea 26-12-2026 ora 07:41</title>
-      <link>https://cutremurul.ro/cutremur-vrancea-26-12-2026-ora-0741</link>
-      <description><![CDATA[From Cutremurul: ]]></description>
-      <pubDate>Sat, 26 Dec 2026 05:41:02 +0000</pubDate>
-      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
-      <dc:creator>Cutremurul</dc:creator>
-      <dc:date>2026-12-26T05:41:02+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://cutremurul.ro/cutremur-vrancea-26-12-2026-ora-0741</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
-      <comments>https://cutremurul.ro/cutremur-vrancea-26-12-2026-ora-0741#comments</comments>
     </item>
     <item>
       <title>Închirieri utilaje construcții și servicii infrastructură</title>
