@@ -7,9 +7,17 @@
     "rss": "https://iComunicat.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-01T11:29:43.566870+00:00",
+  "updated_at": "2027-01-01T20:08:24.678497+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "NOEBI 3+3: până la șase luni gratuite pentru saloane",
+      "link": "https://icomunicat.ro/2027/01/01/noebi-3-saloane-gratuite/",
+      "summary": "Platforma românească NOEBI Business oferă saloanelor trei luni gratuite la înscriere și posibilitatea de a câștiga încă trei luni prin programări noi. Articolul NOEBI 3+3: până la șase luni gratuite pentru saloane apare prima dată în iComunicat .",
+      "published": "2027-01-01T16:56:38+00:00",
+      "published_human": "2027-01-01T16:56",
+      "source": "https://iComunicat.ro/"
+    },
     {
       "title": "Refaci site-ul firmei? 7 lucruri de verificat înainte",
       "link": "https://icomunicat.ro/2026/12/30/verificari-site-ul-refacere/",
@@ -80,14 +88,6 @@
       "summary": "Cardul de rezidenta nu garantea singur accesul la sanatate. Trebuie verificat statutul de asigurat si formularul S1 pentru tratamentele acoperite. Articolul Poți beneficia de servicii medicale în Bulgaria dacă ai card de rezidență? apare prima dată în iComunicat .",
       "published": "2026-12-21T22:33:00+00:00",
       "published_human": "2026-12-21T22:33",
-      "source": "https://iComunicat.ro/"
-    },
-    {
-      "title": "Daniela Olariu, candidata USR pentru Primăria Săcele",
-      "link": "https://icomunicat.ro/2026/12/20/daniela-olariu-candidat-primaria-sacele/",
-      "summary": "Daniela Olariu, membra USR din 2018, candideaza la Primaria Sacele la alegerile locale din 2028. Articolul Daniela Olariu, candidata USR pentru Primăria Săcele apare prima dată în iComunicat .",
-      "published": "2026-12-20T20:22:00+00:00",
-      "published_human": "2026-12-20T20:22",
       "source": "https://iComunicat.ro/"
     }
   ],
