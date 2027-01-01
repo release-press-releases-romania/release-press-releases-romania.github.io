@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:14:44 +0000</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 14:14:44 +0000</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:02:19 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 23:02:19 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,46 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2027 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>NOEBI 3+3: până la șase luni gratuite pentru saloane</title>
+      <link>https://icomunicat.ro/2027/01/01/noebi-3-saloane-gratuite/</link>
+      <description><![CDATA[From iComunicat: Un calendar plin nu trebuie să însemne ore întregi petrecute la telefon. Platforma românească NOEBI Business le propune saloanelor de înfrumusețare, frizeriilor, barbershopurilor și specialiștilor independenți o modalitate de a organiza programările online și de a atrage clienți noi, fără comision la programare. Campania NOEBI 3+3 La înscriere, specialiștii primesc trei luni gratuite. În primel...]]></description>
+      <pubDate>Fri, 01 Jan 2027 16:56:38 +0000</pubDate>
+      <author>iComunicat (https://release-press-releases-romania.github.io/publisher/icomunicat-ro/)</author>
+      <dc:creator>iComunicat</dc:creator>
+      <dc:date>2027-01-01T16:56:38+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
+      <guid isPermaLink="true">https://icomunicat.ro/2027/01/01/noebi-3-saloane-gratuite/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/icomunicat-ro/">iComunicat</source>
+      <content:encoded><![CDATA[From iComunicat: Un calendar plin nu trebuie să însemne ore întregi petrecute la telefon. Platforma românească NOEBI Business le propune saloanelor de înfrumusețare, frizeriilor, barbershopurilor și specialiștilor independenți o modalitate de a organiza programările online și de a atrage clienți noi, fără comision la programare. Campania NOEBI 3+3 La înscriere, specialiștii primesc trei luni gratuite. În primel...]]></content:encoded>
+      <comments>https://icomunicat.ro/2027/01/01/noebi-3-saloane-gratuite/#comments</comments>
+    </item>
+    <item>
+      <title>Piese compuse din metal pentru beton armat, produse la comandă în Chișinău</title>
+      <link>https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat</link>
+      <description><![CDATA[From Arta Constructiilor: Află cum piesele compuse din metal pentru beton armat se montează în cofraj și cum se evită găurirea ulterioară a structurii.]]></description>
+      <pubDate>Fri, 01 Jan 2027 12:03:42 +0000</pubDate>
+      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
+      <dc:creator>Arta Constructiilor</dc:creator>
+      <dc:date>2027-01-01T12:03:42+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
+      <guid isPermaLink="true">https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
+      <comments>https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat#comments</comments>
+    </item>
+    <item>
+      <title>Cutremur Buzău 1-01-2027 ora 08:50</title>
+      <link>https://cutremurul.ro/cutremur-buzau-1-01-2027-ora-0850</link>
+      <description><![CDATA[From Cutremurul: ]]></description>
+      <pubDate>Fri, 01 Jan 2027 06:50:49 +0000</pubDate>
+      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
+      <dc:creator>Cutremurul</dc:creator>
+      <dc:date>2027-01-01T06:50:49+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
+      <guid isPermaLink="true">https://cutremurul.ro/cutremur-buzau-1-01-2027-ora-0850</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
+      <comments>https://cutremurul.ro/cutremur-buzau-1-01-2027-ora-0850#comments</comments>
+    </item>
     <item>
       <title>Cutremur Vrancea 31-12-2026 ora 16:59</title>
       <link>https://cutremurul.ro/cutremur-vrancea-31-12-2026-ora-1659</link>
@@ -398,19 +438,6 @@
       <comments>https://arta-constructiilor.ro/renovari-apartamente-in-bucuresti-urbanrenova#comments</comments>
     </item>
     <item>
-      <title>Certificat de sarcini: ce este, când ai nevoie de el și cum verifici o casă care nu are carte funciară</title>
-      <link>https://arta-constructiilor.ro/verifici-casa-fara-carte-funciara</link>
-      <description><![CDATA[From Arta Constructiilor: Afla cum verifici o casa fara carte funciara prin certificatul de sarcini. Pasii pentru a obtine documentul si a evita surprizele la notar.]]></description>
-      <pubDate>Tue, 29 Dec 2026 12:23:39 +0000</pubDate>
-      <author>Arta Constructiilor (https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/)</author>
-      <dc:creator>Arta Constructiilor</dc:creator>
-      <dc:date>2026-12-29T12:23:39+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Construction &amp; Home</category>
-      <guid isPermaLink="true">https://arta-constructiilor.ro/verifici-casa-fara-carte-funciara</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
-      <comments>https://arta-constructiilor.ro/verifici-casa-fara-carte-funciara#comments</comments>
-    </item>
-    <item>
       <title>De ce o cutie „ieftină” de Magneziu sau Omega-3 te poate costa dublu: 5 capcane de pe etichetele suplimentelor</title>
       <link>https://doctorite.ro/capcane-etichete-omega-3</link>
       <description><![CDATA[From Doctorite: Audit pe 747 de suplimente din România: diferențe de 21× la costul pe gram activ de Omega-3 sau Magneziu și 5 capcane de etichetă de evitat înainte să cumperi.]]></description>
@@ -490,19 +517,6 @@
       <comments>https://iantreprenor.ro/robert-bajenaru-agency/#comments</comments>
     </item>
     <item>
-      <title>Cutremur Vrancea 29-12-2026 ora 03:27</title>
-      <link>https://cutremurul.ro/cutremur-vrancea-29-12-2026-ora-0327</link>
-      <description><![CDATA[From Cutremurul: ]]></description>
-      <pubDate>Tue, 29 Dec 2026 01:27:18 +0000</pubDate>
-      <author>Cutremurul (https://release-press-releases-romania.github.io/publisher/cutremurul-ro/)</author>
-      <dc:creator>Cutremurul</dc:creator>
-      <dc:date>2026-12-29T01:27:18+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://cutremurul.ro/cutremur-vrancea-29-12-2026-ora-0327</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/cutremurul-ro/">Cutremurul</source>
-      <comments>https://cutremurul.ro/cutremur-vrancea-29-12-2026-ora-0327#comments</comments>
-    </item>
-    <item>
       <title>Mașina a fost reparată impecabil după accident. Mai valorează la fel de mult?</title>
       <link>https://topcomunicate.ro/valoare-masina-dupa-accident</link>
       <description><![CDATA[From Topcomunicate: Afla cat scade valoarea unei masini dupa accident si cum dovedesti diminuarea in fata asiguratorului. Vezi ce documente conteaza la expertiza.]]></description>
@@ -555,20 +569,6 @@
       <guid isPermaLink="true">https://ifemeie.ro/criscent-parfumuri-de-rufe</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ifemeie-ro/">iFemeie</source>
       <comments>https://ifemeie.ro/criscent-parfumuri-de-rufe#comments</comments>
-    </item>
-    <item>
-      <title>ElectroPrep, platforma de pregătire pentru autorizare ANRE</title>
-      <link>https://icomunicat.ro/2026/12/28/autorizare-anre-pregatire-electricieni-electroprep/</link>
-      <description><![CDATA[From iComunicat: Pentru un electrician, examenul de autorizare ANRE este pragul care deschide drumul către lucrări executate legal, în nume propriu sau pentru o companie din domeniul energiei. Examenul nu verifică doar meseria, ci și cunoașterea normativelor, a legislației și a normelor tehnice. ElectroPrep a fost construit exact pentru această etapă: o platformă românească, independentă, unde candidații se pre...]]></description>
-      <pubDate>Mon, 28 Dec 2026 12:09:42 +0000</pubDate>
-      <author>iComunicat (https://release-press-releases-romania.github.io/publisher/icomunicat-ro/)</author>
-      <dc:creator>iComunicat</dc:creator>
-      <dc:date>2026-12-28T12:09:42+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
-      <guid isPermaLink="true">https://icomunicat.ro/2026/12/28/autorizare-anre-pregatire-electricieni-electroprep/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/icomunicat-ro/">iComunicat</source>
-      <content:encoded><![CDATA[From iComunicat: Pentru un electrician, examenul de autorizare ANRE este pragul care deschide drumul către lucrări executate legal, în nume propriu sau pentru o companie din domeniul energiei. Examenul nu verifică doar meseria, ci și cunoașterea normativelor, a legislației și a normelor tehnice. ElectroPrep a fost construit exact pentru această etapă: o platformă românească, independentă, unde candidații se pre...]]></content:encoded>
-      <comments>https://icomunicat.ro/2026/12/28/autorizare-anre-pregatire-electricieni-electroprep/#comments</comments>
     </item>
     <item>
       <title>Casa părintească din Sibiu, înainte de renovare: ce scoți, ce păstrezi și în ce ordine</title>
