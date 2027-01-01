@@ -7,9 +7,17 @@
     "rss": "https://casa-moderna.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-01T02:55:26.467883+00:00",
+  "updated_at": "2027-01-01T11:29:43.566870+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Izolarea mansardei: unde se pierde căldura și cum o oprești",
+      "link": "https://casa-moderna.ro/izolarea-mansardei-pe-intelesul-tuturor",
+      "summary": "De ce se pierde căldura prin acoperiș, cum se izolează o mansardă între și sub căpriori, rolul barierei de vapori și greșelile care aduc condens.",
+      "published": "2026-12-31T07:15:00+00:00",
+      "published_human": "2026-12-31T07:15",
+      "source": "https://casa-moderna.ro/"
+    },
     {
       "title": "Casa viitorului există deja: locuințe inteligente și energie inteligentă în Timișoara",
       "link": "https://casa-moderna.ro/locuinte-inteligente-timisoara",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-12-15T11:25:00+00:00",
       "published_human": "2026-12-15T11:25",
-      "source": "https://casa-moderna.ro/"
-    },
-    {
-      "title": "Cum faci poze reușite pe pârtie și la munte iarna",
-      "link": "https://casa-moderna.ro/cum-faci-poze-reusite-pe-partie-si-la-munte-iarna",
-      "summary": "",
-      "published": "2026-12-14T07:38:18+00:00",
-      "published_human": "2026-12-14T07:38",
       "source": "https://casa-moderna.ro/"
     }
   ],

@@ -7,9 +7,17 @@
     "rss": "https://amenajari360.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-01T02:55:26.467883+00:00",
+  "updated_at": "2027-01-01T11:29:43.566870+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Vopsea lavabilă mată, satinată sau lucioasă: ce alegi pentru fiecare cameră",
+      "link": "https://amenajari360.ro/vopsea-lavabila-mata-satinata-sau-lucioasa",
+      "summary": "Diferența dintre vopseaua mată, satinată și lucioasă: cât ascunde din defectele peretelui, cât de ușor se curăță și unde se potrivește fiecare.",
+      "published": "2026-12-31T08:25:00+00:00",
+      "published_human": "2026-12-31T08:25",
+      "source": "https://amenajari360.ro/"
+    },
     {
       "title": "Faianța în baie: până la ce înălțime o pui pe pereți",
       "link": "https://amenajari360.ro/faianta-in-baie-pana-la-ce-inaltime",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-12-14T07:39:14+00:00",
       "published_human": "2026-12-14T07:39",
-      "source": "https://amenajari360.ro/"
-    },
-    {
-      "title": "Advertorial Smart Shop Online: Cum alegi un degresant pentru bucătărie și când merită să cumperi mai multe bucăți?",
-      "link": "https://amenajari360.ro/alegi-degresant-smart-shop-online",
-      "summary": "Vezi cum alegi un degresant pentru bucătărie și cum compari prețul pe bucată și totalul cu livrare, cu un exemplu pentru Chanteclair cu lămâie.",
-      "published": "2026-12-11T08:18:41+00:00",
-      "published_human": "2026-12-11T08:18",
       "source": "https://amenajari360.ro/"
     }
   ],
