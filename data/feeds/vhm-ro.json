@@ -7,9 +7,17 @@
     "rss": "https://vhm.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-02T07:59:18.470187+00:00",
+  "updated_at": "2027-01-02T15:33:00.352944+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Asociația Ro Sport & Art (RSAA) – O punte între cercetarea științifică internațională, educația fizică și performanța sportivă",
+      "link": "https://vhm.ro/asociatia-ro-sport-art",
+      "summary": "Descoperă cum Ro Sport & Art conectează cercetarea științifică cu practica sportivă prin reviste academice și parteneriate internaționale.",
+      "published": "2027-01-02T09:42:42+00:00",
+      "published_human": "2027-01-02T09:42",
+      "source": "https://vhm.ro/"
+    },
     {
       "title": "AMYAN - Târgul de Crăciun Timișoara 2026 – show incendiar",
       "link": "https://vhm.ro/amyan-la-targul-de-craciun-timisoara",
@@ -96,14 +104,6 @@
       "summary": "Afla cum sa alegi vacanta ideala pentru vara 2027. Compara oferte Early Booking in Turcia, Grecia, Bulgaria si Spania pentru a gasi cazarea potrivita.",
       "published": "2026-12-14T15:41:14+00:00",
       "published_human": "2026-12-14T15:41",
-      "source": "https://vhm.ro/"
-    },
-    {
-      "title": "Se deschide un studio în centrul Clujului",
-      "link": "https://vhm.ro/de-la-targu-mures-la-cluj-napoca",
-      "summary": "Best Studios deschide un studio videochat cu 11 camere pe strada Traian din Cluj-Napoca. Recrutează modele 18+, inclusiv fără experiență.",
-      "published": "2026-12-14T09:50:47+00:00",
-      "published_human": "2026-12-14T09:50",
       "source": "https://vhm.ro/"
     }
   ],

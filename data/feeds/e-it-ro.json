@@ -7,9 +7,17 @@
     "rss": "https://e-it.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-02T07:59:18.470187+00:00",
+  "updated_at": "2027-01-02T15:33:00.352944+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Reguli pentru folosirea AI într-o firmă mică: ce date nu introduci",
+      "link": "https://e-it.ro/reguli-ai-in-firma-ce-date-nu-introduci",
+      "summary": "Ce reguli stabilești când angajații folosesc asistenți AI: ce date nu se introduc, cine verifică rezultatul, ce instrumente sunt permise și cum le aprobi.",
+      "published": "2027-01-01T09:20:00+00:00",
+      "published_human": "2027-01-01T09:20",
+      "source": "https://e-it.ro/"
+    },
     {
       "title": "Transcriere automată: cum transformi o înregistrare audio în text",
       "link": "https://e-it.ro/transcriere-automata-audio-in-text",
@@ -96,14 +104,6 @@
       "summary": "Află cum publici un anunț gratuit online clar și complet, cu titlu bun, descriere utilă, poze reale, preț corect și categorie potrivită.",
       "published": "2026-06-14T09:50:39+00:00",
       "published_human": "2026-06-14T09:50",
-      "source": "https://e-it.ro/"
-    },
-    {
-      "title": "Când varicele nu mai sunt doar o problemă estetică",
-      "link": "https://e-it.ro/cand-varicele-nu-mai-sunt-doar-o-problema-estetica",
-      "summary": "",
-      "published": "2026-05-10T06:30:00+00:00",
-      "published_human": "2026-05-10T06:30",
       "source": "https://e-it.ro/"
     }
   ],

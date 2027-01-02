@@ -10,9 +10,17 @@
     "url": "https://social.5th.ro/@9z",
     "rss": "https://social.5th.ro/@9z.rss"
   },
-  "updated_at": "2027-01-02T07:59:18.470187+00:00",
+  "updated_at": "2027-01-02T15:33:00.352944+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "Câte dușuri și toalete îi trebuie unui camping mic?",
+      "link": "https://9z.ro/grup-sanitar-camping-mic",
+      "summary": "Câte dușuri, toalete și lavoare cere un camping mic, pe stele, cum calculați apa caldă și când merită un grup sanitar modular în loc de zidărie.",
+      "published": "2027-01-02T09:58:08+00:00",
+      "published_human": "2027-01-02T09:58",
+      "source": "https://9z.ro/"
+    },
     {
       "title": "MotoCarpatica: piese moto, consumabile și echipamente",
       "link": "https://9z.ro/magazin-online-piese-moto-consumabile",
@@ -99,14 +107,6 @@
       "summary": "Afla cum planifici stocul si folosesti punctele de fidelitate. Aplici trucuri financiare simple ca sa reduci costurile lunare de materiale pentru extensii.",
       "published": "2026-12-16T14:58:46+00:00",
       "published_human": "2026-12-16T14:58",
-      "source": "https://9z.ro/"
-    },
-    {
-      "title": "Ce aduce noua generație de smartphone-uri premium: funcții care contează cu adevărat",
-      "link": "https://9z.ro/ce-aduce-noua-generatie-de-smartphone-uri-premium-functii-care-conteaza-cu-adevarat",
-      "summary": "",
-      "published": "2026-12-14T07:38:54+00:00",
-      "published_human": "2026-12-14T07:38",
       "source": "https://9z.ro/"
     }
   ],

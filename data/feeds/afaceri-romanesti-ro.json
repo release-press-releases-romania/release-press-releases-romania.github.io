@@ -7,9 +7,17 @@
     "rss": "https://afaceri-romanesti.ro/feed/"
   },
   "mastodon": null,
-  "updated_at": "2027-01-02T07:59:18.470187+00:00",
+  "updated_at": "2027-01-02T15:33:00.352944+00:00",
   "status": "ok",
   "items": [
+    {
+      "title": "RomCut: Proiectare mobila la comanda, optimizare PAL și ofertare mobilă",
+      "link": "https://afaceri-romanesti.ro/proiectare-mobila-romcut-pal-ofertare",
+      "summary": "Descopera cum RomCut simplifica procesul de proiectare mobila, de la planul de croi pana la oferta detaliata pentru pal si ofertare.",
+      "published": "2027-01-02T08:03:00+00:00",
+      "published_human": "2027-01-02T08:03",
+      "source": "https://afaceri-romanesti.ro/"
+    },
     {
       "title": "Servicii funerare în Oradea: pași de urmat după un deces",
       "link": "https://afaceri-romanesti.ro/servicii-funerare-in-oradea",
@@ -96,14 +104,6 @@
       "summary": "",
       "published": "2026-06-18T10:10:06+00:00",
       "published_human": "2026-06-18T10:10",
-      "source": "https://afaceri-romanesti.ro/"
-    },
-    {
-      "title": "Digitalizarea în serviciile sociale: de ce competențele digitale au devenit esențiale",
-      "link": "https://afaceri-romanesti.ro/digitalizarea-in-serviciile-sociale-de-ce-competentele-digitale-au-devenit-esentiale",
-      "summary": "",
-      "published": "2026-06-17T09:04:56+00:00",
-      "published_human": "2026-06-17T09:04",
       "source": "https://afaceri-romanesti.ro/"
     }
   ],
