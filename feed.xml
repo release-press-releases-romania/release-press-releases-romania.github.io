@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:12:14 +0000</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 04:12:14 +0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:51:07 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 12:51:07 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2027 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Camere de supraveghere și biserici live: PTK Security aduce tehnologia în comunitățile din Bacău</title>
+      <link>https://icomunicat.ro/2027/01/02/ptk-security-bacau/</link>
+      <description><![CDATA[From iComunicat: Într-o lume în care mulți români sunt plecați departe de casă, o cameră de supraveghere bine instalată poate face mai mult decât să păzească o proprietate: poate ține o comunitate întreagă împreună. PTK Security Solutions, firmă din Șomușca, comuna Cleja, județul Bacău, instalează și întreține sisteme de supraveghere video, alarme antiefracție, control acces și automatizări pentru locuințe, fir...]]></description>
+      <pubDate>Sat, 02 Jan 2027 10:14:04 +0000</pubDate>
+      <author>iComunicat (https://release-press-releases-romania.github.io/publisher/icomunicat-ro/)</author>
+      <dc:creator>iComunicat</dc:creator>
+      <dc:date>2027-01-02T10:14:04+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
+      <guid isPermaLink="true">https://icomunicat.ro/2027/01/02/ptk-security-bacau/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/icomunicat-ro/">iComunicat</source>
+      <content:encoded><![CDATA[From iComunicat: Într-o lume în care mulți români sunt plecați departe de casă, o cameră de supraveghere bine instalată poate face mai mult decât să păzească o proprietate: poate ține o comunitate întreagă împreună. PTK Security Solutions, firmă din Șomușca, comuna Cleja, județul Bacău, instalează și întreține sisteme de supraveghere video, alarme antiefracție, control acces și automatizări pentru locuințe, fir...]]></content:encoded>
+      <comments>https://icomunicat.ro/2027/01/02/ptk-security-bacau/#comments</comments>
+    </item>
     <item>
       <title>Memofluent: cum înveți cuvinte străine din textele pe care le citești oricum</title>
       <link>https://e-faq.ro/invata-cuvinte-din-texte/</link>
@@ -68,6 +82,19 @@
       <guid isPermaLink="true">https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/arta-constructiilor-ro/">Arta Constructiilor</source>
       <comments>https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat#comments</comments>
+    </item>
+    <item>
+      <title>Reguli pentru folosirea AI într-o firmă mică: ce date nu introduci</title>
+      <link>https://e-it.ro/reguli-ai-in-firma-ce-date-nu-introduci</link>
+      <description><![CDATA[From E It: Ce reguli stabilești când angajații folosesc asistenți AI: ce date nu se introduc, cine verifică rezultatul, ce instrumente sunt permise și cum le aprobi.]]></description>
+      <pubDate>Fri, 01 Jan 2027 09:20:00 +0000</pubDate>
+      <author>E It (https://release-press-releases-romania.github.io/publisher/e-it-ro/)</author>
+      <dc:creator>E It</dc:creator>
+      <dc:date>2027-01-01T09:20:00+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
+      <guid isPermaLink="true">https://e-it.ro/reguli-ai-in-firma-ce-date-nu-introduci</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/e-it-ro/">E It</source>
+      <comments>https://e-it.ro/reguli-ai-in-firma-ce-date-nu-introduci#comments</comments>
     </item>
     <item>
       <title>Cutremur Buzău 1-01-2027 ora 08:50</title>
@@ -216,17 +243,16 @@
     </item>
     <item>
       <title>GYMME® – o nouă generație de gustări proteice sărate</title>
-      <link>https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate/</link>
-      <description><![CDATA[From Ghid Sanatate: Atunci când vorbim despre gustări proteice, primele produse care ne vin în minte sunt batoanele, shake-urile sau deserturile proteice. Însă cine a spus că un snack bogat în proteine trebuie să fie întotdeauna dulce? GYMME® este un brand românesc care propune o abordare diferită: gustări proteice sărate, crocante, realizate din ingrediente simple, printr-un proces modern de liofilizare. Mâncare ...]]></description>
+      <link>https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate</link>
+      <description><![CDATA[From Ghid Sanatate: Descoperă gustările proteice GYMME, realizate din ingrediente reale prin liofilizare. Snackuri sărate, crocante, fără conservanți și fără prăjire.]]></description>
       <pubDate>Wed, 30 Dec 2026 16:54:41 +0000</pubDate>
       <author>Ghid Sanatate (https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/)</author>
       <dc:creator>Ghid Sanatate</dc:creator>
       <dc:date>2026-12-30T16:54:41+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate/</guid>
+      <guid isPermaLink="true">https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/">Ghid Sanatate</source>
-      <content:encoded><![CDATA[From Ghid Sanatate: Atunci când vorbim despre gustări proteice, primele produse care ne vin în minte sunt batoanele, shake-urile sau deserturile proteice. Însă cine a spus că un snack bogat în proteine trebuie să fie întotdeauna dulce? GYMME® este un brand românesc care propune o abordare diferită: gustări proteice sărate, crocante, realizate din ingrediente simple, printr-un proces modern de liofilizare. Mâncare ...]]></content:encoded>
-      <comments>https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate/#comments</comments>
+      <comments>https://ghid-sanatate.ro/gymme-gustari-proteice-sarate-liofilizate#comments</comments>
     </item>
     <item>
       <title>Transplant de păr: rezerva care se folosește o singură dată</title>
@@ -542,20 +568,6 @@
       <guid isPermaLink="true">https://topcomunicate.ro/valoare-masina-dupa-accident</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/topcomunicate-ro/">Topcomunicate</source>
       <comments>https://topcomunicate.ro/valoare-masina-dupa-accident#comments</comments>
-    </item>
-    <item>
-      <title>Dezinsecție ploșnițe de pat Craiova: semnele de după sărbători și cum decurge tratamentul</title>
-      <link>https://icomunicat.ro/2026/12/28/dezinsectie-plosnite-de-pat-craiova/</link>
-      <description><![CDATA[From iComunicat: Sărbătorile se termină, bagajele se desfac, iar după câteva nopți acasă apar mâncărimi și pete roșii pe piele. Nu e neapărat o alergie. Ploșnițele de pat călătoresc ușor în valize, în haine și în cadouri textile, iar ianuarie este una dintre lunile în care o dezinsecție ploșnițe de pat în Craiova este cerută cel mai des. FDK Deratizare Craiova lucrează pentru locuințe și spații comerciale din o...]]></description>
-      <pubDate>Mon, 28 Dec 2026 20:10:13 +0000</pubDate>
-      <author>iComunicat (https://release-press-releases-romania.github.io/publisher/icomunicat-ro/)</author>
-      <dc:creator>iComunicat</dc:creator>
-      <dc:date>2026-12-28T20:10:13+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">PR &amp; Marketing</category>
-      <guid isPermaLink="true">https://icomunicat.ro/2026/12/28/dezinsectie-plosnite-de-pat-craiova/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/icomunicat-ro/">iComunicat</source>
-      <content:encoded><![CDATA[From iComunicat: Sărbătorile se termină, bagajele se desfac, iar după câteva nopți acasă apar mâncărimi și pete roșii pe piele. Nu e neapărat o alergie. Ploșnițele de pat călătoresc ușor în valize, în haine și în cadouri textile, iar ianuarie este una dintre lunile în care o dezinsecție ploșnițe de pat în Craiova este cerută cel mai des. FDK Deratizare Craiova lucrează pentru locuințe și spații comerciale din o...]]></content:encoded>
-      <comments>https://icomunicat.ro/2026/12/28/dezinsectie-plosnite-de-pat-craiova/#comments</comments>
     </item>
     <item>
       <title>Se lansează VoltUp, harta energiei regenerabile din România</title>
@@ -915,19 +927,6 @@
       <comments>https://contentai.ro/un-deceniu-de-usr-in-judetul-brasov#comments</comments>
     </item>
     <item>
-      <title>De la strângerea de semnături la candidați pentru 2028: un deceniu de USR în județul Brașov</title>
-      <link>https://e-it.ro/un-deceniu-de-usr-in-judetul-brasov</link>
-      <description><![CDATA[From E It: De la primele campanii de strangere de semnaturi la candidatii pentru 2028: zece ani de USR in judetul Brasov.]]></description>
-      <pubDate>Tue, 22 Dec 2026 11:12:00 +0000</pubDate>
-      <author>E It (https://release-press-releases-romania.github.io/publisher/e-it-ro/)</author>
-      <dc:creator>E It</dc:creator>
-      <dc:date>2026-12-22T11:12:00+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
-      <guid isPermaLink="true">https://e-it.ro/un-deceniu-de-usr-in-judetul-brasov</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/e-it-ro/">E It</source>
-      <comments>https://e-it.ro/un-deceniu-de-usr-in-judetul-brasov#comments</comments>
-    </item>
-    <item>
       <title>USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028</title>
       <link>https://doctor360.ro/usr-brasov-lansare-candidati-alegeri-locale/</link>
       <description><![CDATA[From Doctor360: Primul pas spre alegerile locale din 2028 a fost făcut de USR Brașov la evenimentul de vineri seară de la Hotel Aro: lansarea primilor nouă candidați, de la Primăria municipiului Brașov și Consiliul Județean până la primăriile din județ. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s...]]></description>
@@ -999,17 +998,16 @@
     </item>
     <item>
       <title>Irineu Darău, candidatul USR pentru CJ Brașov: locuri de muncă bine plătite și dezvoltarea mediului rural</title>
-      <link>https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural/</link>
-      <description><![CDATA[From Energie Sustenabila: Locuri de muncă bine plătite, combaterea abandonului școlar și dezvoltarea mediului rural sunt printre prioritățile prezentate de Irineu Darău, candidatul USR pentru președinția Consiliului Județean Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a...]]></description>
+      <link>https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural</link>
+      <description><![CDATA[From Energie Sustenabila: Irineu Darau candideaza la CJ Brasov cu prioritati precum locuri de munca bine platite, combaterea abandonului scolar si dezvoltarea rurala.]]></description>
       <pubDate>Mon, 21 Dec 2026 20:42:00 +0000</pubDate>
       <author>Energie Sustenabila (https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/)</author>
       <dc:creator>Energie Sustenabila</dc:creator>
       <dc:date>2026-12-21T20:42:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
-      <guid isPermaLink="true">https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural/</guid>
+      <guid isPermaLink="true">https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/">Energie Sustenabila</source>
-      <content:encoded><![CDATA[From Energie Sustenabila: Locuri de muncă bine plătite, combaterea abandonului școlar și dezvoltarea mediului rural sunt printre prioritățile prezentate de Irineu Darău, candidatul USR pentru președinția Consiliului Județean Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a...]]></content:encoded>
-      <comments>https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural/#comments</comments>
+      <comments>https://energie-sustenabila.ro/irineu-darau-locuri-de-munca-mediu-rural#comments</comments>
     </item>
     <item>
       <title>Irineu Darău, candidatul USR pentru CJ Brașov: locuri de muncă bine plătite și dezvoltarea mediului rural</title>
@@ -1040,17 +1038,16 @@
     </item>
     <item>
       <title>Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați</title>
-      <link>https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr/</link>
-      <description><![CDATA[From Ghid Sanatate: USR Brașov și-a anunțat primii nouă candidați pentru alegerile locale din 2028: Allen Coliban la Primăria municipiului Brașov, Irineu Darău la președinția Consiliului Județean și șapte candidați pentru primăriile din județ. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul...]]></description>
+      <link>https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr</link>
+      <description><![CDATA[From Ghid Sanatate: USR Brasov si-a anuntat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la Consiliul Judetean si sapte comune.]]></description>
       <pubDate>Mon, 21 Dec 2026 16:47:00 +0000</pubDate>
       <author>Ghid Sanatate (https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/)</author>
       <dc:creator>Ghid Sanatate</dc:creator>
       <dc:date>2026-12-21T16:47:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr/</guid>
+      <guid isPermaLink="true">https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/">Ghid Sanatate</source>
-      <content:encoded><![CDATA[From Ghid Sanatate: USR Brașov și-a anunțat primii nouă candidați pentru alegerile locale din 2028: Allen Coliban la Primăria municipiului Brașov, Irineu Darău la președinția Consiliului Județean și șapte candidați pentru primăriile din județ. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadrul unui mare eveniment organizat la Hotel Aro. Cu această ocazie, s-a dat startul...]]></content:encoded>
-      <comments>https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr/#comments</comments>
+      <comments>https://ghid-sanatate.ro/alegeri-locale-judetul-brasov-candidati-usr#comments</comments>
     </item>
     <item>
       <title>Aniversare cu miză electorală: USR Brașov își prezintă primii nouă candidați</title>
@@ -1080,17 +1077,16 @@
     </item>
     <item>
       <title>Cum gestionezi disconfortul gastric asociat administrării de antiinflamatoare? 7 variante de luat în calcul în 2027</title>
-      <link>https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027/</link>
-      <description><![CDATA[From Ghid Sanatate: Antiinflamatoarele nesteroidiene (AINS) se pot însoți de manifestări gastrointestinale – de la senzația de arsură, reflux sau hiperaciditate până la jenă abdominală. Când cura este de durată sau există factori predispozanți, riscul poate urca spre leziuni ulceroase ori hemoragii la nivelul tractului digestiv. administrării de antiinflamatoare? 7 variante de luat în calcul în 2027 Soluțiile orie...]]></description>
+      <link>https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027</link>
+      <description><![CDATA[From Ghid Sanatate: ]]></description>
       <pubDate>Mon, 21 Dec 2026 15:00:59 +0000</pubDate>
       <author>Ghid Sanatate (https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/)</author>
       <dc:creator>Ghid Sanatate</dc:creator>
       <dc:date>2026-12-21T15:00:59+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Health</category>
-      <guid isPermaLink="true">https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027/</guid>
+      <guid isPermaLink="true">https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/ghid-sanatate-ro/">Ghid Sanatate</source>
-      <content:encoded><![CDATA[From Ghid Sanatate: Antiinflamatoarele nesteroidiene (AINS) se pot însoți de manifestări gastrointestinale – de la senzația de arsură, reflux sau hiperaciditate până la jenă abdominală. Când cura este de durată sau există factori predispozanți, riscul poate urca spre leziuni ulceroase ori hemoragii la nivelul tractului digestiv. administrării de antiinflamatoare? 7 variante de luat în calcul în 2027 Soluțiile orie...]]></content:encoded>
-      <comments>https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027/#comments</comments>
+      <comments>https://ghid-sanatate.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-7-variante-de-luat-in-calcul-in-2027#comments</comments>
     </item>
     <item>
       <title>USR Brașov la 10 ani: primii candidați pentru alegerile locale din 2028, anunțați la Hotel Aro</title>
@@ -1370,17 +1366,16 @@
     </item>
     <item>
       <title>Candidatura lui Allen Coliban la Brașov: PNRR, Sala Polivalentă și creșele, în discursul fostului primar</title>
-      <link>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/</link>
-      <description><![CDATA[From Pensiuni Delta: Pierderea unor finanțări europene de peste jumătate de miliard de lei pentru 14 proiecte PNRR, întârzierile de la Sala Polivalentă și problemele din creșe au fost printre temele discursului cu care Allen Coliban și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadru...]]></description>
+      <link>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese</link>
+      <description><![CDATA[From Pensiuni Delta: Allen Coliban si-a anuntat candidatura la Primaria Brasov. Discursul a vizat fondurile PNRR pierdute, Sala Polivalenta, cresele si urbanismul.]]></description>
       <pubDate>Sat, 19 Dec 2026 12:52:00 +0000</pubDate>
       <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
       <dc:creator>Pensiuni Delta</dc:creator>
       <dc:date>2026-12-19T12:52:00+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/</guid>
+      <guid isPermaLink="true">https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Pierderea unor finanțări europene de peste jumătate de miliard de lei pentru 14 proiecte PNRR, întârzierile de la Sala Polivalentă și problemele din creșe au fost printre temele discursului cu care Allen Coliban și-a anunțat candidatura pentru recâștigarea Primăriei Brașov la alegerile locale din 2028. USR Brașov a marcat, vineri seară, zece ani de la înființarea organizației județene, în cadru...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese/#comments</comments>
+      <comments>https://pensiuni-delta.ro/coliban-pnrr-sala-polivalenta-crese#comments</comments>
     </item>
     <item>
       <title>Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă</title>
@@ -1796,17 +1791,16 @@
     </item>
     <item>
       <title>Bicicletă electrică second-hand: verificări</title>
-      <link>https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari/</link>
-      <description><![CDATA[From Energie Sustenabila: O bicicletă electrică second-hand poate părea atractivă pentru navetă sau deplasări cotidiene. Totuși, starea acumulatorului, funcționarea motorului, frânele și compatibilitatea încărcătorului sunt mai importante decât autonomia declarată într-un anunț. Un test scurt poate identifica unele probleme, dar nu garantează funcționarea pe termen lung. Înainte să alegi un model, stabilește distanța zi...]]></description>
+      <link>https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari</link>
+      <description><![CDATA[From Energie Sustenabila: Bicicletă electrică second-hand: cum verifici bateria, motorul, frânele, compatibilitatea încărcătorului și costul total înainte să cumperi.]]></description>
       <pubDate>Fri, 20 Nov 2026 09:36:46 +0000</pubDate>
       <author>Energie Sustenabila (https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/)</author>
       <dc:creator>Energie Sustenabila</dc:creator>
       <dc:date>2026-11-20T09:36:46+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
-      <guid isPermaLink="true">https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari/</guid>
+      <guid isPermaLink="true">https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/">Energie Sustenabila</source>
-      <content:encoded><![CDATA[From Energie Sustenabila: O bicicletă electrică second-hand poate părea atractivă pentru navetă sau deplasări cotidiene. Totuși, starea acumulatorului, funcționarea motorului, frânele și compatibilitatea încărcătorului sunt mai importante decât autonomia declarată într-un anunț. Un test scurt poate identifica unele probleme, dar nu garantează funcționarea pe termen lung. Înainte să alegi un model, stabilește distanța zi...]]></content:encoded>
-      <comments>https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari/#comments</comments>
+      <comments>https://energie-sustenabila.ro/bicicleta-electrica-second-hand-verificari#comments</comments>
     </item>
     <item>
       <title>Aparat foto second-hand: teste practice înainte să cumperi</title>
@@ -1889,17 +1883,16 @@
     </item>
     <item>
       <title>Swaplet.com lansează o platformă bazată pe consimțământ pentru cererile clienților pe care furnizorii nu le pot onora</title>
-      <link>https://energie-sustenabila.ro/swaplet-platforma-consimtamant/</link>
-      <description><![CDATA[From Energie Sustenabila: VANCOUVER, Canada, 14 noiembrie 2026. Swaplet.com a lansat o platformă de schimb bazată pe permisiuni, care îi permite unui client a cărui cerere nu poate fi onorată de un furnizor să aleagă să fie pus în legătură cu un alt furnizor potrivit. Serviciul începe cu imobiliarele rezidențiale, urmând creditele ipotecare și finanțarea. Problema apare în multe domenii. O locuință se vinde înainte ca u...]]></description>
+      <link>https://energie-sustenabila.ro/swaplet-platforma-consimtamant</link>
+      <description><![CDATA[From Energie Sustenabila: Swaplet permite clientilor sa aleaga alt furnizor cand cererea nu poate fi onorata. Platforma incepe cu imobiliarele si foloseste consimtametul.]]></description>
       <pubDate>Sat, 14 Nov 2026 23:46:16 +0000</pubDate>
       <author>Energie Sustenabila (https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/)</author>
       <dc:creator>Energie Sustenabila</dc:creator>
       <dc:date>2026-11-14T23:46:16+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Technology &amp; Energy</category>
-      <guid isPermaLink="true">https://energie-sustenabila.ro/swaplet-platforma-consimtamant/</guid>
+      <guid isPermaLink="true">https://energie-sustenabila.ro/swaplet-platforma-consimtamant</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/energie-sustenabila-ro/">Energie Sustenabila</source>
-      <content:encoded><![CDATA[From Energie Sustenabila: VANCOUVER, Canada, 14 noiembrie 2026. Swaplet.com a lansat o platformă de schimb bazată pe permisiuni, care îi permite unui client a cărui cerere nu poate fi onorată de un furnizor să aleagă să fie pus în legătură cu un alt furnizor potrivit. Serviciul începe cu imobiliarele rezidențiale, urmând creditele ipotecare și finanțarea. Problema apare în multe domenii. O locuință se vinde înainte ca u...]]></content:encoded>
-      <comments>https://energie-sustenabila.ro/swaplet-platforma-consimtamant/#comments</comments>
+      <comments>https://energie-sustenabila.ro/swaplet-platforma-consimtamant#comments</comments>
     </item>
     <item>
       <title>Protecția ecranului auto și a sistemului de navigație: Cum scapi de reflexiile soarelui și de amprentele de pe bord</title>
@@ -1957,17 +1950,16 @@
     </item>
     <item>
       <title>Ofertă de cazare: ce informații trebuie să conțină ca să inspire încredere</title>
-      <link>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/</link>
-      <description><![CDATA[From Pensiuni Delta: Un turist care caută cazare nu vrea să descopere informațiile esențiale după cinci mesaje și două telefoane. Vrea să știe repede unde este proprietatea, câte persoane pot fi cazate, ce facilități există, cât costă, cum ajunge acolo și ce condiții trebuie respectate. De aceea, o ofertă de cazare bine scrisă nu înseamnă doar promovare. Este și un instrument de filtrare. O descriere clară reduce î...]]></description>
+      <link>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere</link>
+      <description><![CDATA[From Pensiuni Delta: Ofertă de cazare: află ce informații trebuie să incluzi despre camere, acces, facilități, preț, rezervare și reguli pentru a reduce întrebările inutile.]]></description>
       <pubDate>Tue, 29 Sep 2026 04:44:18 +0000</pubDate>
       <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
       <dc:creator>Pensiuni Delta</dc:creator>
       <dc:date>2026-09-29T04:44:18+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/</guid>
+      <guid isPermaLink="true">https://pensiuni-delta.ro/oferta-cazare-informatii-incredere</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Un turist care caută cazare nu vrea să descopere informațiile esențiale după cinci mesaje și două telefoane. Vrea să știe repede unde este proprietatea, câte persoane pot fi cazate, ce facilități există, cât costă, cum ajunge acolo și ce condiții trebuie respectate. De aceea, o ofertă de cazare bine scrisă nu înseamnă doar promovare. Este și un instrument de filtrare. O descriere clară reduce î...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere/#comments</comments>
+      <comments>https://pensiuni-delta.ro/oferta-cazare-informatii-incredere#comments</comments>
     </item>
     <item>
       <title>Plata în rate la încălțăminte: când are sens și ce verifici înainte să alegi opțiunea</title>
@@ -2011,17 +2003,16 @@
     </item>
     <item>
       <title>Chirurgia de urgență în București: afecțiuni care nu suportă amânare</title>
-      <link>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/</link>
-      <description><![CDATA[From Pensiuni Delta: Chirurgia de urgență în București: afecțiuni care nu suportă amânare La Spitalul Medicover Pipera (București, sector 2), medicul chirurg evaluează și tratează chirurgical afecțiuni frecvente precum herniile, apendicita, colecistita, patologiile tiroidiene și tumori digestive, de la consult și investigații până la intervenție și recuperare. Mai jos găsiți pe scurt ce tipuri de probleme pot fi ab...]]></description>
+      <link>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare</link>
+      <description><![CDATA[From Pensiuni Delta: Dr. Bogdan Serban explică, pentru pacienți din București, ce afecțiuni pot fi evaluate chirurgical. Informații despre chirurgie urgență bucurești și când]]></description>
       <pubDate>Tue, 23 Jun 2026 11:05:55 +0000</pubDate>
       <author>Pensiuni Delta (https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/)</author>
       <dc:creator>Pensiuni Delta</dc:creator>
       <dc:date>2026-06-23T11:05:55+00:00</dc:date>
       <category domain="https://release-press-releases-romania.github.io/category/">Tourism &amp; Delta</category>
-      <guid isPermaLink="true">https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/</guid>
+      <guid isPermaLink="true">https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/pensiuni-delta-ro/">Pensiuni Delta</source>
-      <content:encoded><![CDATA[From Pensiuni Delta: Chirurgia de urgență în București: afecțiuni care nu suportă amânare La Spitalul Medicover Pipera (București, sector 2), medicul chirurg evaluează și tratează chirurgical afecțiuni frecvente precum herniile, apendicita, colecistita, patologiile tiroidiene și tumori digestive, de la consult și investigații până la intervenție și recuperare. Mai jos găsiți pe scurt ce tipuri de probleme pot fi ab...]]></content:encoded>
-      <comments>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare/#comments</comments>
+      <comments>https://pensiuni-delta.ro/chirurgia-de-urgenta-in-bucuresti-afectiuni-care-nu-suporta-amanare#comments</comments>
     </item>
   </channel>
 </rss>
