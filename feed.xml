@@ -5,8 +5,8 @@
     <link>https://release-press-releases-romania.github.io</link>
     <description>Aggregated RSS feed of press releases from over 100 Romanian publishers. Covering PR &amp; Marketing, Health, News &amp; Society, Technology, Business, Construction, Tourism, and more. Curated selection of quality press releases from trusted Romanian sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:02:19 +0000</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 23:02:19 +0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:12:14 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 04:12:14 +0000</pubDate>
     <generator>Release Press Releases in Romania RSS Aggregator v2.0</generator>
     <webMaster>noreply@release-press-releases-romania.github.io (Release Press Releases)</webMaster>
     <managingEditor>noreply@release-press-releases-romania.github.io (Release Press Releases)</managingEditor>
@@ -28,6 +28,20 @@
     <sy:updateFrequency>1</sy:updateFrequency>
     <copyright>Copyright 2027 Release Press Releases in Romania. Content belongs to respective publishers.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Memofluent: cum înveți cuvinte străine din textele pe care le citești oricum</title>
+      <link>https://e-faq.ro/invata-cuvinte-din-texte/</link>
+      <description><![CDATA[From E Faq: Cei mai mulți oameni învață vocabular din liste gata făcute: animale, mâncare, călătorii. Listele sunt comode, dar le lipsește partea cea mai utilă, propoziția. Un cuvânt fără context se uită repede și, de multe ori, nici nu este clar cum se folosește. Există și o altă cale: cuvintele pot veni din ceea ce citim oricum, de exemplu un articol, o pagină de carte, un e-mail sau o lecție. Atunci țin...]]></description>
+      <pubDate>Sat, 02 Jan 2027 02:34:39 +0000</pubDate>
+      <author>E Faq (https://release-press-releases-romania.github.io/publisher/e-faq-ro/)</author>
+      <dc:creator>E Faq</dc:creator>
+      <dc:date>2027-01-02T02:34:39+00:00</dc:date>
+      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
+      <guid isPermaLink="true">https://e-faq.ro/invata-cuvinte-din-texte/</guid>
+      <source url="https://release-press-releases-romania.github.io/publisher/e-faq-ro/">E Faq</source>
+      <content:encoded><![CDATA[From E Faq: Cei mai mulți oameni învață vocabular din liste gata făcute: animale, mâncare, călătorii. Listele sunt comode, dar le lipsește partea cea mai utilă, propoziția. Un cuvânt fără context se uită repede și, de multe ori, nici nu este clar cum se folosește. Există și o altă cale: cuvintele pot veni din ceea ce citim oricum, de exemplu un articol, o pagină de carte, un e-mail sau o lecție. Atunci țin...]]></content:encoded>
+      <comments>https://e-faq.ro/invata-cuvinte-din-texte/#comments</comments>
+    </item>
     <item>
       <title>NOEBI 3+3: până la șase luni gratuite pentru saloane</title>
       <link>https://icomunicat.ro/2027/01/01/noebi-3-saloane-gratuite/</link>
@@ -689,20 +703,6 @@
       <guid isPermaLink="true">https://femeie-antreprenor.ro/iulia-andreea-petrica-mia-shellac-branduri</guid>
       <source url="https://release-press-releases-romania.github.io/publisher/femeie-antreprenor-ro/">Femeie Antreprenor</source>
       <comments>https://femeie-antreprenor.ro/iulia-andreea-petrica-mia-shellac-branduri#comments</comments>
-    </item>
-    <item>
-      <title>Profesia ta si IA: Impactul asupra carierei tale</title>
-      <link>https://e-faq.ro/profesia-ta-si-ia-impactul-asupra-carierei-ta/</link>
-      <description><![CDATA[From E Faq: În perioada 01.04.2026 – 31.10.2026 Fundatia Lumini și Speranțe în parteneriat cu Makói Múzeumért és Kultúráért Alapítvány a implementat proiectul ”Profesia ta și inteligența artificială”. Proiectul s-a desfasurat în Huedin, judetul Cluj. Durata activităților este de 7 zile și a fost implementat de 2 grupuri, în total 24 de tineri proveniti din Ungaria și România. Scop: Proiectul și-a propus să...]]></description>
-      <pubDate>Sun, 27 Dec 2026 15:50:02 +0000</pubDate>
-      <author>E Faq (https://release-press-releases-romania.github.io/publisher/e-faq-ro/)</author>
-      <dc:creator>E Faq</dc:creator>
-      <dc:date>2026-12-27T15:50:02+00:00</dc:date>
-      <category domain="https://release-press-releases-romania.github.io/category/">Miscellaneous</category>
-      <guid isPermaLink="true">https://e-faq.ro/profesia-ta-si-ia-impactul-asupra-carierei-ta/</guid>
-      <source url="https://release-press-releases-romania.github.io/publisher/e-faq-ro/">E Faq</source>
-      <content:encoded><![CDATA[From E Faq: În perioada 01.04.2026 – 31.10.2026 Fundatia Lumini și Speranțe în parteneriat cu Makói Múzeumért és Kultúráért Alapítvány a implementat proiectul ”Profesia ta și inteligența artificială”. Proiectul s-a desfasurat în Huedin, judetul Cluj. Durata activităților este de 7 zile și a fost implementat de 2 grupuri, în total 24 de tineri proveniti din Ungaria și România. Scop: Proiectul și-a propus să...]]></content:encoded>
-      <comments>https://e-faq.ro/profesia-ta-si-ia-impactul-asupra-carierei-ta/#comments</comments>
     </item>
     <item>
       <title>Promovare service auto: cum îți umpli atelierul</title>
